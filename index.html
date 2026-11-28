@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Episode Guides — TikTok pack</title>
+<style>
+  :root{--bg:#0b0c12;--card:#151824;--line:#262b3d;--ink:#eceff7;--muted:#8f97ad;--gold:#d9b45a;--cyan:#00aeef}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:60px}
+  header{position:sticky;top:0;background:#0b0c12f2;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 16px;z-index:10}
+  h1{margin:0 0 8px;font-size:18px;letter-spacing:.3px}
+  .sub{color:var(--muted);font-size:12.5px;margin-bottom:10px}
+  input{width:100%;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:#0f1220;color:var(--ink);font-size:15px}
+  main{max-width:980px;margin:0 auto;padding:16px}
+  .post{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:18px}
+  .post h2{margin:0 0 2px;font-size:17px}
+  .meta{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px}
+  .hook{font-size:15px;line-height:1.45;margin:0 0 12px}
+  .shots{display:flex;gap:10px;margin-bottom:12px}
+  .shots a{flex:1;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .shots img{width:100%;display:block}
+  .cap{white-space:pre-wrap;background:#0f1220;border:1px dashed var(--line);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.5;margin-bottom:12px;color:#cfd6e6}
+  .row{display:flex;gap:8px;flex-wrap:wrap}
+  button,a.btn{font:inherit;font-size:13.5px;font-weight:600;padding:10px 14px;border-radius:11px;border:1px solid var(--line);background:#1b2032;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+  button.primary{background:var(--cyan);border-color:var(--cyan);color:#04212e}
+  button.done{background:#1f7a4d;border-color:#1f7a4d;color:#eafff3}
+  .list{font-family:ui-monospace,monospace;font-size:12.5px;color:#9fb0c8;white-space:pre-wrap;background:#0f1220;border-radius:10px;padding:10px;margin-bottom:12px;display:none}
+  .empty{color:var(--muted);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<header>
+  <h1>Episode Guides — TikTok pack</h1>
+  <div class="sub" id="sub">Завантаження…</div>
+  <input id="q" placeholder="Пошук: supernatural, x-files, castle…">
+</header>
+<main id="out"><div class="empty">Завантаження…</div></main>
+
+<script>
+let POSTS = [];
+function el(t, cls, txt){ const e=document.createElement(t); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+
+function render(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const out = document.getElementById('out');
+  out.innerHTML='';
+  const list = POSTS.filter(p => !q || (p.kicker+' '+p.arc+' '+p.hook).toLowerCase().includes(q));
+  document.getElementById('sub').textContent = list.length + ' постів · ' + (list.length*2) + ' картинок';
+  if(!list.length){ out.appendChild(el('div','empty','Нічого не знайдено')); return; }
+  list.forEach(p => {
+    const card = el('div','post');
+    card.appendChild(el('div','meta', p.kicker));
+    card.appendChild(el('h2', null, p.arc));
+    card.appendChild(el('p','hook', p.hook));
+
+    const shots = el('div','shots');
+    [p.img1, p.img2].forEach((src,i)=>{
+      const a = el('a'); a.href = src; a.target='_blank'; a.rel='noopener';
+      const img = el('img'); img.src = src; img.alt = p.slug + ' ' + (i+1); img.loading='lazy';
+      a.appendChild(img); shots.appendChild(a);
+    });
+    card.appendChild(shots);
+
+    card.appendChild(el('div','cap', p.caption));
+
+    const row = el('div','row');
+    const copyBtn = el('button','primary','Скопіювати текст');
+    copyBtn.onclick = async ()=>{
+      try{ await navigator.clipboard.writeText(p.caption); }
+      catch(e){ const ta=document.createElement('textarea'); ta.value=p.caption; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+      copyBtn.textContent='Скопійовано ✓'; copyBtn.classList.add('done');
+      setTimeout(()=>{ copyBtn.textContent='Скопіювати текст'; copyBtn.classList.remove('done'); }, 1600);
+    };
+    row.appendChild(copyBtn);
+
+    [['Картинка 1', p.img1], ['Картинка 2', p.img2]].forEach(([label, src])=>{
+      const a = el('a','btn', '⬇ ' + label); a.href = src; a.download = src.split('/').pop();
+      row.appendChild(a);
+    });
+
+    const listBtn = el('button', null, 'Список серій');
+    const pre = el('div','list');
+    pre.textContent = p.seasons.map(([s,e]) => s + ': ' + e).join('\n');
+    listBtn.onclick = ()=>{ pre.style.display = pre.style.display==='block' ? 'none' : 'block'; };
+    row.appendChild(listBtn);
+
+    card.appendChild(row);
+    card.appendChild(pre);
+    out.appendChild(card);
+  });
+}
+
+fetch('posts.json').then(r=>r.json()).then(d=>{ POSTS=d; render(); })
+  .catch(()=>{ document.getElementById('out').innerHTML='<div class="empty">posts.json не завантажився</div>'; });
+document.getElementById('q').addEventListener('input', render);
+</script>
+</body>
+</html>
