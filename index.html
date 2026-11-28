@@ -52,6 +52,14 @@ function render(){
     const card = el('div','post');
     card.appendChild(el('div','meta', p.kicker));
     card.appendChild(el('h2', null, p.arc));
+    const tRow = el('div','row');
+    tRow.style.marginBottom='10px';
+    const tBox = el('div','cap', 'Titel: ' + (p.title||''));
+    tBox.style.margin='0';
+    const tCopy = el('button','primary','Копіювати заголовок');
+    tCopy.onclick = async ()=>{ try{ await navigator.clipboard.writeText(p.title||''); } catch(e){ const ta=document.createElement('textarea'); ta.value=p.title||''; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); } tCopy.textContent='Скопійовано ✓'; setTimeout(()=>tCopy.textContent='Копіювати заголовок',1500); };
+    tRow.appendChild(tBox); tRow.appendChild(tCopy);
+    card.appendChild(tRow);
     card.appendChild(el('p','hook', p.hook));
 
     const shots = el('div','shots');
