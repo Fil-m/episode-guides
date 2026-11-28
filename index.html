@@ -73,6 +73,14 @@ function render(){
       setTimeout(()=>{ copyBtn.textContent='Скопіювати текст'; copyBtn.classList.remove('done'); }, 1600);
     };
     row.appendChild(copyBtn);
+    const copySafe = el('button', null, 'Копіювати (без emoji)');
+    copySafe.onclick = async ()=>{
+      try{ await navigator.clipboard.writeText(p.caption_safe); }
+      catch(e){ const ta=document.createElement('textarea'); ta.value=p.caption_safe; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+      copySafe.textContent='Скопійовано ✓'; copySafe.classList.add('done');
+      setTimeout(()=>{ copySafe.textContent='Копіювати (без emoji)'; copySafe.classList.remove('done'); }, 1600);
+    };
+    row.appendChild(copySafe);
 
     [['Картинка 1', p.img1], ['Картинка 2', p.img2]].forEach(([label, src])=>{
       const a = el('a','btn', '⬇ ' + label); a.href = src; a.download = src.split('/').pop();
