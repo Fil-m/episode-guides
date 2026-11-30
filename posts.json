@@ -187,26 +187,34 @@
  {
   "slug": "doctorwho-river",
   "kicker": "Doctor Who",
-  "hook": "River Song's entire story in her real timeline — 14 episodes in order.",
+  "hook": "River Song's story in her own timeline — 15 episodes, exact order.",
   "arc": "River Song timeline (her order)",
-  "big": "14",
-  "listed": 14,
+  "big": "15",
+  "listed": 15,
   "seasons": [
    [
     "S6",
-    "7, 1, 2, 8, 13"
+    "7, 1, 2, 8"
    ],
    [
     "S5",
     "12, 13"
    ],
    [
-    "S6b",
-    "12"
+    "S6",
+    "12, 13"
    ],
    [
-    "S5b",
+    "S5",
     "4, 5"
+   ],
+   [
+    "S7",
+    "5"
+   ],
+   [
+    "SP",
+    "Husbands of River Song"
    ],
    [
     "S4",
@@ -214,16 +222,14 @@
    ],
    [
     "S7",
-    "5, 13"
-   ],
-   [
-    "SP",
-    "Husbands of River Song"
+    "13 (post-death)"
    ]
   ],
-  "caption": "River Song's entire story in her real timeline — 14 episodes in order.\n14 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#doctorwho #riversong #episodeguide #bbc #watchlist #series",
+  "caption": "River Song's story in her own timeline — 15 episodes, exact order.\n15 episodes — watch in this exact order. Which one hit hardest? 👇\n\n#doctorwho #riversong #episodeguide #bbc #watchlist",
   "img1": "img/doctorwho-river-1.jpg",
-  "img2": "img/doctorwho-river-2.jpg"
+  "img2": "img/doctorwho-river-2.jpg",
+  "caption_safe": "River Song's story in her own timeline — 15 episodes, exact order.\n15 episodes - watch in this exact order. Which one hit hardest?\n\n#doctorwho #riversong #episodeguide #bbc #watchlist",
+  "title": "Doctor Who: River Song in the right order"
  },
  {
   "slug": "bones-pelant",
