@@ -1,0 +1,59 @@
+МАТЕРІАЛ — АРКИ (без картинок). Тільки те, що пройшло фільтр:
+є арка + є що пропускати. Серіали без філерів у пак не йдуть.
+
+1. Star Trek: The Next Generation — IMDb 8.7
+   Арка: Borg
+   Серії: S2 16 — Q Who? · S3 26 — The Best of Both Worlds · S4 1 — Best of Both Worlds II · S5 23 — I, Borg · S6 26 — Descent I · S7 1 — Descent II
+   6 із 178 серій → пропускаєш 172
+
+2. Dexter — IMDb 8.6
+   Арка: Ice Truck Killer
+   Серії: S1 1–12
+   12 із 96 серій → пропускаєш 84
+
+3. Dexter — IMDb 8.6
+   Арка: Trinity Killer
+   Серії: S4 1–12
+   12 із 96 серій → пропускаєш 84
+
+4. The Walking Dead — IMDb 8.6
+   Арка: The Governor
+   Серії: S3 1–16
+   16 із 177 серій → пропускаєш 161
+
+5. The Walking Dead — IMDb 8.6
+   Арка: Negan
+   Серії: S6 16 · S7 1–16 · S8 1–16
+   33 із 177 серій → пропускаєш 144
+
+6. Fargo — IMDb 8.8
+   Арка: Season 1 — Lorne Malvo
+   Серії: S1 1–10
+   10 із 51 серій → пропускаєш 41
+
+7. Fargo — IMDb 8.8
+   Арка: Season 2 — Sioux Falls
+   Серії: S2 1–10
+   10 із 51 серій → пропускаєш 41
+
+8. Fargo — IMDb 8.8
+   Арка: Season 5 — Minnesota 2019
+   Серії: S5 1–10
+   10 із 51 серій → пропускаєш 41
+
+9. True Detective — IMDb 8.9
+   Арка: Season 1 — Rust & Marty
+   Серії: S1 1–8
+   8 із 30 серій → пропускаєш 22
+
+10. True Detective — IMDb 8.9
+   Арка: Season 3 — Wayne Hays
+   Серії: S3 1–8
+   8 із 30 серій → пропускаєш 22
+
+НЕ ПІДХОДЯТЬ за твоїм правилом (нема філерів або нема чіткої арки):
+Breaking Bad, Better Call Saul, Chernobyl, Severance, Dark, The Wire, The Sopranos,
+Game of Thrones, Succession, Bluey, Taskmaster, Seinfeld, Friends, документалки, аніме-серіали
+з безперервним сюжетом (Attack on Titan, FMAB), шоу без сюжету (QI, Top Gear).
+
+ПИТАННЯ: Fargo/True Detective — антологія, тому арка = сезон. Це ок чи теж вважати 'дивись сезон'?

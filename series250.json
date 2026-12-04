@@ -1,0 +1,5640 @@
+[
+ {
+  "rank": 1,
+  "name": "Breaking Bad",
+  "year": 2008,
+  "rating": 9.5,
+  "tvmaze": 169,
+  "premiered": "2008-01-20",
+  "ended": "2019-10-11",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p><b>Breaking Bad</b> follows protagonist Walter White, a chemistry teacher who lives in New Mexico with his wife and teenage son who has cerebral palsy. White is diagnosed with Stage III cancer and given a prognosis of two years left to live. With a new sense of fearlessness based on his medical prognosis, and a desire to secure his family's financial security, White chooses to enter a dangerous",
+  "seasons": {
+   "1": 7,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 16
+  },
+  "total": 62,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253519.jpg"
+ },
+ {
+  "rank": 2,
+  "name": "Planet Earth II",
+  "year": 2016,
+  "rating": 9.4,
+  "tvmaze": 22036,
+  "premiered": "2016-11-06",
+  "ended": "2016-12-11",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>David Attenborough presents a documentary series exploring how animals meet the challenges of surviving in the most iconic habitats on earth.</p>",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/87/219457.jpg"
+ },
+ {
+  "rank": 3,
+  "name": "Planet Earth",
+  "year": 2006,
+  "rating": 9.4,
+  "tvmaze": 768,
+  "premiered": "2006-03-05",
+  "ended": "2006-12-10",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>David Attenborough celebrates the amazing variety of the natural world in this epic documentary series, filmed over four years across 64 different countries.</p>",
+  "seasons": {
+   "1": 11
+  },
+  "total": 11,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/15320.jpg"
+ },
+ {
+  "rank": 4,
+  "name": "Band of Brothers",
+  "year": 2001,
+  "rating": 9.4,
+  "tvmaze": 465,
+  "premiered": "2001-09-09",
+  "ended": "2001-11-04",
+  "genres": [
+   "Drama",
+   "Action",
+   "War"
+  ],
+  "summary": "<p>Drawn from interviews with survivors of Easy Company, as well as their journals and letters, <b>Band of Brothers</b> chronicles the experiences of these men from paratrooper training in Georgia through the end of the war. As an elite rifle company parachuting into Normandy early on D-Day morning, participants in the Battle of the Bulge, and witness to the horrors of war, the men of Easy knew ex",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/201679.jpg"
+ },
+ {
+  "rank": 5,
+  "name": "Chernobyl",
+  "year": 2019,
+  "rating": 9.3,
+  "tvmaze": 30770,
+  "premiered": "2019-05-06",
+  "ended": "2019-06-03",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p><b>Chernobyl</b> dramatizes the true story of one of the worst man-made catastrophes in history and tells of the brave men and women who sacrificed to save Europe from unimaginable disaster. The miniseries focuses on the heartbreaking scope of the nuclear plant disaster that occurred in Ukraine in April 1986, revealing how and why it happened and telling the shocking, remarkable stories of the ",
+  "seasons": {
+   "1": 5
+  },
+  "total": 5,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/193/482599.jpg"
+ },
+ {
+  "rank": 6,
+  "name": "Avatar: The Last Airbender",
+  "year": 2005,
+  "rating": 9.3,
+  "tvmaze": 38753,
+  "premiered": "2024-02-22",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p>A young boy known as the Avatar must master the four elemental powers to save a world at war — and fight a ruthless enemy bent on stopping him.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 7
+  },
+  "total": 15,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/633/1582667.jpg"
+ },
+ {
+  "rank": 7,
+  "name": "The Wire",
+  "year": 2002,
+  "rating": 9.3,
+  "tvmaze": 179,
+  "premiered": "2002-06-02",
+  "ended": "2008-03-09",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>The first season of <b>The Wire</b> (2002) concentrated on the often-futile efforts of police to infiltrate a West Baltimore drug ring headed by Avon Barksdale and his lieutenant, Stringer Bell. In Seasons Two and Three, as the Barksdale investigation escalated, new storylines involving pressures on the working class and the city's political leadership were introduced. Season Four focused on th",
+  "seasons": {
+   "1": 13,
+   "2": 12,
+   "3": 12,
+   "4": 13,
+   "5": 10
+  },
+  "total": 60,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/504/1260189.jpg"
+ },
+ {
+  "rank": 8,
+  "name": "The Sopranos",
+  "year": 1999,
+  "rating": 9.2,
+  "tvmaze": 527,
+  "premiered": "1999-01-10",
+  "ended": "2007-06-10",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p><b>The Sopranos</b>, writer-producer-director David Chase's extraordinary television series, is nominally an urban gangster drama, but its true impact strikes closer to home: Like 1999's other screen touchstone, American Beauty, the HBO series chronicles a dysfunctional, suburban American family in bold relief. And for protagonist Tony Soprano, there's the added complexity posed by heading twin",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13,
+   "6": 21
+  },
+  "total": 86,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/11341.jpg"
+ },
+ {
+  "rank": 9,
+  "name": "Blue Planet II",
+  "year": 2017,
+  "rating": 9.3,
+  "tvmaze": 25504,
+  "premiered": "2017-10-29",
+  "ended": "2017-12-10",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>Wildlife documentary series, presented and narrated by David Attenborough, exploring the planet's oceans.</p>",
+  "seasons": {
+   "1": 7
+  },
+  "total": 7,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/133/332926.jpg"
+ },
+ {
+  "rank": 10,
+  "name": "Cosmos: A Spacetime Odyssey",
+  "year": 2014,
+  "rating": 9.2,
+  "tvmaze": 1128,
+  "premiered": "1980-09-28",
+  "ended": "2020-04-20",
+  "genres": [
+   "Mystery",
+   "Nature",
+   "History"
+  ],
+  "summary": "<p>Hosted by renowned astrophysicist Neil deGrasse Tyson, <b>Cosmos</b> will explore how we discovered the laws of nature and found our coordinates in space and time. It will bring to life never-before-told stories of the heroic quest for knowledge and transport viewers to new worlds and across the universe for a vision of the cosmos on the grandest scale. Cosmos will invent new modes of scientifi",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13
+  },
+  "total": 39,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/402/1006408.jpg"
+ },
+ {
+  "rank": 11,
+  "name": "Cosmos",
+  "year": 1980,
+  "rating": 9.3,
+  "tvmaze": 1128,
+  "premiered": "1980-09-28",
+  "ended": "2020-04-20",
+  "genres": [
+   "Mystery",
+   "Nature",
+   "History"
+  ],
+  "summary": "<p>Hosted by renowned astrophysicist Neil deGrasse Tyson, <b>Cosmos</b> will explore how we discovered the laws of nature and found our coordinates in space and time. It will bring to life never-before-told stories of the heroic quest for knowledge and transport viewers to new worlds and across the universe for a vision of the cosmos on the grandest scale. Cosmos will invent new modes of scientifi",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13
+  },
+  "total": 39,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/402/1006408.jpg"
+ },
+ {
+  "rank": 12,
+  "name": "Our Planet",
+  "year": 2019,
+  "rating": 9.2,
+  "tvmaze": 17868,
+  "premiered": "2019-04-05",
+  "ended": "2023-06-14",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>Experience our planet's natural beauty and examine how climate change impacts all living creatures in this ambitious documentary of spectacular scope.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 4
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/606/1516540.jpg"
+ },
+ {
+  "rank": 13,
+  "name": "Game of Thrones",
+  "year": 2011,
+  "rating": 9.2,
+  "tvmaze": 82,
+  "premiered": "2011-04-17",
+  "ended": "2019-05-19",
+  "genres": [
+   "Drama",
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p>Based on the bestselling book series <i>A Song of Ice and Fire</i> by George R.R. Martin, this sprawling new HBO drama is set in a world where summers span decades and winters can last a lifetime. From the scheming south and the savage eastern lands, to the frozen north and ancient Wall that protects the realm from the mysterious darkness beyond, the powerful families of the Seven Kingdoms are ",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 10,
+   "7": 7,
+   "8": 6
+  },
+  "total": 73,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/498/1245274.jpg"
+ },
+ {
+  "rank": 14,
+  "name": "Bluey",
+  "year": 2018,
+  "rating": 9.2,
+  "tvmaze": 41821,
+  "premiered": "2018-10-01",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Children"
+  ],
+  "summary": "<p>Bluey is an inexhaustible six year-old Blue Heeler dog, who loves to play and turns everyday family life into extraordinary adventures, developing her imagination as well as her mental, physical and emotional resilience.</p>",
+  "seasons": {
+   "1": 52,
+   "2": 52,
+   "3": 49
+  },
+  "total": 153,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/512/1281879.jpg"
+ },
+ {
+  "rank": 15,
+  "name": "The World at War",
+  "year": 1973,
+  "rating": 9.2,
+  "tvmaze": 3291,
+  "premiered": "1973-10-31",
+  "ended": "1974-05-08",
+  "genres": [
+   "War",
+   "History"
+  ],
+  "summary": "<p>Laurence Olivier narrates the landmark 26-part British documentary series telling the story of World War II, profiling its main campaigns and highlighting the human cost on all sides of the conflict.</p>",
+  "seasons": {
+   "1": 26
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/17/43921.jpg"
+ },
+ {
+  "rank": 16,
+  "name": "Attack on Titan",
+  "year": 2013,
+  "rating": 9.1,
+  "tvmaze": 919,
+  "premiered": "2013-04-07",
+  "ended": "2023-11-05",
+  "genres": [
+   "Action",
+   "Anime",
+   "Fantasy",
+   "Horror"
+  ],
+  "summary": "<p>Known in Japan as Shingeki no Kyojin, many years ago, the last remnants of humanity were forced to retreat behind the towering walls of a fortified city to escape the massive, man-eating Titans that roamed the land outside their fortress. Only the heroic members of the Scouting Legion dared to stray beyond the safety of the walls – but even those brave warriors seldom returned alive. Those with",
+  "seasons": {
+   "1": 25,
+   "2": 12,
+   "3": 22,
+   "4": 30
+  },
+  "total": 89,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1582290.jpg"
+ },
+ {
+  "rank": 17,
+  "name": "Fullmetal Alchemist: Brotherhood",
+  "year": 2009,
+  "rating": 9.1,
+  "tvmaze": 2071,
+  "premiered": "2009-04-05",
+  "ended": "2010-07-04",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p><b>Fullmetal Alchemist: Brotherhood</b> is set in a fictional world where alchemy – the transmutation of raw materials into objects – is science, and the way of life. The series follows the Elric brothers, Edward and Alphonse, on their perilous journey in search of the legendary \"Philosopher's Stone\". They set forth hoping that the magical artifact can restore their bodies after a failed attemp",
+  "seasons": {
+   "1": 64
+  },
+  "total": 64,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/485/1214095.jpg"
+ },
+ {
+  "rank": 18,
+  "name": "Life",
+  "year": 2009,
+  "rating": 9.1,
+  "tvmaze": 1035,
+  "premiered": "2007-09-26",
+  "ended": "2009-04-08",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>A detective gets a second chance after serving twelve years in prison for a crime he did not commit. </p>",
+  "seasons": {
+   "1": 11,
+   "2": 21
+  },
+  "total": 32,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/16786.jpg"
+ },
+ {
+  "rank": 19,
+  "name": "The Last Dance",
+  "year": 2020,
+  "rating": 9.0,
+  "tvmaze": 40358,
+  "premiered": "2020-04-19",
+  "ended": "2020-05-17",
+  "genres": [
+   "Drama",
+   "Sports"
+  ],
+  "summary": "<p><b>The Last Dance</b> chronicles Michael Jordan and the 1990s Chicago Bulls, one of the greatest icons and most successful dynasties in sports history.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/252/632118.jpg"
+ },
+ {
+  "rank": 20,
+  "name": "The Twilight Zone",
+  "year": 1959,
+  "rating": 9.0,
+  "tvmaze": 787,
+  "premiered": "1959-10-02",
+  "ended": "1964-06-19",
+  "genres": [
+   "Science-Fiction",
+   "Mystery",
+   "Supernatural"
+  ],
+  "summary": "<p>A groundbreaking series by Rod Serling, this half-hour anthology featured tales of the strange, the macabre, and the unusual. Some were science fiction, some were supernatural, and some defied easy categorization.This five-season series is best known for its twist endings. Many of the stories were written by Serling himself, others were crafted by Richard Matheson, Charles Beaumont, Earl Hammer",
+  "seasons": {
+   "1": 36,
+   "2": 29,
+   "3": 37,
+   "4": 18,
+   "5": 36
+  },
+  "total": 156,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/398/996733.jpg"
+ },
+ {
+  "rank": 21,
+  "name": "The Vietnam War",
+  "year": 2017,
+  "rating": 9.1,
+  "tvmaze": 23451,
+  "premiered": "2017-09-17",
+  "ended": "2017-09-28",
+  "genres": [
+   "War",
+   "History"
+  ],
+  "summary": "<p>In an immersive 360-degree narrative, Ken Burns and Lynn Novick tell the epic story of the Vietnam War as it has never before been told on film. <b>The Vietnam War</b> features testimony from nearly 100 witnesses.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/170/426131.jpg"
+ },
+ {
+  "rank": 22,
+  "name": "Rick and Morty",
+  "year": 2013,
+  "rating": 9.0,
+  "tvmaze": 216,
+  "premiered": "2013-12-02",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>Rick is a mentally gifted, but sociopathic and alcoholic scientist and a grandfather to Morty; an awkward, impressionable, and somewhat spineless teenage boy. Rick moves into the family home of Morty, where he immediately becomes a bad influence.</p>",
+  "seasons": {
+   "1": 11,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 10,
+   "7": 10,
+   "8": 10,
+   "9": 10
+  },
+  "total": 91,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/626/1566363.jpg"
+ },
+ {
+  "rank": 23,
+  "name": "Sherlock",
+  "year": 2010,
+  "rating": 9.0,
+  "tvmaze": 335,
+  "premiered": "2010-07-25",
+  "ended": "2017-01-15",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>Sherlock Holmes and Dr. John Watson's adventures in 21st Century London. A thrilling, funny, fast-paced contemporary reimagining of the Arthur Conan Doyle classic.</p>",
+  "seasons": {
+   "1": 3,
+   "2": 3,
+   "3": 3,
+   "4": 3
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/171/428042.jpg"
+ },
+ {
+  "rank": 24,
+  "name": "Batman: The Animated Series",
+  "year": 1992,
+  "rating": 9.0,
+  "tvmaze": 757,
+  "premiered": "1992-09-05",
+  "ended": "1998-03-17",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>Experience the thrills of vigilante justice as millionaire playboy Bruce Wayne and alter-ego Batman protect the streets of Gotham City from a host of villains including archnemesis The Joker, deadly-beautiful Poison Ivy and primitive Killer Croc in a fresh take on super hero storytelling. Intelligent, dramatic stories, unique characters and sharp dialog shaped this edgy TV series into an Emmy®-",
+  "seasons": {
+   "1": 60,
+   "2": 10,
+   "3": 10,
+   "4": 5
+  },
+  "total": 85,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/202273.jpg"
+ },
+ {
+  "rank": 25,
+  "name": "Better Call Saul",
+  "year": 2015,
+  "rating": 9.0,
+  "tvmaze": 618,
+  "premiered": "2015-02-08",
+  "ended": "2022-08-15",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Legal"
+  ],
+  "summary": "<p><b>Better Call Saul</b> is the prequel to the award-winning series Breaking Bad, set six years before Saul Goodman became Walter White's lawyer. When we meet him, the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and often against, Jimmy is \"fixer\" Mike Ehrmantraut, ",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 13
+  },
+  "total": 63,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253515.jpg"
+ },
+ {
+  "rank": 26,
+  "name": "The Office",
+  "year": 2005,
+  "rating": 9.0,
+  "tvmaze": 526,
+  "premiered": "2005-03-24",
+  "ended": "2013-05-16",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Steve Carell stars in <b>The Office</b>, a fresh and funny mockumentary-style glimpse into the daily interactions of the eccentric workers at the Dunder Mifflin paper supply company. Based on the smash-hit British series of the same name and adapted for American Television by Greg Daniels, this fast-paced comedy parodies contemporary American water-cooler culture. Earnest but clueless regional ",
+  "seasons": {
+   "1": 6,
+   "2": 22,
+   "3": 25,
+   "4": 19,
+   "5": 28,
+   "6": 26,
+   "7": 27,
+   "8": 24,
+   "9": 25
+  },
+  "total": 202,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg"
+ },
+ {
+  "rank": 27,
+  "name": "Arcane",
+  "year": 2021,
+  "rating": 9.0,
+  "tvmaze": 55138,
+  "premiered": "2021-11-06",
+  "ended": "2024-11-23",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p>Set in utopian Piltover and the oppressed underground of Zaun, the story follows the origins of two iconic League champions — and the power that will tear them apart.</p>",
+  "seasons": {
+   "1": 9,
+   "2": 9
+  },
+  "total": 18,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340287.jpg"
+ },
+ {
+  "rank": 28,
+  "name": "The Blue Planet",
+  "year": 2001,
+  "rating": 9.0,
+  "tvmaze": 7103,
+  "premiered": "2001-09-12",
+  "ended": "2001-10-31",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>The BBC spent five years and $10 million to produce this landmark exploration of the ocean, a world we know less about than the moon. We go further out and deeper down to show you things that have never been seen before. <b>The Blue Planet</b> reveals the sea and its communities at their most fearsome and alluring. Until now, we've only touched the surface...</p>",
+  "seasons": {
+   "1": 8
+  },
+  "total": 8,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/26/66452.jpg"
+ },
+ {
+  "rank": 29,
+  "name": "Clarkson's Farm",
+  "year": 2021,
+  "rating": 9.0,
+  "tvmaze": 55352,
+  "premiered": "2021-06-11",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "summary": "<p>Jeremy Clarkson looks into the real life of a farmer as he is faced with the challenges of running a successful farm and farm shop at his own farm, Diddly Squat Farm.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 8
+  },
+  "total": 40,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/628/1571785.jpg"
+ },
+ {
+  "rank": 30,
+  "name": "Hunter X Hunter",
+  "year": 2011,
+  "rating": 9.0,
+  "tvmaze": 1536,
+  "premiered": "2011-10-02",
+  "ended": "2014-09-24",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p>Remake of the 1999 TV series of Hunter x Hunter based on the manga by Togashi Yoshihiro. A Hunter is one who travels the world doing all sorts of dangerous tasks. From capturing criminals to searching deep within uncharted lands for any lost treasures. Gon is a young boy whose father disappeared long ago, being a Hunter. He believes if he could also follow his father's path, he could one day re",
+  "seasons": {
+   "1": 148
+  },
+  "total": 148,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/223/559165.jpg"
+ },
+ {
+  "rank": 31,
+  "name": "Scam 1992: The Harshad Mehta Story",
+  "year": 2020,
+  "rating": 9.2,
+  "tvmaze": 51127,
+  "premiered": "2020-10-08",
+  "ended": "2020-10-09",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p>'Scam' is about the major scandals that shook India and are remembered as some of the most notorious crimes of the country. Set in 1980's and 90's Bombay, Scam 1992 follows the life of Harshad Mehta - the infamous \"Bachchan of BSE\". It was a rags-to-riches story till financial journalist Sucheta Dalal exposed Harshad as the man behind India's biggest financial scam. After his arrest, the stock ",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/521/1304758.jpg"
+ },
+ {
+  "rank": 32,
+  "name": "Frozen Planet",
+  "year": 2011,
+  "rating": 9.0,
+  "tvmaze": 4000,
+  "premiered": "2011-10-26",
+  "ended": "2011-12-07",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>David Attenborough travels to the end of the earth, taking viewers on an extraordinary journey across the polar regions of our planet.</p>",
+  "seasons": {
+   "1": 7
+  },
+  "total": 7,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/19/49291.jpg"
+ },
+ {
+  "rank": 33,
+  "name": "Only Fools and Horses",
+  "year": 1981,
+  "rating": 9.0,
+  "tvmaze": 2094,
+  "premiered": "1981-09-08",
+  "ended": "2003-12-25",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Classic John Sullivan sitcom set in south London, centred on hapless market trader Del Boy, his brother Rodney, the rest of the Trotter clan and a host of Peckham characters.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 7,
+   "3": 7,
+   "4": 7,
+   "5": 6,
+   "6": 6,
+   "7": 6
+  },
+  "total": 45,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/29077.jpg"
+ },
+ {
+  "rank": 34,
+  "name": "Human Planet",
+  "year": 2011,
+  "rating": 9.0,
+  "tvmaze": 1654,
+  "premiered": "2011-01-13",
+  "ended": "2011-03-03",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>Following in the footsteps of <i>Planet Earth</i> and <i>Life</i>, this epic eight-part blockbuster is a breathtaking celebration of the amazing, complex, profound and sometimes challenging relationship between humankind and nature. Humans are the ultimate animals – the most successful species on the planet. From the frozen Arctic to steamy rainforests, from tiny islands in vast oceans to parch",
+  "seasons": {
+   "1": 8
+  },
+  "total": 8,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/408/1021304.jpg"
+ },
+ {
+  "rank": 35,
+  "name": "The Beatles Anthology",
+  "year": 1995,
+  "rating": 9.1,
+  "tvmaze": 26701,
+  "premiered": "1995-11-11",
+  "ended": "2025-11-28",
+  "genres": [
+   "Music"
+  ],
+  "summary": "<p>This series is a documentary on the life and times of the Beatles. It features clips from many of their songs as well as in-depth descriptions of their songs, tours, and lives.</p>",
+  "seasons": {
+   "1": 9
+  },
+  "total": 9,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/105/262887.jpg"
+ },
+ {
+  "rank": 36,
+  "name": "The Civil War",
+  "year": 1990,
+  "rating": 9.0,
+  "tvmaze": 8246,
+  "premiered": "1990-09-23",
+  "ended": "1990-09-27",
+  "genres": [
+   "War",
+   "History"
+  ],
+  "summary": "<p>Between 1861 and 1865, Americans made war on each other and killed each other in great numbers - if only to become the kind of country that could no longer conceive of how that was possible. What began as a bitter dispute over Union and States' Rights, ended as a struggle over the meaning of freedom in America.</p>",
+  "seasons": {
+   "1": 9
+  },
+  "total": 9,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/205/512570.jpg"
+ },
+ {
+  "rank": 37,
+  "name": "Dexter: Resurrection",
+  "year": 2025,
+  "rating": 9.0,
+  "tvmaze": 78665,
+  "premiered": "2025-07-11",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>Dexter Morgan awakens from a coma and sets out for New York City, determined to find Harrison and make things right. But when Miami Metro's Angel Batista arrives with questions, Dexter realizes his past is catching up to him fast.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10
+  },
+  "total": 20,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/649/1623432.jpg"
+ },
+ {
+  "rank": 38,
+  "name": "As If",
+  "year": 2021,
+  "rating": 9.0,
+  "tvmaze": 12472,
+  "premiered": "2001-01-22",
+  "ended": "2004-07-31",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p><b>As If</b> was a British comedy-drama series broadcast on Channel 4 in the UK. The series focused on six young adults who lived in London. Each episode was presented from a different character's point of view, which up to that point in time had never been done before in a comedy-drama television show.</p>",
+  "seasons": {
+   "1": 18,
+   "2": 20,
+   "3": 18,
+   "4": 20
+  },
+  "total": 76,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/42/106409.jpg"
+ },
+ {
+  "rank": 39,
+  "name": "Gravity Falls",
+  "year": 2012,
+  "rating": 8.9,
+  "tvmaze": 396,
+  "premiered": "2012-06-15",
+  "ended": "2016-02-15",
+  "genres": [
+   "Adventure",
+   "Mystery",
+   "Supernatural"
+  ],
+  "summary": "<p>Twin brother and sister Dipper and Mabel Pines are in for an unexpected adventure when they spend the summer with their great Uncle in the mysterious town of Gravity Falls, Oregon.</p>",
+  "seasons": {
+   "1": 20,
+   "2": 20
+  },
+  "total": 40,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/6140.jpg"
+ },
+ {
+  "rank": 40,
+  "name": "The Pitt",
+  "year": 2025,
+  "rating": 8.9,
+  "tvmaze": 75632,
+  "premiered": "2025-01-09",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Medical"
+  ],
+  "summary": "<p><b>The Pitt</b> is a realistic examination of the challenges facing healthcare workers in today's America as seen through the lens of the frontline heroes working in a modern-day hospital in Pittsburgh, Pennsylvania. Each episode follows an hour of Dr. Robby's 15-hour shift as the chief attendant in Pittsburgh Trauma Medical Hospital's emergency room.</p>",
+  "seasons": {
+   "1": 15,
+   "2": 15,
+   "3": 1
+  },
+  "total": 31,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/606/1516776.jpg"
+ },
+ {
+  "rank": 41,
+  "name": "Firefly",
+  "year": 2002,
+  "rating": 8.9,
+  "tvmaze": 180,
+  "premiered": "2002-09-20",
+  "ended": "2002-12-20",
+  "genres": [
+   "Drama",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>Five hundred years in the future, a renegade crew aboard a small spacecraft tries to survive as they travel the unknown parts of the galaxy and evade warring factions as well as authority agents out to get them.</p>",
+  "seasons": {
+   "1": 14
+  },
+  "total": 14,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/2600.jpg"
+ },
+ {
+  "rank": 42,
+  "name": "Death Note",
+  "year": 2006,
+  "rating": 8.9,
+  "tvmaze": 40,
+  "premiered": "2006-10-03",
+  "ended": "2007-06-26",
+  "genres": [
+   "Anime",
+   "Fantasy",
+   "Thriller"
+  ],
+  "summary": "<p><b>Death Note </b>is an anime series based around a manga of the same name whereby a human finds a death god's notebook. Any person's name written in this notebook will die. The main character who finds this noteboook is Light Yagami who faces off against an unfaced character named L who tries to challenge him.</p>",
+  "seasons": {
+   "1": 37
+  },
+  "total": 37,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/499/1249019.jpg"
+ },
+ {
+  "rank": 43,
+  "name": "Taskmaster",
+  "year": 2015,
+  "rating": 9.0,
+  "tvmaze": 2955,
+  "premiered": "2015-07-28",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Greg Davies is the <b>Taskmaster </b>who, with the help of his right-hand man, Alex, sets out to test the wiles, wit and wisdom of five hyper competitive comedians through a series of ingenious challenges. With the chance to be crowned show champion, rivalry amongst the comedians is encouraged, dodgy tactics rewarded and bribes accepted.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 5,
+   "3": 5,
+   "4": 8,
+   "5": 8,
+   "6": 10,
+   "7": 10,
+   "8": 10,
+   "9": 10,
+   "10": 10,
+   "11": 10,
+   "12": 10,
+   "13": 10,
+   "14": 10,
+   "15": 10,
+   "16": 10,
+   "17": 10,
+   "18": 10,
+   "19": 10,
+   "20": 10,
+   "21": 10,
+   "22": 10
+  },
+  "total": 202,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/639/1599040.jpg"
+ },
+ {
+  "rank": 44,
+  "name": "Frieren: Beyond Journey's End",
+  "year": 2023,
+  "rating": 8.9,
+  "tvmaze": 69956,
+  "premiered": "2023-09-29",
+  "ended": null,
+  "genres": [
+   "Anime"
+  ],
+  "summary": "<p>The mage Frieren defeated the Demon King alongside the hero Himmel's party after a 10-year quest. Peace was restored to the kingdom. Because she is an elf, she is able to live over a thousand years. She promises Himmel and the others that she will be back to see them and then sets out on a journey by herself. Fifty years later, Frieren goes to visit Himmel and the others. She remained unchanged",
+  "seasons": {
+   "1": 28,
+   "2": 10
+  },
+  "total": 38,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/479/1198409.jpg"
+ },
+ {
+  "rank": 45,
+  "name": "Nathan for You",
+  "year": 2013,
+  "rating": 8.9,
+  "tvmaze": 3136,
+  "premiered": "2013-02-28",
+  "ended": "2017-11-09",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Nathan Fielder is a business advisor who implements strategies that no traditional consultant would dare attempt. Whether it's creating a coffee shop called Dumb Starbucks, inventing a poo-flavored yogurt or staging an elaborate video where a pig saves a goat, no idea is too daring. And while Nathan's efforts may not always succeed, they always have big results. This is <b>Nathan for You</b>.</",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 7
+  },
+  "total": 31,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/326/816434.jpg"
+ },
+ {
+  "rank": 46,
+  "name": "The Beatles: Get Back",
+  "year": 2021,
+  "rating": 8.9,
+  "tvmaze": 55965,
+  "premiered": "2021-11-25",
+  "ended": "2021-11-27",
+  "genres": [
+   "Music",
+   "History"
+  ],
+  "summary": "<p><b>The Beatles: Get Back</b> takes audiences back in time to the band's intimate recording sessions during a pivotal moment in music history. The documentary showcases the warmth, camaraderie and creative genius that defined the legacy of the iconic foursome, compiled from over 60 hours of unseen footage shot in January 1969 (by Michael Lindsay-Hogg) and more than 150 hours of unheard audio, al",
+  "seasons": {
+   "1": 3
+  },
+  "total": 3,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/379/948990.jpg"
+ },
+ {
+  "rank": 47,
+  "name": "Seinfeld",
+  "year": 1989,
+  "rating": 8.8,
+  "tvmaze": 530,
+  "premiered": "1989-07-05",
+  "ended": "1998-05-14",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Seinfeld</b> is the story of a fictionalized version of stand-up comedian Jerry Seinfeld, his life in New York City and his quirky group of friends who join him in wrestling with life's most perplexing, yet often trivial questions. Often described as \"a show about nothing,\" Seinfeld mines the humor in life's mundane situations like waiting in line, searching for a lost item, or the trials an",
+  "seasons": {
+   "1": 5,
+   "2": 12,
+   "3": 23,
+   "4": 24,
+   "5": 22,
+   "6": 24,
+   "7": 24,
+   "8": 22,
+   "9": 24
+  },
+  "total": 180,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/83/207960.jpg"
+ },
+ {
+  "rank": 48,
+  "name": "Cowboy Bebop",
+  "year": 1998,
+  "rating": 8.9,
+  "tvmaze": 1121,
+  "premiered": "1998-10-24",
+  "ended": "2001-09-01",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Science-Fiction"
+  ],
+  "summary": "<p>In the year 2071, the crew of the spaceship Bebop travel the solar system trying to apprehend bounties. In the slang of the era, \"Cowboys\" are bounty hunters. Most episodes revolve around a specific bounty, but the show often shares its focus with the pasts of one of each of the four main characters and of more general past events, which are revealed and brought together as the series progresse",
+  "seasons": {
+   "1": 26
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/178/446548.jpg"
+ },
+ {
+  "rank": 49,
+  "name": "True Detective",
+  "year": 2014,
+  "rating": 8.8,
+  "tvmaze": 5,
+  "premiered": "2014-01-12",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p>Touch darkness and darkness touches you back. <b>True Detective</b> centers on troubled cops and the investigations that drive them to the edge. Each season features a new cast and a new case.</p><p><i><b>True Detective</b></i> is an American anthology crime drama television series created and written by Nic Pizzolatto. </p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 6
+  },
+  "total": 30,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/490/1226764.jpg"
+ },
+ {
+  "rank": 50,
+  "name": "Dekalog",
+  "year": 1989,
+  "rating": 8.9,
+  "tvmaze": 13173,
+  "premiered": "1989-12-10",
+  "ended": "1990-07-06",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>Ten television drama films, each one based on one of the Ten Commandments.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/193/482555.jpg"
+ },
+ {
+  "rank": 51,
+  "name": "Apocalypse: The Second World War",
+  "year": 2009,
+  "rating": 8.9,
+  "tvmaze": 4003,
+  "premiered": "2009-09-08",
+  "ended": "2009-09-22",
+  "genres": [
+   "War",
+   "History"
+  ],
+  "summary": "<p><b>Apocalypse: La 2e Guerre mondiale</b> is the story of World War II, told in painstakingly digitally colorized and evocative footage, and through the personal testimony of those who were there. More than six hundred hours of video taken by front-line soldiers, top-secret operatives, resistance fighters, and private citizens have been declassified and restored in full-color high definition. Th",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/19/49300.jpg"
+ },
+ {
+  "rank": 52,
+  "name": "Fargo",
+  "year": 2014,
+  "rating": 8.8,
+  "tvmaze": 32,
+  "premiered": "2014-04-15",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Crime"
+  ],
+  "summary": "<p><b>Fargo </b>is a seasonal anthology crime drama with some dark comical elements, inspired by the film <i>Fargo</i> written by the Coen brothers. Each season follows a new case and new characters, all entrenched in the trademark humor, murder and \"Minnesota nice\" that has made the film an enduring classic.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 11,
+   "5": 10
+  },
+  "total": 51,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/487/1219631.jpg"
+ },
+ {
+  "rank": 53,
+  "name": "One Piece",
+  "year": 1999,
+  "rating": 9.0,
+  "tvmaze": 46065,
+  "premiered": "2023-08-31",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p>With his straw hat and ragtag crew, young pirate Monkey D. Luffy goes on an epic voyage for treasure in this live-action adaptation of the popular manga.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/617/1543011.jpg"
+ },
+ {
+  "rank": 54,
+  "name": "Africa",
+  "year": 2013,
+  "rating": 8.9,
+  "tvmaze": 4842,
+  "premiered": "2013-01-02",
+  "ended": "2013-02-06",
+  "genres": [
+   "Nature"
+  ],
+  "summary": "<p>David Attenborough takes a breathtaking journey through the vast and diverse continent of Africa as it has never been seen before.</p>",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/53336.jpg"
+ },
+ {
+  "rank": 55,
+  "name": "The West Wing",
+  "year": 1999,
+  "rating": 8.9,
+  "tvmaze": 523,
+  "premiered": "1999-09-22",
+  "ended": "2006-05-14",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>The entire White House staff bristles with activity when it's learned that the President injured himself during a bicycle accident, and his absence becomes a factor as chief of staff Leo McGarry must juggle a host of impending crises, including a mass boatlift of Cuban refugees approaching the Florida coast and the reaction of conservative Christians to a controversial televised comment by depu",
+  "seasons": {
+   "1": 22,
+   "2": 22,
+   "3": 21,
+   "4": 23,
+   "5": 22,
+   "6": 22,
+   "7": 22
+  },
+  "total": 154,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/11284.jpg"
+ },
+ {
+  "rank": 56,
+  "name": "The Chosen",
+  "year": 2017,
+  "rating": 9.1,
+  "tvmaze": 47119,
+  "premiered": "2017-09-20",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p><b>The Chosen</b> is the first-ever-multi-season TV show about the life of Jesus. Created outside of the Hollywood system, The Chosen allows us to see Him through the eyes of those who knew him. No matter where you are at in your journey with Jesus Christ, this TV show is for you.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 8,
+   "6": 6
+  },
+  "total": 46,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615872.jpg"
+ },
+ {
+  "rank": 57,
+  "name": "When Life Gives You Tangerines",
+  "year": 2025,
+  "rating": 9.0,
+  "tvmaze": 74399,
+  "premiered": "2025-03-07",
+  "ended": "2025-03-28",
+  "genres": [
+   "Drama",
+   "Romance"
+  ],
+  "summary": "<p>In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs --- proving love endures across time.</p>",
+  "seasons": {
+   "1": 16
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/553/1383936.jpg"
+ },
+ {
+  "rank": 58,
+  "name": "Persona",
+  "year": 2018,
+  "rating": 8.9,
+  "tvmaze": 41759,
+  "premiered": "2019-04-11",
+  "ended": "2019-04-11",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>An exploration of different personas in an eclectic collection of four works by critically acclaimed Korean directors.</p>",
+  "seasons": {
+   "1": 4
+  },
+  "total": 4,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/191/478698.jpg"
+ },
+ {
+  "rank": 59,
+  "name": "Friends",
+  "year": 1994,
+  "rating": 8.8,
+  "tvmaze": 431,
+  "premiered": "1994-09-22",
+  "ended": "2004-05-06",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p>Six young (20-something) people from New York City (Manhattan), on their own and struggling to survive in the real world, find the companionship, comfort and support they get from each other to be the perfect antidote to the pressures of life.</p><p>This average group of buddies goes through massive mayhem, family trouble, past and future romances, fights, laughs, tears and surprises as they le",
+  "seasons": {
+   "1": 24,
+   "2": 24,
+   "3": 25,
+   "4": 24,
+   "5": 24,
+   "6": 25,
+   "7": 24,
+   "8": 24,
+   "9": 24,
+   "10": 18
+  },
+  "total": 236,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/41/104565.jpg"
+ },
+ {
+  "rank": 60,
+  "name": "When They See Us",
+  "year": 2019,
+  "rating": 8.8,
+  "tvmaze": 30202,
+  "premiered": "2019-05-31",
+  "ended": "2019-05-31",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>Five teens from Harlem become trapped in a nightmare when they're falsely accused of a brutal attack in Central Park. Based on the true story.</p>",
+  "seasons": {
+   "1": 4
+  },
+  "total": 4,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/244/610155.jpg"
+ },
+ {
+  "rank": 61,
+  "name": "It's Always Sunny in Philadelphia",
+  "year": 2005,
+  "rating": 8.8,
+  "tvmaze": 347,
+  "premiered": "2005-08-04",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>It's Always Sunny in Philadelphia</b> is an American comedy series about four friends in their late 20s with clear sociopathic tendencies who run an unsuccessful Irish bar, \"Paddy's Pub,\" in South Philadelphia. The series deals with a variety of controversial topics, including abortion, gun control, physical disabilities, racism, sexism, religion, the Israeli/Palestinian situation, terrorism",
+  "seasons": {
+   "1": 7,
+   "2": 10,
+   "3": 15,
+   "4": 13,
+   "5": 12,
+   "6": 13,
+   "7": 13,
+   "8": 10,
+   "9": 10,
+   "10": 10,
+   "11": 10,
+   "12": 10,
+   "13": 10,
+   "14": 10,
+   "15": 8,
+   "16": 8,
+   "17": 8,
+   "18": 10
+  },
+  "total": 187,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/636/1592247.jpg"
+ },
+ {
+  "rank": 62,
+  "name": "Vinland Saga",
+  "year": 2019,
+  "rating": 8.9,
+  "tvmaze": 42155,
+  "premiered": "2019-07-07",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime"
+  ],
+  "summary": "<p>For a thousand years, the Vikings have made quite a name and reputation for themselves as the strongest families with a thirst for violence. Thorfinn, the son of one of the Vikings' greatest warriors, spends his boyhood in a battlefield enhancing his skills in his adventure to redeem his most-desired revenge after his father was murdered.</p>",
+  "seasons": {
+   "1": 24,
+   "2": 24
+  },
+  "total": 48,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/508/1270295.jpg"
+ },
+ {
+  "rank": 63,
+  "name": "Bleach: Thousand-Year Blood War",
+  "year": 2022,
+  "rating": 9.0,
+  "tvmaze": 80375,
+  "premiered": "2022-10-10",
+  "ended": "2026-10-26",
+  "genres": [
+   "Action",
+   "Anime",
+   "Fantasy",
+   "War"
+  ],
+  "summary": "<p>After an awe-inspiring battle with Ichibei Hyousube—leader of the Soul Society's Royal Guard—the powerful Yhwach moves into the final stage of his master plan. He aims to slay the Soul King, the being whose very existence maintains the status quo of three worlds: Hueco Mundo, the Soul Society, and the realm of humans that Ichigo Kurosaki and his closest friends hail from. Conquering his own bou",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 14,
+   "4": 10
+  },
+  "total": 50,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/630/1575962.jpg"
+ },
+ {
+  "rank": 64,
+  "name": "Succession",
+  "year": 2018,
+  "rating": 8.8,
+  "tvmaze": 23470,
+  "premiered": "2018-06-03",
+  "ended": "2023-05-28",
+  "genres": [
+   "Drama",
+   "Family"
+  ],
+  "summary": "<p><b>Succession </b>follows the saga of the Roys, a fictional, American global-media family that is not only rich and powerful but also powerfully dysfunctional. The drama will explore family loyalty, international business and the perils of power in the 21st century.</p><p>Power, politics, money...it's all in the family in this provocative, funny series about a highly dysfunctional dynasty. When",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 9,
+   "4": 10
+  },
+  "total": 39,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/453/1134275.jpg"
+ },
+ {
+  "rank": 65,
+  "name": "TVF Pitchers",
+  "year": 2015,
+  "rating": 9.0,
+  "tvmaze": 7329,
+  "premiered": "2015-06-09",
+  "ended": "2022-12-23",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>Four friends Naveen Bansal (Naveen), Jitendra Maheshwari (Jitu), Yogendra Kumar (Yogi) and Saurabh Mandal (Mandal), decide to enter the start-up world by launching their own start-up. Things are kicked off by Naveen who, angry at not being given his due at work, resigns in a drunk state. At the same time, he receives news of his B-Plan reaching the final round of the NASSCOM start-up conclave. ",
+  "seasons": {
+   "1": 5,
+   "2": 5
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/27/67766.jpg"
+ },
+ {
+  "rank": 66,
+  "name": "BoJack Horseman",
+  "year": 2014,
+  "rating": 8.8,
+  "tvmaze": 184,
+  "premiered": "2014-08-22",
+  "ended": "2020-01-31",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>Meet the most beloved sitcom horse of the '90s, 20 years later. He's a curmudgeon with a heart of... not quite gold... but something like gold. Copper?</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 12,
+   "5": 12,
+   "6": 16
+  },
+  "total": 76,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/405/1012627.jpg"
+ },
+ {
+  "rank": 67,
+  "name": "Last Week Tonight with John Oliver",
+  "year": 2014,
+  "rating": 8.8,
+  "tvmaze": 263,
+  "premiered": "2014-04-27",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>On <b>Last Week Tonight with John Oliver</b>, John Oliver presents a satirical look at the week in news, politics and current events.</p>",
+  "seasons": {
+   "1": 24,
+   "2": 35,
+   "3": 30,
+   "4": 30,
+   "5": 30,
+   "6": 30,
+   "7": 30,
+   "8": 30,
+   "9": 30,
+   "10": 21,
+   "11": 30,
+   "12": 30,
+   "13": 30
+  },
+  "total": 380,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/615/1537812.jpg"
+ },
+ {
+  "rank": 68,
+  "name": "Curb Your Enthusiasm",
+  "year": 2000,
+  "rating": 8.8,
+  "tvmaze": 551,
+  "premiered": "2000-10-15",
+  "ended": "2024-04-07",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Curb Your Enthusiasm</b> stars <i>Seinfeld</i> co-creator Larry David as himself in an unsparing but tongue-in-cheek depiction of his life. Shot in a verite style and featuring celebrities playing themselves, the episodes are improvised by the actors from an outline created by David.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 10,
+   "7": 10,
+   "8": 10,
+   "9": 10,
+   "10": 10,
+   "11": 10,
+   "12": 10
+  },
+  "total": 120,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/500/1250735.jpg"
+ },
+ {
+  "rank": 69,
+  "name": "Panchayat",
+  "year": 2020,
+  "rating": 9.0,
+  "tvmaze": 47014,
+  "premiered": "2020-04-03",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p><b>Panchayat</b> captures the journey of engineering graduate Abhishek, who for lack of a better job option joins as secretary of a panchayat office in a remote village of Uttar Pradesh.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8
+  },
+  "total": 32,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/517/1293627.jpg"
+ },
+ {
+  "rank": 70,
+  "name": "Das Boot",
+  "year": 1985,
+  "rating": 8.8,
+  "tvmaze": 27344,
+  "premiered": "2018-11-23",
+  "ended": "2023-10-07",
+  "genres": [
+   "Drama",
+   "Thriller",
+   "War"
+  ],
+  "summary": "<p>An inexperienced U-boat crew has to survive a secret mission and a young German woman is torn between loyalty for her home country and the French resistance in the WWII drama.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 10,
+   "4": 6
+  },
+  "total": 32,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/493/1232739.jpg"
+ },
+ {
+  "rank": 71,
+  "name": "Monty Python's Flying Circus",
+  "year": 1969,
+  "rating": 8.8,
+  "tvmaze": 694,
+  "premiered": "1969-10-05",
+  "ended": "1974-12-05",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>And now for something completely different: <b>Monty Python's Flying Circus</b> was simply the most influential comedy program television has ever seen. Five Englishmen, all working under the constraints of conventional TV shows such as The Frost Report (for which the five Englishmen wrote), gathered together with an expatriate American in the spring of 1969 to break the rules. The result, firs",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 6
+  },
+  "total": 45,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/5/14980.jpg"
+ },
+ {
+  "rank": 72,
+  "name": "Fawlty Towers",
+  "year": 1975,
+  "rating": 8.8,
+  "tvmaze": 577,
+  "premiered": "1975-09-19",
+  "ended": "1979-10-25",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Fawlty Towers</b> is set in a fictional hotel in the seaside town of Torquay. The plots centre on tense, rude and put-upon owner Basil Fawlty, his bossy wife Sybil, comparatively normal chambermaid Polly, who is often the peacemaker and voice of reason, and hapless Spanish waiter Manuel, showing their attempts to run the hotel amidst farcical situations and an array of demanding and eccentri",
+  "seasons": {
+   "1": 6,
+   "2": 6
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/11842.jpg"
+ },
+ {
+  "rank": 73,
+  "name": "Dragon Ball Z",
+  "year": 1996,
+  "rating": 8.8,
+  "tvmaze": 2103,
+  "premiered": "1989-04-26",
+  "ended": "1996-01-31",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p>Part 2 of the Dragonball madness, this story starts when Goku is an adult and introduces him to his Saiyan origin. The main theme of Dragonball Z is fighting although it still retains aspects of the humor and adventure from the previous Dragonball series. Characters develop as they grow, mature, and some even have children! Many of Goku's former enemies become his friend they band together to f",
+  "seasons": {
+   "1": 39,
+   "2": 35,
+   "3": 33,
+   "4": 32,
+   "5": 26,
+   "6": 29,
+   "7": 25,
+   "8": 34,
+   "9": 38
+  },
+  "total": 291,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/29190.jpg"
+ },
+ {
+  "rank": 74,
+  "name": "Gullak",
+  "year": 2019,
+  "rating": 9.0,
+  "tvmaze": 53238,
+  "premiered": "2019-06-27",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p>Santosh Mishra, an employee at the electricity division, leads a content life with his wife and sons. However, their everyday banter strengthens their relationship.</p>",
+  "seasons": {
+   "1": 5,
+   "2": 5,
+   "3": 5,
+   "4": 5,
+   "5": 4
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/522/1306547.jpg"
+ },
+ {
+  "rank": 75,
+  "name": "Blackadder Goes Forth",
+  "year": 1989,
+  "rating": 8.8,
+  "tvmaze": null
+ },
+ {
+  "rank": 76,
+  "name": "Dragon Ball Z",
+  "year": 1989,
+  "rating": 8.8,
+  "tvmaze": 2103,
+  "premiered": "1989-04-26",
+  "ended": "1996-01-31",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p>Part 2 of the Dragonball madness, this story starts when Goku is an adult and introduces him to his Saiyan origin. The main theme of Dragonball Z is fighting although it still retains aspects of the humor and adventure from the previous Dragonball series. Characters develop as they grow, mature, and some even have children! Many of Goku's former enemies become his friend they band together to f",
+  "seasons": {
+   "1": 39,
+   "2": 35,
+   "3": 33,
+   "4": 32,
+   "5": 26,
+   "6": 29,
+   "7": 25,
+   "8": 34,
+   "9": 38
+  },
+  "total": 291,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/29190.jpg"
+ },
+ {
+  "rank": 77,
+  "name": "Chappelle's Show",
+  "year": 2003,
+  "rating": 8.8,
+  "tvmaze": 4128,
+  "premiered": "2003-01-22",
+  "ended": "2006-07-23",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>It's not just a show -- it's a social phenomenon. Dave Chappelle's singular point of view is unleashed through a combination of stand-up bits and street-smart sketches. Hailed by critics and beloved by fans, Chappelle's Show brings the funk and the noise -- and some of the funniest comedy on television.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 13,
+   "3": 3
+  },
+  "total": 28,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/326/815523.jpg"
+ },
+ {
+  "rank": 78,
+  "name": "Freaks and Geeks",
+  "year": 1999,
+  "rating": 8.7,
+  "tvmaze": 755,
+  "premiered": "1999-09-25",
+  "ended": "2000-07-08",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p><b>Freaks and Geeks</b>, the Emmy® award-winning series about the trials and tribulations of high school outsiders in 1980 Michigan.</p>",
+  "seasons": {
+   "1": 18
+  },
+  "total": 18,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239324.jpg"
+ },
+ {
+  "rank": 79,
+  "name": "Reply 1988",
+  "year": 2015,
+  "rating": 9.0,
+  "tvmaze": 7269,
+  "premiered": "2015-11-06",
+  "ended": "2016-01-16",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p>A drama about a small cluster of neighboring families set in 1988.</p>",
+  "seasons": {
+   "1": 20
+  },
+  "total": 20,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/27/67574.jpg"
+ },
+ {
+  "rank": 80,
+  "name": "Leyla and Mecnun",
+  "year": 2011,
+  "rating": 9.0,
+  "tvmaze": 17963,
+  "premiered": "2011-02-09",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Adventure"
+  ],
+  "summary": "<p><b>Leyla ile Mecnun</b> is a Turkish television comedy series. The show is set in Istanbul, Turkey. The series is a surreal and absurd comedy that revolves around the fictional love story between Layla and Majnun.</p>",
+  "seasons": {
+   "1": 20,
+   "2": 41,
+   "3": 42,
+   "4": 10,
+   "5": 10,
+   "6": 10,
+   "7": 10
+  },
+  "total": 143,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/383/959368.jpg"
+ },
+ {
+  "rank": 81,
+  "name": "Pride and Prejudice",
+  "year": 1995,
+  "rating": 8.8,
+  "tvmaze": 84008,
+  "premiered": "2026-12-03",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Romance",
+   "History"
+  ],
+  "summary": "<p>The adaptation will hew closely to the original text, reuniting existing fans with the timeless novel, while also introducing a new generation to Austen.</p>",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604172.jpg"
+ },
+ {
+  "rank": 82,
+  "name": "Twin Peaks",
+  "year": 1990,
+  "rating": 8.7,
+  "tvmaze": 156,
+  "premiered": "1990-04-08",
+  "ended": "2017-09-03",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Supernatural"
+  ],
+  "summary": "<p>Set in the fictional town of Twin Peaks in northeast Washington state, this is the story of FBI Special Agent Dale Cooper and his investigation of the murder of a popular local teenage schoolgirl, Laura Palmer.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 22,
+   "3": 18
+  },
+  "total": 48,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/397/992910.jpg"
+ },
+ {
+  "rank": 83,
+  "name": "Narcos",
+  "year": 2015,
+  "rating": 8.7,
+  "tvmaze": 2705,
+  "premiered": "2015-08-28",
+  "ended": "2017-09-01",
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "summary": "<p><b>Narcos</b> chronicle the life and death of drug lord Pablo Escobar the ruthless boss of the Medellin Cartel and a known terrorist who was also a congressman, a family man and revered by the poor as a new Robin Hood.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10
+  },
+  "total": 30,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246087.jpg"
+ },
+ {
+  "rank": 84,
+  "name": "I, Claudius",
+  "year": 1976,
+  "rating": 8.8,
+  "tvmaze": 1104,
+  "premiered": "1976-09-20",
+  "ended": "1976-12-06",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p>Acclaimed blackly comic historical drama series. Set amidst a web of power, corruption and lies, it chronicles the reigns of the Roman emperors - Augustus, Tiberius, Caligula and finally Claudius.</p>",
+  "seasons": {
+   "1": 13
+  },
+  "total": 13,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/17232.jpg"
+ },
+ {
+  "rank": 85,
+  "name": "South Park",
+  "year": 1997,
+  "rating": 8.7,
+  "tvmaze": 112,
+  "premiered": "1997-08-13",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>South Park</b> is an adult comedy animation show centred around 4 children in the small town of south park. Its humour is often dark involving satirical elements and mocking current real-life events.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 18,
+   "3": 17,
+   "4": 17,
+   "5": 14,
+   "6": 17,
+   "7": 15,
+   "8": 14,
+   "9": 14,
+   "10": 14,
+   "11": 14,
+   "12": 14,
+   "13": 14,
+   "14": 14,
+   "15": 14,
+   "16": 14,
+   "17": 10,
+   "18": 10,
+   "19": 10,
+   "20": 10,
+   "21": 10,
+   "22": 10,
+   "23": 10,
+   "25": 6,
+   "26": 6,
+   "27": 5,
+   "28": 5,
+   "29": 6
+  },
+  "total": 335,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604427.jpg"
+ },
+ {
+  "rank": 86,
+  "name": "Berserk",
+  "year": 1997,
+  "rating": 8.8,
+  "tvmaze": 27,
+  "premiered": "1997-10-07",
+  "ended": "1998-03-31",
+  "genres": [
+   "Anime",
+   "Fantasy",
+   "Horror"
+  ],
+  "summary": "<p><b>Berserk </b>is a 25-part anime set in a dark fantasy/horror environment whereby the series focuses on the main character guts; a lone swordman who later meets up with a group of mercenaries called the band of the hawk. The leader of this band holds a strange necklace called a behelit that will only lead to evil.</p>",
+  "seasons": {
+   "1": 25
+  },
+  "total": 25,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/396/991619.jpg"
+ },
+ {
+  "rank": 87,
+  "name": "Kota Factory",
+  "year": 2019,
+  "rating": 9.0,
+  "tvmaze": 49403,
+  "premiered": "2019-04-16",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p><b>Kota Factory</b> captures the life of IIT and Medical exam aspirants as they face both Competition and Life.</p>",
+  "seasons": {
+   "1": 5,
+   "2": 5,
+   "3": 5
+  },
+  "total": 15,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/521/1304802.jpg"
+ },
+ {
+  "rank": 88,
+  "name": "Steins; Gate",
+  "year": 2011,
+  "rating": 8.8,
+  "tvmaze": null
+ },
+ {
+  "rank": 89,
+  "name": "My Mister",
+  "year": 2018,
+  "rating": 8.9,
+  "tvmaze": 33840,
+  "premiered": "2018-03-21",
+  "ended": "2018-05-17",
+  "genres": [
+   "Drama",
+   "Family"
+  ],
+  "summary": "<p>A man in his 40's withstands the weight of life. A woman in her 20's goes through different experiences, but also withstands the weight of her life. The man and woman get together to help each other.</p>",
+  "seasons": {
+   "1": 16
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/150/375701.jpg"
+ },
+ {
+  "rank": 90,
+  "name": "Over the Garden Wall",
+  "year": 2014,
+  "rating": 8.7,
+  "tvmaze": 1744,
+  "premiered": "2014-11-03",
+  "ended": "2014-11-07",
+  "genres": [
+   "Drama",
+   "Fantasy",
+   "Mystery"
+  ],
+  "summary": "<p>Created by Patrick McHale (Adventure Time), the 10-episode tale follows two brothers, Wirt and Greg (voiced by Elijah Wood and Collin Dean), who mysteriously find themselves outside of the world they know and in a forest called the Unknown. In a Wizard of Oz-like twist, they have stumbled into a fantasy universe of the past filled with the things of folk tales, as well as talking and singing an",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/221/554447.jpg"
+ },
+ {
+  "rank": 91,
+  "name": "Black Mirror",
+  "year": 2011,
+  "rating": 8.7,
+  "tvmaze": 305,
+  "premiered": "2011-12-04",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Science-Fiction",
+   "Thriller"
+  ],
+  "summary": "<p>Over the last ten years, technology has transformed almost every aspect of our lives before we've had time to stop and question it. In every home; on every desk; in every palm - a plasma screen; a monitor; a smartphone--a black mirror of our 21st Century existence. <b>Black Mirror</b> is a contemporary British re-working of <i>The Twilight Zone</i> with stories that tap into the collective unea",
+  "seasons": {
+   "1": 3,
+   "2": 3,
+   "3": 6,
+   "4": 6,
+   "5": 3,
+   "6": 5,
+   "7": 6
+  },
+  "total": 32,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411764.jpg"
+ },
+ {
+  "rank": 92,
+  "name": "Peaky Blinders",
+  "year": 2013,
+  "rating": 8.7,
+  "tvmaze": 269,
+  "premiered": "2013-09-12",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Crime",
+   "History"
+  ],
+  "summary": "<p>An epic gangster drama set in the lawless streets of 1920s Birmingham.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 6
+  },
+  "total": 36,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/48/122213.jpg"
+ },
+ {
+  "rank": 93,
+  "name": "Six Feet Under",
+  "year": 2001,
+  "rating": 8.7,
+  "tvmaze": 367,
+  "premiered": "2001-06-03",
+  "ended": "2005-08-21",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>When death is your business, what is your life? For the Fisher family, the world outside of their family-owned funeral home continues to be at least as challenging as--and far less predictable than--the one inside on <b>Six Feet Under</b>.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 12,
+   "5": 12
+  },
+  "total": 63,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5480.jpg"
+ },
+ {
+  "rank": 94,
+  "name": "Monster",
+  "year": 2004,
+  "rating": 8.8,
+  "tvmaze": 8244,
+  "premiered": "2004-04-06",
+  "ended": "2005-09-27",
+  "genres": [
+   "Drama",
+   "Anime",
+   "Crime",
+   "Horror"
+  ],
+  "summary": "<p>Kenzou Tenma, a Japanese brain surgeon in Germany, had it all: incredible skill at his work, a rich and beautiful fiancee, and a promising career at his hospital. However, after becoming disenchanted by hospital politics, he chose to save the life of a young boy who got shot in the head over the life of the mayor. As a result he lost the support of the hospital director, as well as his position",
+  "seasons": {
+   "1": 74
+  },
+  "total": 74,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/29/74582.jpg"
+ },
+ {
+  "rank": 95,
+  "name": "Ted Lasso",
+  "year": 2020,
+  "rating": 8.7,
+  "tvmaze": 44458,
+  "premiered": "2020-08-14",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Sports"
+  ],
+  "summary": "<p><b>Ted Lasso </b>centers on an idealistic — and clueless — all-American football coach hired to manage an English football club — despite having no soccer coaching experience at all.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 12,
+   "3": 12,
+   "4": 10
+  },
+  "total": 44,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/634/1585930.jpg"
+ },
+ {
+  "rank": 96,
+  "name": "Dark",
+  "year": 2017,
+  "rating": 8.7,
+  "tvmaze": 17861,
+  "premiered": "2017-12-01",
+  "ended": "2020-06-27",
+  "genres": [
+   "Drama",
+   "Science-Fiction",
+   "Supernatural"
+  ],
+  "summary": "<p>A family saga with a supernatural twist, <b>Dark</b> is set in a German town in present day where the disappearance of two young children exposes the double lives and fractured relationships among four families.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 8,
+   "3": 8
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/504/1262352.jpg"
+ },
+ {
+  "rank": 97,
+  "name": "Rome",
+  "year": 2005,
+  "rating": 8.7,
+  "tvmaze": 677,
+  "premiered": "2005-08-28",
+  "ended": "2007-03-25",
+  "genres": [
+   "Drama",
+   "Action",
+   "Adventure"
+  ],
+  "summary": "<p>Four hundred years after the founding of the Republic, Rome is the wealthiest city in the world. The Republic was founded on principals of shared power, never allowing one man to seize absolute control. But now, those foundations are crumbling...and two soldiers unwittingly become entwined in the historical events of ancient Rome. A drama of love and betrayal, masters and slaves, husbands and w",
+  "seasons": {
+   "1": 12,
+   "2": 10
+  },
+  "total": 22,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253509.jpg"
+ },
+ {
+  "rank": 98,
+  "name": "Naruto: Shippuden",
+  "year": 2007,
+  "rating": 8.7,
+  "tvmaze": 488,
+  "premiered": "2007-02-15",
+  "ended": "2017-03-23",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p><b>Naruto: Shippuden</b> is the continuation of the original animated TV series Naruto.The story revolves around an older and slightly more matured Uzumaki Naruto and his quest to save his friend Uchiha Sasuke from the grips of the snake-like Shinobi, Orochimaru. After 2 and a half years Naruto finally returns to his village of Konoha, and sets about putting his ambitions to work, though it wil",
+  "seasons": {
+   "2007": 41,
+   "2008": 49,
+   "2009": 51,
+   "2010": 51,
+   "2011": 50,
+   "2012": 52,
+   "2013": 49,
+   "2014": 50,
+   "2015": 50,
+   "2016": 44,
+   "2017": 13
+  },
+  "total": 500,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/3/9413.jpg"
+ },
+ {
+  "rank": 99,
+  "name": "Oz",
+  "year": 1997,
+  "rating": 8.7,
+  "tvmaze": 748,
+  "premiered": "1997-07-12",
+  "ended": "2003-02-23",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>HBO's violent men-behind-bars drama is an addictive, testosterone-driven soap opera for guys. The eight episodes of the first season set the style for the show: a massive cast of a vivid characters on both sides of the bars, four or five stories unleashed at a breakneck pace and framed by angry, oddball introductions, and a soaring casualty rate. Created by Homicide producer Tom Fontana, this d",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 16,
+   "5": 8,
+   "6": 8
+  },
+  "total": 56,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/15172.jpg"
+ },
+ {
+  "rank": 100,
+  "name": "The Grand Tour",
+  "year": 2016,
+  "rating": 8.7,
+  "tvmaze": 17078,
+  "premiered": "2016-11-18",
+  "ended": "2024-09-13",
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "summary": "<p>Jeremy Clarkson, Richard Hammond and James May are back with <b>The Grand Tour</b>. A show about adventure, excitement and friendship... as long as you accept that the people you call friends are also the ones you find extremely annoying. Sometimes it's even a show about cars. Follow them on their global adventure.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 11,
+   "3": 14,
+   "4": 4,
+   "5": 3,
+   "6": 1
+  },
+  "total": 46,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/57/143299.jpg"
+ },
+ {
+  "rank": 101,
+  "name": "Invincible",
+  "year": 2021,
+  "rating": 8.7,
+  "tvmaze": 37196,
+  "premiered": "2021-03-26",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Action",
+   "Science-Fiction"
+  ],
+  "summary": "<p>Based on the eponymous comic book, <b>Invincible</b> revolves around Mark Grayson, a normal teenager except for the fact that his father is the most powerful superhero on the planet. Shortly after his 17th birthday, Mark begins to develop powers of his own and enters into his father's tutelage.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 1
+  },
+  "total": 33,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/618/1545777.jpg"
+ },
+ {
+  "rank": 102,
+  "name": "The Shield",
+  "year": 2002,
+  "rating": 8.7,
+  "tvmaze": 663,
+  "premiered": "2002-03-12",
+  "ended": "2008-11-25",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>Detective Vic Mackey is the leader of an elite Strike Team unit, a group of cops effective at eliminating crime but also operating under Vic's own set of rules. But his rules sometimes cross the fine line between legal and illegal. Now the precinct has a new captain who doesn't like Vic's tactics and wants to bust him off the force - even as the captain finds himself going to Vic for help whene",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 15,
+   "4": 13,
+   "5": 11,
+   "6": 10,
+   "7": 13
+  },
+  "total": 88,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/55/138892.jpg"
+ },
+ {
+  "rank": 103,
+  "name": "Downton Abbey",
+  "year": 2010,
+  "rating": 8.7,
+  "tvmaze": 251,
+  "premiered": "2010-09-26",
+  "ended": "2015-12-25",
+  "genres": [
+   "Drama",
+   "Family",
+   "Romance"
+  ],
+  "summary": "<p>The Downton Abbey estate stands a splendid example of confidence and mettle, its family enduring for generations and its staff a well-oiled machine of propriety. But change is afoot at Downton--change far surpassing the new electric lights and telephone. A crisis of inheritance threatens to displace the resident Crawley family, in spite of the best efforts of the noble and compassionate Earl, R",
+  "seasons": {
+   "1": 7,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 8,
+   "6": 8
+  },
+  "total": 47,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/4601.jpg"
+ },
+ {
+  "rank": 104,
+  "name": "Steel Ball Run: JoJo's Bizarre Adventure",
+  "year": 2026,
+  "rating": 9.3,
+  "tvmaze": 90817,
+  "premiered": "2026-03-19",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Anime",
+   "Fantasy",
+   "Science-Fiction"
+  ],
+  "summary": "<p>America, 1890. Johnny Joestar, a genius jockey now paralyzed from the waist down, chases after outlaw Gyro Zeppeli in a tough cross-continent horse race.</p>",
+  "seasons": {
+   "1": 1,
+   "2": 11
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/617/1544931.jpg"
+ },
+ {
+  "rank": 105,
+  "name": "Battlestar Galactica",
+  "year": 2004,
+  "rating": 8.7,
+  "tvmaze": 166,
+  "premiered": "2003-12-08",
+  "ended": "2009-10-27",
+  "genres": [
+   "Drama",
+   "Science-Fiction",
+   "War"
+  ],
+  "summary": "<p>The world ended with no warning, and all that was left… was hope.</p><p>A truce between the humans of the Twelve Colonies and the Cylons—intelligent robots designed by humankind—lasts for 40 tense and silent years. <b>Battlestar Galactica</b> picks up just as the Cylons commit mass genocide against humanity. Only the Battlestar Galactica (an old warship about to be decommissioned and turned int",
+  "seasons": {
+   "1": 13,
+   "2": 20,
+   "3": 20,
+   "4": 20
+  },
+  "total": 73,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2313.jpg"
+ },
+ {
+  "rank": 106,
+  "name": "Fleabag",
+  "year": 2016,
+  "rating": 8.7,
+  "tvmaze": 16149,
+  "premiered": "2016-07-21",
+  "ended": "2019-04-08",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>Meet <b>Fleabag</b>. She's not talking to all of us - she's talking to you. So why don't you pop your top off and come right in?</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/192/482341.jpg"
+ },
+ {
+  "rank": 107,
+  "name": "Star Trek: The Next Generation",
+  "year": 1987,
+  "rating": 8.7,
+  "tvmaze": 491,
+  "premiered": "1987-09-28",
+  "ended": "1994-05-23",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p><b>Star Trek: The Next Generation</b> (TNG) focuses on the 24th century adventures of Captain Jean-Luc Picard aboard the U.S.S. Enterprise (NCC-1701-D). This incarnation of the famous starship is much larger than the one captained by James T. Kirk a century earlier, and, accordingly, it carries a larger crew complement: 1,012 men, women…and, surprisingly, children. This era's Starfleet Command ",
+  "seasons": {
+   "1": 26,
+   "2": 22,
+   "3": 26,
+   "4": 26,
+   "5": 26,
+   "6": 26,
+   "7": 26
+  },
+  "total": 178,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/496/1242352.jpg"
+ },
+ {
+  "rank": 108,
+  "name": "Mad Men",
+  "year": 2007,
+  "rating": 8.7,
+  "tvmaze": 385,
+  "premiered": "2007-07-19",
+  "ended": "2015-05-17",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>The series revolves around the conflicted world of Don Draper, the biggest ad man in the business, and his colleagues at the Sterling Cooper Draper Pryce Advertising Agency. As Don makes the plays in the boardroom and the bedroom, he struggles to stay a step ahead of the rapidly changing times and the young executives nipping at his heels. The series also depicts authentically the roles of men ",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13,
+   "6": 13,
+   "7": 14
+  },
+  "total": 92,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5589.jpg"
+ },
+ {
+  "rank": 109,
+  "name": "Peep Show",
+  "year": 2003,
+  "rating": 8.7,
+  "tvmaze": 383,
+  "premiered": "2003-09-19",
+  "ended": "2015-12-16",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Award-winning sitcom. David Mitchell and Robert Webb play two dysfunctional flatmates who reveal all their inner thoughts - whether dark, stupid or embarrassing. Or, occasionally, all three...</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 6,
+   "7": 6,
+   "8": 6,
+   "9": 6
+  },
+  "total": 54,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5567.jpg"
+ },
+ {
+  "rank": 110,
+  "name": "X-Men '97",
+  "year": 2024,
+  "rating": 8.7,
+  "tvmaze": 58951,
+  "premiered": "2024-03-20",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Science-Fiction"
+  ],
+  "summary": "<p><b>X-Men '97</b> revisits the iconic era of the 1990s as The X-Men, a band of mutants who use their uncanny gifts to protect a world that hates and fears them, are challenged like never before, forced to face a dangerous and unexpected new future.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 9
+  },
+  "total": 19,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/630/1576859.jpg"
+ },
+ {
+  "rank": 111,
+  "name": "Still Game",
+  "year": 2002,
+  "rating": 8.9,
+  "tvmaze": 11025,
+  "premiered": "2002-09-06",
+  "ended": "2019-03-28",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Comedy in which lifelong friends cope with everything modern life has to throw at them.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 9,
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 7,
+   "7": 6,
+   "8": 6,
+   "9": 6
+  },
+  "total": 58,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/37/92691.jpg"
+ },
+ {
+  "rank": 112,
+  "name": "Blue Eye Samurai",
+  "year": 2023,
+  "rating": 8.7,
+  "tvmaze": 51112,
+  "premiered": "2023-11-03",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Action"
+  ],
+  "summary": "<p>Raised by a swordsmith and trained to wield blades with deadly precision, Mizu is a highly skilled warrior — and she's out for bloody revenge.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 1
+  },
+  "total": 9,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/488/1220768.jpg"
+ },
+ {
+  "rank": 113,
+  "name": "Mahabharat",
+  "year": 1988,
+  "rating": 8.9,
+  "tvmaze": 5016,
+  "premiered": "2013-09-16",
+  "ended": "2014-08-16",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p>The story of the throne of Hastinapura, the kingdom ruled by the Kuru clan. The two collateral branches of the family that participate in the struggle of the throne of Hastinapura are the Kaurava and the Pandava. Although the Kaurava is the senior branch of the family, Duryodhana, the eldest Kaurava, is younger than Yudhisthira, the eldest Pandava. Both Duryodhana and Yudhisthira claim to be fi",
+  "seasons": {
+   "1": 267
+  },
+  "total": 267,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/54241.jpg"
+ },
+ {
+  "rank": 114,
+  "name": "The Simpsons",
+  "year": 1989,
+  "rating": 8.6,
+  "tvmaze": 83,
+  "premiered": "1989-12-17",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p><b>The Simpsons</b> is the longest running scripted show in US television history. It captures the adventures of Homer, Marge, Maggie, Bart and Lisa who are living in a fictional town called Springfield.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 22,
+   "3": 24,
+   "4": 22,
+   "5": 22,
+   "6": 25,
+   "7": 25,
+   "8": 25,
+   "9": 25,
+   "10": 23,
+   "11": 22,
+   "12": 21,
+   "13": 22,
+   "14": 22,
+   "15": 22,
+   "16": 21,
+   "17": 22,
+   "18": 22,
+   "19": 20,
+   "20": 21,
+   "21": 23,
+   "22": 22,
+   "23": 22,
+   "24": 22,
+   "25": 22,
+   "26": 22,
+   "27": 22,
+   "28": 22,
+   "29": 21,
+   "30": 23,
+   "31": 22,
+   "32": 22,
+   "33": 22,
+   "34": 22,
+   "35": 18,
+   "36": 18,
+   "37": 15,
+   "38": 11
+  },
+  "total": 812,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/637/1594614.jpg"
+ },
+ {
+  "rank": 115,
+  "name": "Justice League Unlimited",
+  "year": 2004,
+  "rating": 8.7,
+  "tvmaze": 505,
+  "premiered": "2004-07-31",
+  "ended": "2006-05-13",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>The New <b>Justice League Unlimited</b> consists of Superman, Batman, Wonder Woman, The Flash, Green Lantern, Martian Manhunter and Hawkgirl – they have all saved countless lives from unspeakable dangers, using their unique powers to fight evil on Earth and across the galaxy. And until now, they have all worked alone. But after an alien invasion that took their combined powers to defeat, these ",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13
+  },
+  "total": 39,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/10846.jpg"
+ },
+ {
+  "rank": 116,
+  "name": "House",
+  "year": 2004,
+  "rating": 8.7,
+  "tvmaze": 118,
+  "premiered": "2004-11-16",
+  "ended": "2012-05-21",
+  "genres": [
+   "Drama",
+   "Mystery",
+   "Medical"
+  ],
+  "summary": "<p>Sink your teeth into meaty drama and intrigue with <b>House</b>, FOX's take on mystery, where the villain is a medical malady and the hero is an irreverent, controversial doctor who trusts no one, least of all his patients.</p><p>Dr. Gregory House is a maverick physician who is devoid of bedside manner. While his behavior can border on antisocial, Dr. House thrives on the challenge of solving t",
+  "seasons": {
+   "1": 22,
+   "2": 24,
+   "3": 24,
+   "4": 16,
+   "5": 24,
+   "6": 21,
+   "7": 23,
+   "8": 22
+  },
+  "total": 176,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/357/894990.jpg"
+ },
+ {
+  "rank": 117,
+  "name": "Code Geass: Lelouch of the Rebellion",
+  "year": 2006,
+  "rating": 8.7,
+  "tvmaze": 5276,
+  "premiered": "2006-10-05",
+  "ended": "2012-07-27",
+  "genres": [
+   "Drama",
+   "Action",
+   "Anime",
+   "Science-Fiction"
+  ],
+  "summary": "<p>The year is 2017 of the Imperial calendar and parts of the world are under the control of the Holy Britannian Empire. Lelouch Lamperouge, an exiled Britannian prince, encounters a strange girl known as C.C., who gifts him with a great and terrible power. The Geass. With this powerful ability, Lelouch can get anyone to do as he wills. But the power of Geass: is it a blessing…or a curse?</p>",
+  "seasons": {
+   "1": 25,
+   "2": 25
+  },
+  "total": 50,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/580/1451498.jpg"
+ },
+ {
+  "rank": 118,
+  "name": "Fighting Spirit",
+  "year": 2000,
+  "rating": 8.8,
+  "tvmaze": 10292,
+  "premiered": "2000-10-03",
+  "ended": "2014-03-29",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Anime",
+   "Sports"
+  ],
+  "summary": "<p>Makunouchi Ippo is an ordinary high school student in Japan. Since he spends most of his time away from school helping his mother run the family business, he doesn't get to enjoy his younger years like most teenagers. Always a target for bullying at school (the family fishing business grants him a distinct odor), Ippo's life is one of hardship. One of these after-school bullying sessions turns ",
+  "seasons": {
+   "1": 76,
+   "2": 26,
+   "3": 25
+  },
+  "total": 127,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/34/87260.jpg"
+ },
+ {
+  "rank": 119,
+  "name": "The Adventures of Sherlock Holmes",
+  "year": 1984,
+  "rating": 8.7,
+  "tvmaze": 3255,
+  "premiered": "1984-04-24",
+  "ended": "1994-04-11",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p><b>Sherlock Holmes</b> is one of the world's greatest and most popular fictional detectives. His acute perception and powers of observation are called upon in solving a compendium of crime. As ever, Dr. Watson is on hand as his indispensable assistant.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 9,
+   "4": 6
+  },
+  "total": 41,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1254452.jpg"
+ },
+ {
+  "rank": 120,
+  "name": "Line of Duty",
+  "year": 2012,
+  "rating": 8.7,
+  "tvmaze": 353,
+  "premiered": "2012-06-26",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p>A drama about the investigations of AC-12, a controversial Police Anti-Corruption Unit.</p>",
+  "seasons": {
+   "1": 5,
+   "2": 6,
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 7
+  },
+  "total": 36,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/199/499692.jpg"
+ },
+ {
+  "rank": 121,
+  "name": "Top Gear",
+  "year": 2002,
+  "rating": 8.7,
+  "tvmaze": 522,
+  "premiered": "2002-10-20",
+  "ended": "2022-12-18",
+  "genres": [],
+  "summary": "<p><b>Top Gear</b> is a British television series about motor vehicles, primarily cars, and the most widely watched factual television programme in the world.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 9,
+   "4": 10,
+   "5": 9,
+   "6": 11,
+   "7": 7,
+   "8": 8,
+   "9": 6,
+   "10": 10,
+   "11": 6,
+   "12": 8,
+   "13": 7,
+   "14": 7,
+   "15": 6,
+   "16": 6,
+   "17": 6,
+   "18": 7,
+   "19": 7,
+   "20": 6,
+   "21": 7,
+   "22": 7,
+   "23": 6,
+   "24": 7,
+   "25": 6,
+   "26": 5,
+   "27": 5,
+   "28": 6,
+   "29": 5,
+   "30": 4,
+   "31": 5,
+   "32": 5,
+   "33": 5
+  },
+  "total": 229,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/243/608020.jpg"
+ },
+ {
+  "rank": 122,
+  "name": "Ramayan",
+  "year": 1987,
+  "rating": 9.0,
+  "tvmaze": 70400,
+  "premiered": "1987-02-01",
+  "ended": "1988-07-31",
+  "genres": [],
+  "summary": "",
+  "seasons": {
+   "1": 78
+  },
+  "total": 78,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/471/1179315.jpg"
+ },
+ {
+  "rank": 123,
+  "name": "Mister Rogers' Neighborhood",
+  "year": 1968,
+  "rating": 8.8,
+  "tvmaze": 7223,
+  "premiered": "1968-02-19",
+  "ended": "2001-08-31",
+  "genres": [
+   "Family",
+   "Fantasy",
+   "Music"
+  ],
+  "summary": "<p>Award-winning host Fred Rogers visits neighbors and places to help children learn about the world around them. He talks with young viewers about their feelings as they deal with the challenges and joys of growing and learning. These themes are reinforced in the Neighborhood of Make-Believe, where puppets and humans work together to solve problems and help each other.</p>",
+  "seasons": {
+   "1": 130,
+   "2": 65,
+   "3": 65,
+   "4": 65,
+   "5": 65,
+   "6": 65,
+   "7": 65,
+   "8": 65,
+   "9": 5,
+   "10": 15,
+   "11": 15,
+   "12": 15,
+   "13": 15,
+   "14": 15,
+   "15": 15,
+   "16": 15,
+   "17": 15,
+   "18": 15,
+   "19": 15,
+   "20": 15,
+   "21": 15,
+   "22": 15,
+   "23": 15,
+   "24": 10,
+   "25": 10,
+   "26": 20,
+   "27": 10,
+   "28": 15,
+   "29": 15,
+   "30": 10,
+   "31": 5
+  },
+  "total": 895,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/26/67175.jpg"
+ },
+ {
+  "rank": 124,
+  "name": "Friday Night Lights",
+  "year": 2006,
+  "rating": 8.7,
+  "tvmaze": 781,
+  "premiered": "2006-10-03",
+  "ended": "2011-02-09",
+  "genres": [
+   "Drama",
+   "Sports"
+  ],
+  "summary": "<p>In the town of Dillon, Texas, football is life, and no one knows that better than new head Coach Eric Taylor. Pressure mounts as the Dillon Panthers led by star quarterback Jason Street, enter pre-season surrounded by a swirl of press, recruiters and State Championship sized expectations. Backup quarterback Matt Saracen prepares to ride the bench in the shadow of Jason Street, as running back T",
+  "seasons": {
+   "1": 22,
+   "2": 15,
+   "3": 13,
+   "4": 13,
+   "5": 13
+  },
+  "total": 76,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/15436.jpg"
+ },
+ {
+  "rank": 125,
+  "name": "Arrested Development",
+  "year": 2003,
+  "rating": 8.6,
+  "tvmaze": 321,
+  "premiered": "2003-11-02",
+  "ended": "2019-03-15",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p>After being passed over as partner at The Bluth Co., widower Michael resolves to quit the family business and move away to spend more quality time with his 13-year-old son, George Michael. But when his father George Bluth Sr. is arrested for shifty accounting practices and the family assets are frozen, Michael is forced to stay in Orange County to help his wildly eccentric family pick up the pi",
+  "seasons": {
+   "1": 22,
+   "2": 18,
+   "3": 13,
+   "4": 15,
+   "5": 16
+  },
+  "total": 84,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/338/846049.jpg"
+ },
+ {
+  "rank": 126,
+  "name": "Adventure Time",
+  "year": 2010,
+  "rating": 8.7,
+  "tvmaze": 290,
+  "premiered": "2008-12-07",
+  "ended": "2018-09-03",
+  "genres": [
+   "Comedy",
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p><b>Adventure Time's</b> unlikely heroes Finn and Jake are buddies who traverse the mystical Land of Ooo and encounter its colorful inhabitants.</p>",
+  "seasons": {
+   "1": 26,
+   "2": 26,
+   "3": 26,
+   "4": 26,
+   "5": 52,
+   "6": 43,
+   "7": 38,
+   "8": 14,
+   "9": 14,
+   "10": 13
+  },
+  "total": 278,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/4898.jpg"
+ },
+ {
+  "rank": 127,
+  "name": "Mr Inbetween",
+  "year": 2018,
+  "rating": 8.7,
+  "tvmaze": 34268,
+  "premiered": "2018-09-25",
+  "ended": "2021-07-13",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Crime"
+  ],
+  "summary": "<p>Ray Shoesmith is a father, ex-husband, boyfriend and best friend — tough roles to juggle in the modern age. They're even harder when you're a criminal for hire...</p>",
+  "seasons": {
+   "1": 6,
+   "2": 11,
+   "3": 9
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/311/778637.jpg"
+ },
+ {
+  "rank": 128,
+  "name": "This Is Us",
+  "year": 2016,
+  "rating": 8.7,
+  "tvmaze": 17128,
+  "premiered": "2016-09-20",
+  "ended": "2022-05-24",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p>Sometimes life will surprise you. This refreshingly honest and provocative series follows a unique ensemble whose paths cross and their life stories intertwine in curious ways. We find several of them share the same birthday, and so much more than anyone would expect. From the writer and directors of \"Crazy, Stupid, Love\" comes a smart, modern dramedy that will challenge your everyday presumpti",
+  "seasons": {
+   "1": 18,
+   "2": 18,
+   "3": 18,
+   "4": 18,
+   "5": 16,
+   "6": 18
+  },
+  "total": 106,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/401/1003345.jpg"
+ },
+ {
+  "rank": 129,
+  "name": "The Marvelous Mrs. Maisel",
+  "year": 2017,
+  "rating": 8.6,
+  "tvmaze": 19807,
+  "premiered": "2017-03-17",
+  "ended": "2023-05-26",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>It's 1958 Manhattan and Miriam \"Midge\" Maisel has everything she's ever wanted - the perfect husband, kids, and Upper West Side apartment. But when her life suddenly takes a turn and Midge must start over, she discovers a previously unknown talent - one that will take her all the way from the comedy clubs of Greenwich Village to a spot on Johnny Carson's couch.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 10,
+   "3": 8,
+   "4": 8,
+   "5": 9
+  },
+  "total": 43,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/456/1141825.jpg"
+ },
+ {
+  "rank": 130,
+  "name": "Severance",
+  "year": 2022,
+  "rating": 8.6,
+  "tvmaze": 44933,
+  "premiered": "2022-02-18",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Science-Fiction",
+   "Mystery"
+  ],
+  "summary": "<p>Mark Scout leads a team at Lumon Industries, whose employees have undergone a severance procedure, which surgically divides their memories between their work and personal lives. This daring experiment in \"work-life balance\" is called into question as Mark finds himself at the center of an unraveling mystery that will force him to confront the true nature of his work… and of himself.</p>",
+  "seasons": {
+   "1": 9,
+   "2": 10
+  },
+  "total": 19,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/548/1371406.jpg"
+ },
+ {
+  "rank": 131,
+  "name": "How to with John Wilson",
+  "year": 2020,
+  "rating": 8.7,
+  "tvmaze": 44080,
+  "premiered": "2020-10-23",
+  "ended": "2023-09-01",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>How To with John Wilson</b> is a first person documentary series hosted by an anxious New Yorker who attempts to give everyday advice while dealing with his own personal issues. He covertly documents the lives of fellow New Yorkers in a comic odyssey of self-discovery, inevitably making the audience comfortable with the awkward contradictions of modern life.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "total": 18,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/473/1184173.jpg"
+ },
+ {
+  "rank": 132,
+  "name": "Father Ted",
+  "year": 1995,
+  "rating": 8.6,
+  "tvmaze": 3254,
+  "premiered": "1995-04-21",
+  "ended": "1998-05-01",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>One small island off the west coast of Ireland. Three priests. One housekeeper. A bunch of nuns - and the most consistently awful weather on the planet.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 10,
+   "3": 8
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/17/43679.jpg"
+ },
+ {
+  "rank": 133,
+  "name": "Aspirants",
+  "year": 2021,
+  "rating": 9.1,
+  "tvmaze": 55489,
+  "premiered": "2021-04-07",
+  "ended": null,
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p><b>Aspirants</b> is a story of 3 friends - Abhilash, SK, and Guri. The story takes place in the past and the present where the past captures the struggle and the drama behind the making of UPSC CSE aspirants in Old Rajinder Nagar of Delhi, while the present talks about the aftermath. It is the story of perseverance, passion, struggle encircling friendship, love, and life.</p>",
+  "seasons": {
+   "1": 5,
+   "2": 5,
+   "3": 5
+  },
+  "total": 15,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1582225.jpg"
+ },
+ {
+  "rank": 134,
+  "name": "The Thick of It",
+  "year": 2005,
+  "rating": 8.7,
+  "tvmaze": 1667,
+  "premiered": "2005-05-19",
+  "ended": "2012-10-27",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Join the farce that is the department of Social afairs and Citizenship as it farcically stumbles its way through the corridors of power.</p>",
+  "seasons": {
+   "1": 3,
+   "2": 3,
+   "3": 8,
+   "4": 7
+  },
+  "total": 21,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/9/22970.jpg"
+ },
+ {
+  "rank": 135,
+  "name": "Behzat Ç: An Ankara Detective Story",
+  "year": 2010,
+  "rating": 8.8,
+  "tvmaze": null
+ },
+ {
+  "rank": 136,
+  "name": "Dexter",
+  "year": 2006,
+  "rating": 8.6,
+  "tvmaze": 161,
+  "premiered": "2006-10-01",
+  "ended": "2013-09-22",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>He's smart, he's good looking, and he's got a great sense of humor. He's Dexter Morgan, everyone's favorite serial killer. As a Miami forensics expert, he spends his days solving crimes, and nights committing them. But Dexter lives by a strict code of honor that is both his saving grace and lifelong burden. Torn between his deadly compulsion and his desire for true happiness, Dexter is a man in",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 12,
+   "5": 12,
+   "6": 12,
+   "7": 12,
+   "8": 12
+  },
+  "total": 96,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246067.jpg"
+ },
+ {
+  "rank": 137,
+  "name": "The X-Files",
+  "year": 1993,
+  "rating": 8.6,
+  "tvmaze": 430,
+  "premiered": "1993-09-10",
+  "ended": "2018-03-21",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Science-Fiction"
+  ],
+  "summary": "<p>Two FBI agents, Fox Mulder (a believer) and Dana Scully (a skeptic), investigate unexplained cases where the paranormal might be involved while hidden forces work to impede their efforts.</p>",
+  "seasons": {
+   "1": 24,
+   "2": 25,
+   "3": 24,
+   "4": 24,
+   "5": 20,
+   "6": 22,
+   "7": 22,
+   "8": 21,
+   "9": 20,
+   "10": 6,
+   "11": 10
+  },
+  "total": 218,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253511.jpg"
+ },
+ {
+  "rank": 138,
+  "name": "Parks and Recreation",
+  "year": 2009,
+  "rating": 8.6,
+  "tvmaze": 174,
+  "premiered": "2009-04-09",
+  "ended": "2015-02-24",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Parks and Recreation</b> is a comedy series based around the main character Leslie Knope (a bureaucrat) in the parks department of Pawnee.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 24,
+   "3": 16,
+   "4": 22,
+   "5": 22,
+   "6": 22,
+   "7": 13
+  },
+  "total": 125,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204341.jpg"
+ },
+ {
+  "rank": 139,
+  "name": "Poirot",
+  "year": 1989,
+  "rating": 8.6,
+  "tvmaze": 1166,
+  "premiered": "1989-01-08",
+  "ended": "2013-11-13",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>Whether he's on holiday abroad, taking a countryside break or simply going about his business near his central London home, Poirot finds himself exercising his \"little grey cells\" by helping police investigate crimes and murders, whether they ask for his help or not.</p><p>He's often accompanied by his trusty sidekick Captain Hastings, and their paths cross Scotland Yard's Inspector Japp who ha",
+  "seasons": {
+   "1": 10,
+   "2": 9,
+   "3": 11,
+   "4": 3,
+   "5": 8,
+   "6": 4,
+   "7": 2,
+   "8": 2,
+   "9": 4,
+   "10": 4,
+   "11": 4,
+   "12": 4,
+   "13": 5
+  },
+  "total": 70,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/17471.jpg"
+ },
+ {
+  "rank": 140,
+  "name": "1883",
+  "year": 2021,
+  "rating": 8.6,
+  "tvmaze": 53327,
+  "premiered": "2021-12-19",
+  "ended": "2022-02-27",
+  "genres": [
+   "Drama",
+   "Adventure",
+   "Western"
+  ],
+  "summary": "<p><b>1883</b> follows the Dutton family as they embark on a journey west through the Great Plains toward the last bastion of untamed America. It is a stark retelling of Western expansion, and an intense study of one family fleeing poverty to seek a better future in America's promised land - Montana.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/486/1215657.jpg"
+ },
+ {
+  "rank": 141,
+  "name": "Sapne Vs Everyone",
+  "year": 2023,
+  "rating": 9.2,
+  "tvmaze": 91660,
+  "premiered": "2023-12-08",
+  "ended": null,
+  "genres": [],
+  "summary": "<p>Two young men chase impossible dreams in the ruthless world of real estate sales. Prashant, driven by love, longs to be a great actor, while Jimmy, fueled by vengeance, seeks to be Delhi's richest man. Both are obsessive dreamers with opposite paths. When fate unites them, they clash with each other and a brutal world that spares no one who dares to dream.</p>",
+  "seasons": {
+   "1": 5,
+   "2": 5
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/623/1558934.jpg"
+ },
+ {
+  "rank": 142,
+  "name": "Daredevil",
+  "year": 2015,
+  "rating": 8.6,
+  "tvmaze": 1369,
+  "premiered": "2015-04-10",
+  "ended": "2018-10-19",
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "summary": "<p>Matt Murdock, a Marvel Comics hero who's a lawyer by day but fights the bad guys at night to avenge the murder of his father, a boxer. But what sets Matt apart from most superheroes isn't his back story it's his handicap. Matt is blind, the result of a childhood accident that removed his ability to see but gifted him with heightened senses of touch, taste, hearing and smell.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13
+  },
+  "total": 39,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/171/429391.jpg"
+ },
+ {
+  "rank": 143,
+  "name": "The Crown",
+  "year": 2016,
+  "rating": 8.6,
+  "tvmaze": 3594,
+  "premiered": "2016-11-04",
+  "ended": "2023-12-14",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p><b>The Crown</b> tells the inside story of two of the most famous addresses in the world -- Buckingham Palace and 10 Downing Street - and the intrigues, love lives and machinations behind the great events that shaped the second half of the 20th century. Two houses, two courts, one Crown.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 10
+  },
+  "total": 60,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/632/1580063.jpg"
+ },
+ {
+  "rank": 144,
+  "name": "Deadwood",
+  "year": 2004,
+  "rating": 8.6,
+  "tvmaze": 565,
+  "premiered": "2004-03-21",
+  "ended": "2019-05-31",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Western"
+  ],
+  "summary": "<p>The outlaw camp of <b>Deadwood</b> marches slowly towards civilization, facing its first elections. But the power struggles continue over everything in Deadwood—influence, money, and whores—as the founding camp members form strategic alliances to face down the threat of a powerful newcomer, seeking to remake Deadwood in his image.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12
+  },
+  "total": 36,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/11724.jpg"
+ },
+ {
+  "rank": 145,
+  "name": "Sarabhai V/S Sarabhai",
+  "year": 2004,
+  "rating": 8.8,
+  "tvmaze": 29206,
+  "premiered": "2004-11-01",
+  "ended": "2017-07-17",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>The show revolves around the life of a fictional Gujarati family, the Sarabhais. They are portrayed as a typical family in the class of elite socialites of Mumbai.The family consists of Indravadan Sarabhai and his wife Maya, who live in an apartment with their younger son Rosesh. Their older son Sahil and his wife Monisha Sarabhai live in the apartment across the hallway. Maya considers the nam",
+  "seasons": {
+   "1": 70,
+   "2": 10
+  },
+  "total": 80,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/116/291602.jpg"
+ },
+ {
+  "rank": 146,
+  "name": "Atlanta",
+  "year": 2016,
+  "rating": 8.6,
+  "tvmaze": 6508,
+  "premiered": "2016-09-06",
+  "ended": "2022-11-10",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Music"
+  ],
+  "summary": "<p>Two cousins work through the <b>Atlanta</b> music scene in order to better their lives and the lives of their families.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 11,
+   "3": 10,
+   "4": 10
+  },
+  "total": 41,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/437/1093345.jpg"
+ },
+ {
+  "rank": 147,
+  "name": "Mr. Bean",
+  "year": 1990,
+  "rating": 8.6,
+  "tvmaze": 1719,
+  "premiered": "1990-01-01",
+  "ended": "1995-11-15",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p>The first episode of the original <b>Mr. Bean</b> series starring Rowan Atkinson was first broadcast on 1st January 1990. Since then <i>Mr. Bean</i> has become known all over the world. Created by Rowan Atkinson, Richard Curtis and Robin Driscoll, there were only 14 episodes ever made. The original series emerged from Rowan Atkinson's stage revues of the 1980′s which featured the silent odd-bal",
+  "seasons": {
+   "1": 14
+  },
+  "total": 14,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/45/113952.jpg"
+ },
+ {
+  "rank": 148,
+  "name": "Lonesome Dove",
+  "year": 1989,
+  "rating": 8.6,
+  "tvmaze": 94210,
+  "premiered": null,
+  "ended": null,
+  "genres": [],
+  "summary": "",
+  "seasons": {},
+  "total": 0,
+  "image": null
+ },
+ {
+  "rank": 149,
+  "name": "Mindhunter",
+  "year": 2017,
+  "rating": 8.6,
+  "tvmaze": 10822,
+  "premiered": "2017-10-13",
+  "ended": "2019-08-16",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p><b>MINDHUNTER</b> is based on the 1996 book<i> Mind Hunter: Inside the FBI's Elite Serial Crime Unit</i>, by former special agent John Douglas and Mark Olshaker. For years, Douglas pursued some of the most notorious serial killers and rapists, developing profiling techniques to catch them. The book goes behind the scenes of some of his highest-profile cases, including the man who hunted prostit",
+  "seasons": {
+   "1": 10,
+   "2": 9
+  },
+  "total": 19,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253490.jpg"
+ },
+ {
+  "rank": 150,
+  "name": "The Bridge",
+  "year": 2011,
+  "rating": 8.6,
+  "tvmaze": 87,
+  "premiered": "2013-07-10",
+  "ended": "2014-10-01",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p>When the body of a cartel member is found on US soil, Sonya Cross from El Paso PD and her Mexican counterpart, Marco Ruiz must work together to solve the case.</p><p>A present-day crime thriller exploring the tensions on the US-Mexico border. When an American judge known for her anti-immigration views is found dead on the bridge connecting El Paso and Juarez, Sonya Cross from El Paso PD must wo",
+  "seasons": {
+   "1": 13,
+   "2": 13
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/649.jpg"
+ },
+ {
+  "rank": 151,
+  "name": "It's a Sin",
+  "year": 2021,
+  "rating": 8.6,
+  "tvmaze": 38335,
+  "premiered": "2021-01-22",
+  "ended": "2021-01-22",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p>Ritchie, Roscoe and Colin are young lads, strangers at first, leaving home at 18 and heading off to London in 1981 with hope and ambition and joy… and walking straight into a plague that most of the world ignores. Year by year, episode by episode, their lives change, as the mystery of a new virus starts as a rumour, then a threat, then a terror, and then something that binds them together in th",
+  "seasons": {
+   "1": 5
+  },
+  "total": 5,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/292/730525.jpg"
+ },
+ {
+  "rank": 152,
+  "name": "House of Cards",
+  "year": 2013,
+  "rating": 8.6,
+  "tvmaze": 175,
+  "premiered": "2013-02-01",
+  "ended": "2018-11-02",
+  "genres": [
+   "Drama",
+   "Thriller"
+  ],
+  "summary": "<p>Based on the BBC miniseries of the same name, <b>House of Cards</b> follows Francis Underwood, the politician's politician – masterful, beguiling, charismatic and ruthless. He and his equally ambitious wife Claire will stop at nothing to ensure their ascendancy. This wicked political drama slithers beneath the curtain and through the back halls of greed, sex, love and corruption in modern Washi",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13,
+   "6": 8
+  },
+  "total": 73,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/169/424482.jpg"
+ },
+ {
+  "rank": 153,
+  "name": "Haikyuu!!",
+  "year": 2014,
+  "rating": 8.7,
+  "tvmaze": 5193,
+  "premiered": "2014-04-06",
+  "ended": "2024-02-16",
+  "genres": [
+   "Comedy",
+   "Anime",
+   "Sports"
+  ],
+  "summary": "<p>Inspired after watching a volleyball ace nicknamed \"Little Giant\" in action, small-statured Shouyou Hinata revives the volleyball club at his middle school. After finding new members, they set out for the middle school tournament, where they cross paths with a formidable school with the \"King of the Upper Court\", Tobio Kageyama. Hinata vows to surpass Kageyama, and so after graduating from midd",
+  "seasons": {
+   "1": 25,
+   "2": 25,
+   "3": 10,
+   "4": 25
+  },
+  "total": 85,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/65/164065.jpg"
+ },
+ {
+  "rank": 154,
+  "name": "Blackadder II",
+  "year": 1986,
+  "rating": 8.6,
+  "tvmaze": null
+ },
+ {
+  "rank": 155,
+  "name": "Primal",
+  "year": 2019,
+  "rating": 8.6,
+  "tvmaze": 42184,
+  "premiered": "2019-10-07",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Thriller"
+  ],
+  "summary": "<p><b>Primal</b> is about the unlikely friendship between a dinosaur on the brink his species' extinction, and a caveman at the dawn of his species' evolution, who become each other's only hope for survival in a primitive landscape.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10
+  },
+  "total": 30,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/608/1521294.jpg"
+ },
+ {
+  "rank": 156,
+  "name": "The Bureau",
+  "year": 2015,
+  "rating": 8.7,
+  "tvmaze": 30069,
+  "premiered": "2009-10-07",
+  "ended": "2010-01-13",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p><b>The Bureau</b> is a groundbreaking series that for the first time takes the audience inside the 21st Century FBI. As the leading law enforcement agency in the world, the FBI redefines the ways in which crimes are investigated. Today's FBI uses cutting-edge technology and evolving tactics to catch some of the world's most sophisticated criminals. They work the most dangerous and high-stake ca",
+  "seasons": {
+   "1": 13
+  },
+  "total": 13,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/119/298128.jpg"
+ },
+ {
+  "rank": 157,
+  "name": "Andor",
+  "year": 2022,
+  "rating": 8.6,
+  "tvmaze": 52341,
+  "premiered": "2022-09-21",
+  "ended": "2025-05-13",
+  "genres": [
+   "Science-Fiction",
+   "Thriller",
+   "Espionage"
+  ],
+  "summary": "<p><b>Andor</b> explores a new perspective from the Star Wars galaxy, focusing on Cassian Andor's journey to discover the difference he can make. The series brings forward the tale of the burgeoning rebellion against the Empire and how people and planets became involved. It's an era filled with danger, deception and intrigue where Cassian will embark on the path that is destined to turn him into a",
+  "seasons": {
+   "1": 12,
+   "2": 12
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/564/1411766.jpg"
+ },
+ {
+  "rank": 158,
+  "name": "El Chavo",
+  "year": 1972,
+  "rating": 8.7,
+  "tvmaze": 22024,
+  "premiered": "2006-10-24",
+  "ended": "2007-01-31",
+  "genres": [
+   "Comedy",
+   "Children"
+  ],
+  "summary": "<p>The animated series is based on <i>El Chavo del Ocho </i>live-action TV series, which was originally produced in the 70s and 80. </p>",
+  "seasons": {
+   "1": 23,
+   "2": 1
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/200139.jpg"
+ },
+ {
+  "rank": 159,
+  "name": "The Mandalorian",
+  "year": 2019,
+  "rating": 8.6,
+  "tvmaze": 38963,
+  "premiered": "2019-11-12",
+  "ended": "2023-04-19",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>After the stories of Jango and Boba Fett, another warrior emerges in the Star Wars universe. <b>The Mandalorian</b> is set after the fall of the Empire and before the emergence of the First Order. We follow the travails of a lone gunfighter in the outer reaches of the galaxy far from the authority of the New Republic...</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1253498.jpg"
+ },
+ {
+  "rank": 160,
+  "name": "Crash Landing on You",
+  "year": 2019,
+  "rating": 8.7,
+  "tvmaze": 42756,
+  "premiered": "2019-12-14",
+  "ended": "2020-02-16",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p><b>Crash Landing on You</b> follows a wealthy heiress named Yoon Se Ri, who, while paragliding, is forced to land in North Korea due to high winds. A North Korean officer named Ri Jung Hyuk hides and protects her, and in doing so, comes to love her</p>",
+  "seasons": {
+   "1": 16
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/235/588087.jpg"
+ },
+ {
+  "rank": 161,
+  "name": "Yes Minister",
+  "year": 1980,
+  "rating": 8.6,
+  "tvmaze": 1606,
+  "premiered": "1980-02-25",
+  "ended": "1984-12-27",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Satirical sitcom set in the office of a UK Cabinet minister, Jim Hacker MP, who struggles with Civil Service bureaucracy and political machinations as he tries to get on with government business.</p>",
+  "seasons": {
+   "1": 7,
+   "2": 7,
+   "3": 7
+  },
+  "total": 21,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/206/517241.jpg"
+ },
+ {
+  "rank": 162,
+  "name": "The Offer",
+  "year": 2022,
+  "rating": 8.6,
+  "tvmaze": 50416,
+  "premiered": "2022-04-28",
+  "ended": "2022-06-16",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p><b>The Offer</b> is based on Oscar-winning producer Al Ruddy's extraordinary, never-revealed experiences of making <i>The Godfather</i>.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/411/1028387.jpg"
+ },
+ {
+  "rank": 163,
+  "name": "A Knight of the Seven Kingdoms",
+  "year": 2026,
+  "rating": 8.6,
+  "tvmaze": 53063,
+  "premiered": "2026-01-18",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Action",
+   "Fantasy"
+  ],
+  "summary": "<p>A century before the events of <i>Game of Thrones</i>, two unlikely heroes wandered Westeros: a young, naive but courageous knight, Ser Duncan the Tall, and his diminutive squire, Egg. Set in an age when the Targaryen line still holds the Iron Throne and the last dragon has not yet passed from living memory, great destinies, powerful foes, and dangerous exploits await these improbable and incom",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/608/1521912.jpg"
+ },
+ {
+  "rank": 164,
+  "name": "Shōgun",
+  "year": 2024,
+  "rating": 8.6,
+  "tvmaze": 37336,
+  "premiered": "2024-02-27",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Adventure",
+   "History"
+  ],
+  "summary": "<p><b>Shōgun </b>is set in Japan in the year 1600 at the dawn of a century-defining civil war. Lord Yoshii Toranaga is fighting for his life as his enemies on the Council of Regents unite against him, when a mysterious European ship is found marooned in a nearby fishing village.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/506/1265637.jpg"
+ },
+ {
+  "rank": 165,
+  "name": "Greatest Events of WWII in Colour",
+  "year": 2019,
+  "rating": 8.6,
+  "tvmaze": 43183,
+  "premiered": "2019-07-12",
+  "ended": "2019-08-30",
+  "genres": [
+   "War",
+   "History"
+  ],
+  "summary": "<p><b>Greatest Events of World War II</b> charts the crucial moments of the Second World War using previously unseen archive footage processed with state-of-the-art colourisation software.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/228/571229.jpg"
+ },
+ {
+  "rank": 166,
+  "name": "Pose",
+  "year": 2018,
+  "rating": 8.6,
+  "tvmaze": 26082,
+  "premiered": "2018-06-03",
+  "ended": "2021-06-06",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p><b>Pose</b> explores the juxtaposition of several segments of life and society: the underground ball culture, the rise of the luxury Trump-era universe and the downtown social and literary scene that came to define New York in the 1980s.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 10,
+   "3": 7
+  },
+  "total": 25,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/304/762252.jpg"
+ },
+ {
+  "rank": 167,
+  "name": "Gomorrah",
+  "year": 2014,
+  "rating": 8.6,
+  "tvmaze": 2228,
+  "premiered": "2014-05-06",
+  "ended": "2021-12-17",
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "summary": "<p>Based on Robert Saviano's bestselling book, this gritty Italian crime drama paints a portrait of the brutal Neapolitan crime organisation the Camorra.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 12,
+   "5": 10
+  },
+  "total": 58,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/290/726024.jpg"
+ },
+ {
+  "rank": 168,
+  "name": "The Return of Sherlock Holmes",
+  "year": 1986,
+  "rating": 8.7,
+  "tvmaze": 3255,
+  "premiered": "1984-04-24",
+  "ended": "1994-04-11",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p><b>Sherlock Holmes</b> is one of the world's greatest and most popular fictional detectives. His acute perception and powers of observation are called upon in solving a compendium of crime. As ever, Dr. Watson is on hand as his indispensable assistant.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 9,
+   "4": 6
+  },
+  "total": 41,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/501/1254452.jpg"
+ },
+ {
+  "rank": 169,
+  "name": "One Punch Man",
+  "year": 2015,
+  "rating": 8.6,
+  "tvmaze": 4201,
+  "premiered": "2015-10-06",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Action",
+   "Anime"
+  ],
+  "summary": "<p><b>One-Punch Man</b> is a super hero who has trained so hard that his hair has fallen out, and who can overcome any enemy with one punch. However, because he is so strong, he has become bored and frustrated with winning all his battles so easily.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12
+  },
+  "total": 36,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/598/1496471.jpg"
+ },
+ {
+  "rank": 170,
+  "name": "Blackadder the Third",
+  "year": 1987,
+  "rating": 8.6,
+  "tvmaze": null
+ },
+ {
+  "rank": 171,
+  "name": "The Newsroom",
+  "year": 2012,
+  "rating": 8.6,
+  "tvmaze": 151,
+  "premiered": "2012-06-24",
+  "ended": "2014-12-14",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p><b>The Newsroom</b> follows the members of a cable news team on their quixotic mission to do the news well in the face of a fickle audience, corporate mandates and tangled personal relationships.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 9,
+   "3": 6
+  },
+  "total": 25,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2066.jpg"
+ },
+ {
+  "rank": 172,
+  "name": "The Penguin",
+  "year": 2024,
+  "rating": 8.6,
+  "tvmaze": 60920,
+  "premiered": "2024-09-19",
+  "ended": "2024-11-10",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>Starring Colin Farrell as Oz Cobb (aka The Penguin), the DC Studios series continues filmmaker Matt Reeves' <i>The Batman</i> epic crime saga that began with Warner Bros. Pictures' global blockbuster <i>The Batman</i>. Developed by showrunner Lauren LeFranc, the series centers on the character played by Farrell in the film.</p>",
+  "seasons": {
+   "1": 8
+  },
+  "total": 8,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/536/1340329.jpg"
+ },
+ {
+  "rank": 173,
+  "name": "The Jinx: The Life and Deaths of Robert Durst",
+  "year": 2015,
+  "rating": 8.5,
+  "tvmaze": 1542,
+  "premiered": "2015-02-08",
+  "ended": "2024-05-26",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "History"
+  ],
+  "summary": "<p>From Andrew Jarecki and Marc Smerling (the Oscar® nominees behind <i>Capturing the Friedmans</i>), comes <b>The Jinx: The Life and Deaths of Robert Durst</b>, a six-part examination of the reclusive millionaire at the heart of three killings spanning four decades. Robert Durst, the scion of a New York real estate empire, has long been a suspect in the notorious 1982 disappearance of his wife, K",
+  "seasons": {
+   "1": 6,
+   "2": 6
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/8/21643.jpg"
+ },
+ {
+  "rank": 174,
+  "name": "Homicide: Life on the Street",
+  "year": 1993,
+  "rating": 8.7,
+  "tvmaze": 830,
+  "premiered": "1993-01-31",
+  "ended": "2000-02-13",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>One of the most critically acclaimed shows in TV history, <b>Homicide: Life on the Street</b> reinvigorated a tired genre by focusing on the grueling work of solving murders instead of an endless succession of bloody crimes and car chases. Inspired by David Simon's Edgar Award-winning account of Baltimore homicide detectives and brought to television by writer Paul Attanasio and director Barry ",
+  "seasons": {
+   "1": 9,
+   "2": 4,
+   "3": 20,
+   "4": 22,
+   "5": 22,
+   "6": 23,
+   "7": 22
+  },
+  "total": 122,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/15762.jpg"
+ },
+ {
+  "rank": 175,
+  "name": "Anne with an E",
+  "year": 2017,
+  "rating": 8.6,
+  "tvmaze": 20400,
+  "premiered": "2017-03-19",
+  "ended": "2019-11-24",
+  "genres": [
+   "Drama",
+   "Family",
+   "History"
+  ],
+  "summary": "<p><b>Anne with an E</b> is a coming-of-age story about an outsider who, against all odds and numerous challenges, fights for love and acceptance and for her place in the world. The series centers on a young orphaned girl in the late 1890's, who, after an abusive childhood spent in orphanages and the homes of strangers, is mistakenly sent to live with an elderly spinster and her aging brother. Ove",
+  "seasons": {
+   "1": 7,
+   "2": 10,
+   "3": 10
+  },
+  "total": 27,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/213/533113.jpg"
+ },
+ {
+  "rank": 176,
+  "name": "Boardwalk Empire",
+  "year": 2010,
+  "rating": 8.5,
+  "tvmaze": 102,
+  "premiered": "2010-09-19",
+  "ended": "2014-10-26",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>As the country struggles to cope with the Great Depression and the end of Prohibition looms, Nucky Thompson looks to legitimize himself through alliances with liquor producers, while rivals Lucky Luciano and Meyer Lansky seek to consolidate their power in the wake of Arnold Rothstein's death and eliminate all competition - by any means necessary on <b>Boardwalk Empire</b>.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 12,
+   "5": 8
+  },
+  "total": 56,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/405/1012589.jpg"
+ },
+ {
+  "rank": 177,
+  "name": "Critical Role",
+  "year": 2015,
+  "rating": 9.0,
+  "tvmaze": 13215,
+  "premiered": "2015-03-13",
+  "ended": null,
+  "genres": [
+   "Adventure",
+   "Fantasy"
+  ],
+  "summary": "<p>Voice actor Matthew Mercer leads a group of fellow voice actors on epic Dungeons &amp; Dragons campaigns. These familiar voices bring the audience into the full experience of D&amp;D, allowing imaginations to soar as the characters embark on adventures. This is <b>Critical Role</b>!</p>",
+  "seasons": {
+   "1": 115,
+   "2": 141,
+   "3": 121,
+   "4": 45
+  },
+  "total": 422,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/379/948363.jpg"
+ },
+ {
+  "rank": 178,
+  "name": "Dopesick",
+  "year": 2021,
+  "rating": 8.6,
+  "tvmaze": 48731,
+  "premiered": "2021-10-13",
+  "ended": "2021-11-17",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>Samuel Finnix, an old-school doctor who approaches his practice with kindness and compassion, but finds himself embroiled in Big Pharma's deadly secret. </p>",
+  "seasons": {
+   "1": 8
+  },
+  "total": 8,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/592/1480209.jpg"
+ },
+ {
+  "rank": 179,
+  "name": "Archer",
+  "year": 2009,
+  "rating": 8.6,
+  "tvmaze": 315,
+  "premiered": "2009-09-17",
+  "ended": "2023-12-17",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Espionage"
+  ],
+  "summary": "<p><b>Archer</b> is an animated, half-hour comedy set at the International Secret Intelligence Service, a spy agency where espionage and global crises are merely opportunities for its highly trained employees to confuse, undermine, betray and royally screw each other.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13,
+   "6": 13,
+   "7": 10,
+   "8": 8,
+   "9": 8,
+   "10": 9,
+   "11": 8,
+   "12": 8,
+   "13": 8,
+   "14": 9
+  },
+  "total": 143,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/475/1188095.jpg"
+ },
+ {
+  "rank": 180,
+  "name": "Yeh Meri Family",
+  "year": 2018,
+  "rating": 8.9,
+  "tvmaze": 40857,
+  "premiered": "2018-07-13",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p>Set in the summer of 1998, the series tells the story about conflicting emotions towards family members from the eyes of a twelve year old.</p>",
+  "seasons": {
+   "1": 7,
+   "2": 5,
+   "3": 5,
+   "4": 5
+  },
+  "total": 22,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/531/1329673.jpg"
+ },
+ {
+  "rank": 181,
+  "name": "Scavengers Reign",
+  "year": 2023,
+  "rating": 8.6,
+  "tvmaze": 62554,
+  "premiered": "2023-10-19",
+  "ended": "2023-11-09",
+  "genres": [
+   "Drama",
+   "Action",
+   "Science-Fiction"
+  ],
+  "summary": "<p>When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued.</p>",
+  "seasons": {
+   "1": 12
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/482/1205705.jpg"
+ },
+ {
+  "rank": 182,
+  "name": "Farouk Omar",
+  "year": 2012,
+  "rating": 8.9,
+  "tvmaze": 5868,
+  "premiered": "2012-07-20",
+  "ended": "2012-08-18",
+  "genres": [
+   "Drama",
+   "War",
+   "History"
+  ],
+  "summary": "<p>Omar ibn Al-Khattab is the most powerful and influential Muslim caliph in history. However, he has made an array of achievements and contributions.</p>",
+  "seasons": {
+   "1": 30
+  },
+  "total": 30,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/23/58146.jpg"
+ },
+ {
+  "rank": 183,
+  "name": "Mystery Science Theater 3000",
+  "year": 1988,
+  "rating": 8.6,
+  "tvmaze": 19499,
+  "premiered": "1988-11-24",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Science-Fiction"
+  ],
+  "summary": "<p><b>Mystery Science Theater 3000 </b>started as a locally produced television show for KTMA in Minnesota but soon grew in popularity. It moved to Comedy Central (originally the Comedy Channel), then to Syfy. After an eighteen-year hiatus, the crew of the Satellite of Love returned in 2017, airing on Netflix for two seasons. In 2021, the production started its own streaming service, The Gizmoplex",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 24,
+   "4": 24,
+   "5": 24,
+   "6": 24,
+   "7": 6,
+   "8": 22,
+   "9": 13,
+   "10": 13,
+   "11": 14,
+   "12": 6,
+   "13": 13,
+   "14": 4
+  },
+  "total": 213,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/645/1612880.jpg"
+ },
+ {
+  "rank": 184,
+  "name": "The Bugs Bunny Show",
+  "year": 1960,
+  "rating": 8.5,
+  "tvmaze": 21978,
+  "premiered": "1960-10-11",
+  "ended": "1971-02-12",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p><b>The Bugs Bunny Show</b> is an animated television anthology series hosted by Bugs Bunny, that was mainly composed of Looney Tunes and Merrie Melodies cartoons released by Warner Bros. between August 1, 1948 and the end of 1969. The show originally debuted as a primetime half-hour program on ABC in 1960, featuring three theatrical Warner Bros. Cartoons with new linking sequences produced by t",
+  "seasons": {
+   "1": 22,
+   "2": 1,
+   "3": 1
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/79/199028.jpg"
+ },
+ {
+  "rank": 185,
+  "name": "Justified",
+  "year": 2010,
+  "rating": 8.6,
+  "tvmaze": 106,
+  "premiered": "2010-03-16",
+  "ended": "2015-04-14",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Western"
+  ],
+  "summary": "<p>Deputy U.S. Marshal Raylan Givens is something of a 19th century-style officer in modern times, whose unconventional enforcement of justice makes him a target with criminals and a problem for his superiors in the U.S. Marshals Service. As a result of an eager but \"justified\" shooting of a Miami fugitive while on assignment in Florida, Givens is reassigned to Lexington, Kentucky, in a district t",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 13,
+   "6": 13
+  },
+  "total": 78,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/808.jpg"
+ },
+ {
+  "rank": 186,
+  "name": "Stranger Things",
+  "year": 2016,
+  "rating": 8.6,
+  "tvmaze": 2993,
+  "premiered": "2016-07-15",
+  "ended": "2025-12-31",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Science-Fiction"
+  ],
+  "summary": "<p>When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces and one strange little girl.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 9,
+   "3": 8,
+   "4": 9,
+   "5": 8
+  },
+  "total": 42,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg"
+ },
+ {
+  "rank": 187,
+  "name": "The Rehearsal",
+  "year": 2022,
+  "rating": 8.5,
+  "tvmaze": 56116,
+  "premiered": "2022-07-15",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Nathan Fielder returns to television for a new series that explores the lengths one man will go to reduce the uncertainties of everyday life. With a construction crew, a legion of actors, and seemingly unlimited resources, Fielder allows ordinary people to prepare for life's biggest moments by \"rehearsing\" them in carefully crafted simulations of his own design. When a single misstep could shat",
+  "seasons": {
+   "1": 6,
+   "2": 6
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/564/1410775.jpg"
+ },
+ {
+  "rank": 188,
+  "name": "QI",
+  "year": 2003,
+  "rating": 8.6,
+  "tvmaze": 703,
+  "premiered": "2003-09-11",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Sandi Toksvig, Alan Davies and a host of comedy stars swap funny facts on every subject under the sun. It doesn't matter if they're right, as long as they're quite interesting.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "4": 13,
+   "5": 13,
+   "6": 12,
+   "7": 16,
+   "8": 16,
+   "9": 16,
+   "10": 16,
+   "11": 16,
+   "12": 16,
+   "13": 16,
+   "14": 16,
+   "15": 16,
+   "16": 16,
+   "17": 16,
+   "18": 16,
+   "19": 14,
+   "20": 14,
+   "21": 15,
+   "22": 14,
+   "23": 14,
+   "24": 6
+  },
+  "total": 343,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/651/1627713.jpg"
+ },
+ {
+  "rank": 189,
+  "name": "Endeavour",
+  "year": 2012,
+  "rating": 8.6,
+  "tvmaze": 1268,
+  "premiered": "2012-01-02",
+  "ended": "2023-03-12",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Mystery"
+  ],
+  "summary": "<p>The early days of a young Endeavour Morse, whose experiences as a detective constable with the Oxford City Police will ultimately shape his future.</p>",
+  "seasons": {
+   "1": 4,
+   "2": 4,
+   "3": 4,
+   "4": 4,
+   "5": 6,
+   "6": 4,
+   "7": 3,
+   "8": 3,
+   "9": 3
+  },
+  "total": 35,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/449/1123748.jpg"
+ },
+ {
+  "rank": 190,
+  "name": "Battlestar Galactica",
+  "year": 2003,
+  "rating": 8.5,
+  "tvmaze": 166,
+  "premiered": "2003-12-08",
+  "ended": "2009-10-27",
+  "genres": [
+   "Drama",
+   "Science-Fiction",
+   "War"
+  ],
+  "summary": "<p>The world ended with no warning, and all that was left… was hope.</p><p>A truce between the humans of the Twelve Colonies and the Cylons—intelligent robots designed by humankind—lasts for 40 tense and silent years. <b>Battlestar Galactica</b> picks up just as the Cylons commit mass genocide against humanity. Only the Battlestar Galactica (an old warship about to be decommissioned and turned int",
+  "seasons": {
+   "1": 13,
+   "2": 20,
+   "3": 20,
+   "4": 20
+  },
+  "total": 73,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/0/2313.jpg"
+ },
+ {
+  "rank": 191,
+  "name": "Regular Show",
+  "year": 2010,
+  "rating": 8.6,
+  "tvmaze": 868,
+  "premiered": "2010-09-06",
+  "ended": "2017-01-16",
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "summary": "<p>The<b> Regular Show</b> is about Mordecai and Rigby who are two best friends who take the problems and mundane tasks of their boring job to fantastical places.</p>",
+  "seasons": {
+   "1": 12,
+   "2": 28,
+   "3": 39,
+   "4": 37,
+   "5": 37,
+   "6": 28,
+   "7": 36,
+   "8": 29
+  },
+  "total": 246,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498208.jpg"
+ },
+ {
+  "rank": 192,
+  "name": "Dragon Ball",
+  "year": 1986,
+  "rating": 8.5,
+  "tvmaze": 2102,
+  "premiered": "1986-02-26",
+  "ended": "1989-04-19",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p>This is where it all begins. The story starts with Goku at 12 when he first meets Bulma and is introduced to the legend of the Dragonballs: who ever gets all seven Dragonballs will have their wish granted by Shenron, the Dragon who resides within the balls. As Goku goes along his adventure he meets other characters such as Master Roshi, Krillin and others.</p>",
+  "seasons": {
+   "1": 28,
+   "2": 29,
+   "3": 44,
+   "4": 21,
+   "5": 31
+  },
+  "total": 153,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/436/1091415.jpg"
+ },
+ {
+  "rank": 193,
+  "name": "The Venture Bros.",
+  "year": 2003,
+  "rating": 8.6,
+  "tvmaze": 304,
+  "premiered": "2003-02-16",
+  "ended": "2023-07-21",
+  "genres": [
+   "Comedy",
+   "Adventure"
+  ],
+  "summary": "<p><b>The Venture Bros.</b> is an American animated television series that premiered on Cartoon Network's Adult Swim on February 16, 2003. The series mixes action and comedy together while it chronicles the adventures of the Venture family: well-meaning but incompetent teenagers Hank and Dean Venture; their emotionally insecure, ethically challenged super-scientist father Dr. Thaddeus \"Rusty\" Vent",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 16,
+   "5": 8,
+   "6": 8,
+   "7": 10
+  },
+  "total": 81,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5028.jpg"
+ },
+ {
+  "rank": 194,
+  "name": "Justice League",
+  "year": 2001,
+  "rating": 8.5,
+  "tvmaze": 22040,
+  "premiered": "2001-11-17",
+  "ended": "2004-05-29",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p><b>Justice League</b> is based on the comic book and associated comic book characters published by DC Comics. After its second season, it became <i>Justice League Unlimited</i>, and ran an additional three seasons.</p>",
+  "seasons": {
+   "1": 26,
+   "2": 26
+  },
+  "total": 52,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/80/200323.jpg"
+ },
+ {
+  "rank": 195,
+  "name": "Yes, Prime Minister",
+  "year": 1986,
+  "rating": 8.6,
+  "tvmaze": 6647,
+  "premiered": "1986-01-09",
+  "ended": "1988-01-28",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Continuing the struggle of Minster Jim Hacker to actually get something done in Whitehall politics, <b>Yes, Prime Minister</b> saw Jim achieve every politician's dream and slide up the greasy pole, right to the door of Number 10.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/25/62845.jpg"
+ },
+ {
+  "rank": 196,
+  "name": "What We Do in the Shadows",
+  "year": 2019,
+  "rating": 8.5,
+  "tvmaze": 34522,
+  "premiered": "2019-03-27",
+  "ended": "2024-12-16",
+  "genres": [
+   "Comedy",
+   "Horror",
+   "Supernatural"
+  ],
+  "summary": "<p>Set in New York City, <b>What We Do in the Shadows</b> follows three vampires who have been roommates for hundreds and hundreds of years.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 11
+  },
+  "total": 61,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/535/1337833.jpg"
+ },
+ {
+  "rank": 197,
+  "name": "Samurai Champloo",
+  "year": 2004,
+  "rating": 8.5,
+  "tvmaze": 4924,
+  "premiered": "2004-05-20",
+  "ended": "2005-03-19",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Adventure",
+   "Anime"
+  ],
+  "summary": "<p>From the makers of Cowboy Bebop comes <b>Samurai Champloo</b>! Sometime during the 17th-19th century, during the Japanese \"Edo era\", two Samurai Warriors known as Mugen and Jin, have a chance meeting with a 15 year old girl named Fuu. Through a series of events, Fuu leads the warriors on a quest into several differant Japanese locations to find the samurai who smells of sunflowers. Little do th",
+  "seasons": {
+   "1": 26
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/21/53672.jpg"
+ },
+ {
+  "rank": 198,
+  "name": "Dragon Ball",
+  "year": 1995,
+  "rating": 8.5,
+  "tvmaze": 2102,
+  "premiered": "1986-02-26",
+  "ended": "1989-04-19",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime",
+   "Fantasy"
+  ],
+  "summary": "<p>This is where it all begins. The story starts with Goku at 12 when he first meets Bulma and is introduced to the legend of the Dragonballs: who ever gets all seven Dragonballs will have their wish granted by Shenron, the Dragon who resides within the balls. As Goku goes along his adventure he meets other characters such as Master Roshi, Krillin and others.</p>",
+  "seasons": {
+   "1": 28,
+   "2": 29,
+   "3": 44,
+   "4": 21,
+   "5": 31
+  },
+  "total": 153,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/436/1091415.jpg"
+ },
+ {
+  "rank": 199,
+  "name": "Young Justice",
+  "year": 2010,
+  "rating": 8.6,
+  "tvmaze": 689,
+  "premiered": "2010-11-26",
+  "ended": "2022-06-09",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p><b>Young Justice</b> is an animated series about a squad of teenage superheroes from the DC Comics universe. Three years after<i> Young Justice</i> was cancelled by Cartoon Network, the cult action-animated series came back on DC Universe.</p>",
+  "seasons": {
+   "1": 26,
+   "2": 20,
+   "3": 26,
+   "4": 26
+  },
+  "total": 98,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/364/911074.jpg"
+ },
+ {
+  "rank": 200,
+  "name": "The Haunting of Hill House",
+  "year": 2018,
+  "rating": 8.5,
+  "tvmaze": 29191,
+  "premiered": "2018-10-12",
+  "ended": "2018-10-12",
+  "genres": [
+   "Drama",
+   "Horror",
+   "Mystery"
+  ],
+  "summary": "<p><b>The Haunting of Hill House</b> is a modern reimagining of Shirley Jackson's classic 1959 novel. Flashing between past and present, a fractured family confronts haunting memories of their old home and the terrifying events that drove them from it.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/498/1246083.jpg"
+ },
+ {
+  "rank": 201,
+  "name": "Demon Slayer: Kimetsu no Yaiba",
+  "year": 2019,
+  "rating": 8.5,
+  "tvmaze": null
+ },
+ {
+  "rank": 202,
+  "name": "Heated Rivalry",
+  "year": 2025,
+  "rating": 8.7,
+  "tvmaze": 85269,
+  "premiered": "2025-11-28",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Romance",
+   "Sports"
+  ],
+  "summary": "<p>Two hockey players must decide if there is room in their fiercely competitive world for real love.</p>",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/598/1495771.jpg"
+ },
+ {
+  "rank": 203,
+  "name": "Detectorists",
+  "year": 2014,
+  "rating": 8.6,
+  "tvmaze": 3451,
+  "premiered": "2014-10-02",
+  "ended": "2022-12-26",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Comedy series about two friends who go in search of their hearts' desire with a couple of metal detectors.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "total": 18,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/18/45415.jpg"
+ },
+ {
+  "rank": 204,
+  "name": "The IT Crowd",
+  "year": 2006,
+  "rating": 8.5,
+  "tvmaze": 539,
+  "premiered": "2006-02-03",
+  "ended": "2013-09-27",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>The comedic misadventures of Roy, Moss and their grifting supervisor Jen, a rag-tag team of IT support workers at a large corporation headed by a hotheaded yuppie.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6,
+   "4": 6
+  },
+  "total": 24,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/4/11405.jpg"
+ },
+ {
+  "rank": 205,
+  "name": "Rocket Boys",
+  "year": 2022,
+  "rating": 8.8,
+  "tvmaze": 60326,
+  "premiered": "2022-02-04",
+  "ended": "2023-03-16",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "summary": "<p>Spanning three crucial decades (1940-60s) in the history of India, the story chronicles the life of three great men responsible for launching India's space and nuclear programs respectively: Dr. Hobi J. Bhabha, the architect of India's Nuclear Programme, Dr. Vikram Sarabhai, universally acknowledged as the Father of the Indian Space Programme and Dr. A.P.J. Abdul Kalam, the pioneer of modern In",
+  "seasons": {
+   "1": 8,
+   "2": 8
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/521/1304759.jpg"
+ },
+ {
+  "rank": 206,
+  "name": "Flight of the Conchords",
+  "year": 2007,
+  "rating": 8.5,
+  "tvmaze": 994,
+  "premiered": "2007-06-17",
+  "ended": "2009-03-22",
+  "genres": [
+   "Comedy",
+   "Music"
+  ],
+  "summary": "<p><b>Flight of the Conchords</b> follows the trials and tribulations of a two man, digi-folk band from New Zealand as they try to make a name for themselves in their adopted home of New York City. The band is made up of Bret McKenzie on guitar and vocals, and Jemaine Clement on guitar and vocals. Bret and Jemaine have moved to New York in the hope of forging a successful music career. So far they",
+  "seasons": {
+   "1": 12,
+   "2": 10
+  },
+  "total": 22,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/41/103111.jpg"
+ },
+ {
+  "rank": 207,
+  "name": "Mr. Robot",
+  "year": 2015,
+  "rating": 8.5,
+  "tvmaze": 1871,
+  "premiered": "2015-06-24",
+  "ended": "2019-12-22",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p><b>Mr. Robot</b> follows Elliot, a young programmer who works as a cyber-security engineer by day and as a vigilante hacker by night. Elliot finds himself at a crossroads when the mysterious leader of an underground hacker group recruits him to destroy the firm he is paid to protect. Compelled by his personal beliefs, Elliot struggles to resist the chance to take down the multinational CEOs he ",
+  "seasons": {
+   "1": 10,
+   "2": 12,
+   "3": 10,
+   "4": 13
+  },
+  "total": 45,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/211/528026.jpg"
+ },
+ {
+  "rank": 208,
+  "name": "Black Sun",
+  "year": 2017,
+  "rating": 8.8,
+  "tvmaze": 64909,
+  "premiered": "2022-10-28",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Adventure",
+   "Science-Fiction"
+  ],
+  "summary": "<p>The year is 2022. Half a century has passed since the government declared the coexistence of humans and Kaijin. In times of chaos, a girl named Aoi Izumi, a young human rights activist who appeals for the abolition of discrimination, meets a man. Kotaro Minami, the candidate for the next Creation King and a byproduct of the \"Black Sun\"'s existence.</p><p>The truth about Creation King and the Ka",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/428/1071917.jpg"
+ },
+ {
+  "rank": 209,
+  "name": "Samurai Jack",
+  "year": 2001,
+  "rating": 8.5,
+  "tvmaze": 1603,
+  "premiered": "2001-08-10",
+  "ended": "2017-05-20",
+  "genres": [
+   "Action",
+   "Adventure"
+  ],
+  "summary": "<p><b>Samurai Jack</b> is a brave and honorable samurai from the distant past trapped in a nightmarish future. He is terrorized by his sworn enemy, the evil shapeshifting demon Aku. He quests for a way back to the past so that he may stop Aku once and for all.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 13,
+   "5": 10
+  },
+  "total": 62,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/33/82695.jpg"
+ },
+ {
+  "rank": 210,
+  "name": "Happy Valley",
+  "year": 2014,
+  "rating": 8.5,
+  "tvmaze": 286,
+  "premiered": "2014-04-29",
+  "ended": "2023-02-05",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>When a kidnap spirals out of control, Yorkshire police sergeant Catherine Cawood comes face to face with the man who destroyed her family.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6
+  },
+  "total": 18,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/1/4886.jpg"
+ },
+ {
+  "rank": 211,
+  "name": "Derry Girls",
+  "year": 2018,
+  "rating": 8.5,
+  "tvmaze": 33320,
+  "premiered": "2018-01-04",
+  "ended": "2022-05-18",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>16-year-old Erin Quinn lives with her uncompromising mother, her long-suffering father and the fearsome ‘Granda Joe', a man whose love for his daughters and granddaughters is surpassed only by his contempt for his son-in-law.</p><p>It's the early 90s, and Erin is used to seeing her country on the nightly news and speaking in acronyms (The IRA, The UDA, The RUC). This is a time of armed police i",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 7
+  },
+  "total": 19,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/402/1007479.jpg"
+ },
+ {
+  "rank": 212,
+  "name": "The Family Man",
+  "year": 2019,
+  "rating": 8.6,
+  "tvmaze": 43728,
+  "premiered": "2019-09-20",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Action",
+   "Thriller"
+  ],
+  "summary": "<p><b>The Family Man</b> follows the journey of Srikant Tiwari, a man who tries to strike a balance between the responsibilities of his family while working for a highly secretive special cell of the National Intelligence Agency, attempting to spot and prevent large-scale terror attacks on the country and its citizens.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 9,
+   "3": 7
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/599/1498893.jpg"
+ },
+ {
+  "rank": 213,
+  "name": "The Queen's Gambit",
+  "year": 2020,
+  "rating": 8.5,
+  "tvmaze": 41428,
+  "premiered": "2020-10-23",
+  "ended": "2020-10-23",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p>Chronicling the life of an orphan chess prodigy, the story - set during the Cold War era - follows Beth Harmon from the age of eight to twenty-two, as she struggles with addiction in a quest to become the greatest chess player in the world.</p>",
+  "seasons": {
+   "1": 7
+  },
+  "total": 7,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/510/1275203.jpg"
+ },
+ {
+  "rank": 214,
+  "name": "Coupling",
+  "year": 2000,
+  "rating": 8.5,
+  "tvmaze": 1086,
+  "premiered": "2003-09-25",
+  "ended": "2003-10-23",
+  "genres": [
+   "Drama",
+   "Comedy",
+   "Romance"
+  ],
+  "summary": "<p><b>Coupling</b> centers on the dating, sexual adventures, and mishaps of six friends in their late twenties and thirties, often depicting the three women and the three men each talking among themselves about the same events, but in entirely different terms.</p>",
+  "seasons": {
+   "1": 10
+  },
+  "total": 10,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/17198.jpg"
+ },
+ {
+  "rank": 215,
+  "name": "Mob Psycho 100",
+  "year": 2016,
+  "rating": 8.5,
+  "tvmaze": 18260,
+  "premiered": "2016-07-12",
+  "ended": "2022-12-21",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Anime",
+   "Horror"
+  ],
+  "summary": "<p>Kageyama Shigeo (a.k.a. \"Mob\") is a 8th grader with psychic abilities. He could bend spoons and lift objects with his mind from a young age, but he slowly began to withhold from using his abilities in public due to the negative attention he kept receiving. Now, the only thing he wants is to become friends with a girl in his class, Tsubomi. With his psychic \"mentor\" (who has no psychic powers), ",
+  "seasons": {
+   "1": 12,
+   "2": 13,
+   "3": 12
+  },
+  "total": 37,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/508/1270187.jpg"
+ },
+ {
+  "rank": 216,
+  "name": "I'm Alan Partridge",
+  "year": 1997,
+  "rating": 8.6,
+  "tvmaze": 2575,
+  "premiered": "1997-11-03",
+  "ended": "2002-12-16",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Back of the net! Can the voice of Radio Norwich escape the Travel Tavern, and bounce back as the broadcasting legend he deserves to be?</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6
+  },
+  "total": 12,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/13/34438.jpg"
+ },
+ {
+  "rank": 217,
+  "name": "Alchemy of Souls",
+  "year": 2022,
+  "rating": 8.7,
+  "tvmaze": 62248,
+  "premiered": "2022-06-18",
+  "ended": "2023-01-08",
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Romance"
+  ],
+  "summary": "<p>Set in a fictional country called Daeho that does not exist in history or on maps, it is about the love and growth of young mages as they overcome their twisted fates due to a magic spell known as the \"alchemy of souls\", which allows souls to switch bodies. It follows the story of an elite assassin named Naksu, whose soul is accidentally trapped inside the weak body of Moo Duk—Jang Wook's serva",
+  "seasons": {
+   "1": 20,
+   "2": 10
+  },
+  "total": 30,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/609/1523773.jpg"
+ },
+ {
+  "rank": 218,
+  "name": "Ezel",
+  "year": 2009,
+  "rating": 8.6,
+  "tvmaze": 8448,
+  "premiered": "2009-09-28",
+  "ended": "2011-06-20",
+  "genres": [
+   "Drama",
+   "Crime",
+   "Thriller"
+  ],
+  "summary": "<p>Betrayed by his trusted friends and the woman he loved, Ömer Uçar returns as Ezel to exact his vengeance.</p>",
+  "seasons": {
+   "1": 33,
+   "2": 38
+  },
+  "total": 71,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/30/75370.jpg"
+ },
+ {
+  "rank": 219,
+  "name": "Jujutsu Kaisen",
+  "year": 2020,
+  "rating": 8.5,
+  "tvmaze": 48450,
+  "premiered": "2020-10-02",
+  "ended": null,
+  "genres": [
+   "Action",
+   "Anime",
+   "Horror",
+   "Supernatural"
+  ],
+  "summary": "<p>Although Yuji Itadori looks like your average teenager, his immense physical strength is something to behold! Every sports club wants him to join, but Itadori would rather hang out with the school outcasts in the Occult Research Club. One day, the club manages to get their hands on a sealed cursed object. Little do they know the terror they'll unleash when they break the seal…</p>",
+  "seasons": {
+   "1": 24,
+   "2": 23,
+   "3": 12
+  },
+  "total": 59,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/608/1521905.jpg"
+ },
+ {
+  "rank": 220,
+  "name": "Long Way Round",
+  "year": 2004,
+  "rating": 8.6,
+  "tvmaze": 2249,
+  "premiered": "2004-10-18",
+  "ended": "2004-11-29",
+  "genres": [
+   "Adventure",
+   "Travel"
+  ],
+  "summary": "<p>Setting off from London, Ewan and Charley travel through some of the most beautiful, but often dangerous, terrain the world has to offer. Crossing over into mainland Europe, they travelled through France, Belgium, Germany, Czech Republic, Slovakia, Ukraine, Russia, Kazakhstan, Mongolia, Siberia, Alaska, Canada and three months later they arrived at their final destination, New York City USA!</p",
+  "seasons": {
+   "1": 7
+  },
+  "total": 7,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/46/115890.jpg"
+ },
+ {
+  "rank": 221,
+  "name": "All Creatures Great & Small",
+  "year": 2020,
+  "rating": 8.6,
+  "tvmaze": 42836,
+  "premiered": "2020-09-01",
+  "ended": null,
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p><b>All Creatures Great and Small</b> chronicles the adventures of a young country veterinarian.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 6,
+   "3": 6,
+   "4": 6,
+   "5": 6,
+   "6": 6,
+   "7": 6
+  },
+  "total": 42,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/593/1483974.jpg"
+ },
+ {
+  "rank": 222,
+  "name": "Twin Peaks",
+  "year": 2017,
+  "rating": 8.5,
+  "tvmaze": 156,
+  "premiered": "1990-04-08",
+  "ended": "2017-09-03",
+  "genres": [
+   "Crime",
+   "Mystery",
+   "Supernatural"
+  ],
+  "summary": "<p>Set in the fictional town of Twin Peaks in northeast Washington state, this is the story of FBI Special Agent Dale Cooper and his investigation of the murder of a popular local teenage schoolgirl, Laura Palmer.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 22,
+   "3": 18
+  },
+  "total": 48,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/397/992910.jpg"
+ },
+ {
+  "rank": 223,
+  "name": "Making a Murderer",
+  "year": 2015,
+  "rating": 8.5,
+  "tvmaze": 7989,
+  "premiered": "2015-12-18",
+  "ended": "2018-10-19",
+  "genres": [
+   "Crime"
+  ],
+  "summary": "<p><b>Making a Murderer </b>chronicles the story of Steven Avery, who spent 18 years in prison for rape and was freed after DNA linked another man to the crime. His release triggered major criminal justice reform legislation, and he filed a lawsuit that threatened to expose corruption in local law enforcement and award him millions of dollars. But in the midst of the civil case, he became the prim",
+  "seasons": {
+   "1": 10,
+   "2": 10
+  },
+  "total": 20,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/46/116051.jpg"
+ },
+ {
+  "rank": 224,
+  "name": "Sons of Anarchy",
+  "year": 2008,
+  "rating": 8.5,
+  "tvmaze": 76,
+  "premiered": "2008-09-03",
+  "ended": "2014-12-09",
+  "genres": [
+   "Drama",
+   "Action",
+   "Crime"
+  ],
+  "summary": "<p><b>Sons of Anarchy</b> is an American television drama series created by Kurt Sutter, about the lives of a close-knit outlaw motorcycle club operating in Charming, a fictional town in California's Central Valley. The show centers on protagonist Jackson \"Jax\" Teller (Charlie Hunnam), initially the vice president of the club, who begins questioning the club and himself.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 14,
+   "5": 13,
+   "6": 13,
+   "7": 13
+  },
+  "total": 92,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/495/1239905.jpg"
+ },
+ {
+  "rank": 225,
+  "name": "Takopi's Original Sin",
+  "year": 2025,
+  "rating": 8.7,
+  "tvmaze": 81377,
+  "premiered": "2025-06-27",
+  "ended": "2025-08-01",
+  "genres": [
+   "Drama",
+   "Anime",
+   "Horror"
+  ],
+  "summary": "<p>Happy alien Takopi, lands on Earth with one mission: to spread happiness! When he meets Shizuka, a lonely fourth grader, he vows to bring back her smile using his magical Happy Gadgets. But as he uncovers the pain in her life, Takopi learns that true happiness may require more than gadgets.</p>",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/576/1440374.jpg"
+ },
+ {
+  "rank": 226,
+  "name": "Spaced",
+  "year": 1999,
+  "rating": 8.5,
+  "tvmaze": 1065,
+  "premiered": "1999-09-24",
+  "ended": "2001-04-13",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Surreal cult sitcom starring Simon Pegg and Jessica Stevenson, with more pop culture references than you can shake a light sabre at.</p>",
+  "seasons": {
+   "1": 7,
+   "2": 7
+  },
+  "total": 14,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/17057.jpg"
+ },
+ {
+  "rank": 227,
+  "name": "Whose Line Is It Anyway?",
+  "year": 1998,
+  "rating": 8.5,
+  "tvmaze": 536,
+  "premiered": "1998-08-05",
+  "ended": "2024-11-01",
+  "genres": [
+   "Comedy",
+   "Family"
+  ],
+  "summary": "<p><b>Whose Line Is It Anyway?</b> features cast members who, along with a special guest each episode, must put their comedic skills to the test through a series of spontaneous improv games, prompted only by random ideas supplied by the studio audience.</p>",
+  "seasons": {
+   "1": 20,
+   "2": 39,
+   "3": 39,
+   "4": 31,
+   "5": 34,
+   "6": 10,
+   "7": 25,
+   "8": 21,
+   "9": 12,
+   "10": 24,
+   "11": 20,
+   "12": 20,
+   "13": 15,
+   "14": 17,
+   "15": 12,
+   "16": 20,
+   "17": 10,
+   "18": 10,
+   "19": 14,
+   "20": 22,
+   "21": 16
+  },
+  "total": 431,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/534/1335935.jpg"
+ },
+ {
+  "rank": 228,
+  "name": "Gintama",
+  "year": 2005,
+  "rating": 8.7,
+  "tvmaze": 4150,
+  "premiered": "2006-04-04",
+  "ended": "2018-10-07",
+  "genres": [
+   "Comedy",
+   "Action",
+   "Anime"
+  ],
+  "summary": "<p>Life isn't easy in feudal Japan... especially since the aliens landed and conquered everything! Oh sure, the new health care is great, but the public ban on the use of swords has left a lot of defeated samurai with a difficult decision to make concerning their future career paths! This is especially true if, as in the case of Gintoki Sakata, they're not particularly inclined towards holding a d",
+  "seasons": {
+   "1": 49,
+   "2": 50,
+   "3": 51,
+   "4": 51,
+   "5": 51,
+   "6": 13,
+   "7": 51,
+   "8": 12,
+   "9": 13,
+   "10": 26
+  },
+  "total": 367,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/20/50206.jpg"
+ },
+ {
+  "rank": 229,
+  "name": "Impractical Jokers",
+  "year": 2011,
+  "rating": 8.5,
+  "tvmaze": 1139,
+  "premiered": "2011-12-15",
+  "ended": null,
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Four longtime friends take dares to outrageous new levels in truTV's hilarious series <b>Impractical Jokers</b>. Q, Murr, Joe and Sal bravely face some of the most unbelievably awkward and brazen hijinks yet, daring each other with over-the-top challenges that are guaranteed to set a new side-splitting standard.</p>",
+  "seasons": {
+   "1": 16,
+   "2": 28,
+   "3": 31,
+   "4": 26,
+   "5": 26,
+   "6": 26,
+   "7": 25,
+   "8": 26,
+   "9": 26,
+   "10": 17,
+   "11": 25,
+   "12": 18,
+   "13": 7
+  },
+  "total": 297,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/633/1583027.jpg"
+ },
+ {
+  "rank": 230,
+  "name": "Twinkling Watermelon",
+  "year": 2023,
+  "rating": 8.8,
+  "tvmaze": 71088,
+  "premiered": "2023-09-25",
+  "ended": "2023-11-14",
+  "genres": [
+   "Fantasy",
+   "Music",
+   "Romance"
+  ],
+  "summary": "<p><b>Twinkling Watermelon</b> follows a story about CODA, (a deaf child born under deaf parents) a boy born of natural talent for music, and Eun Gyul, crash-landing into an unfamiliar space through a suspicious musical instrument store. Eun Gyul forms the band Watermelon Sugar with the youth he met there and communicates with them through music.</p>",
+  "seasons": {
+   "1": 16
+  },
+  "total": 16,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/543/1359037.jpg"
+ },
+ {
+  "rank": 231,
+  "name": "Neon Genesis Evangelion",
+  "year": 1995,
+  "rating": 8.5,
+  "tvmaze": 1925,
+  "premiered": "1995-10-04",
+  "ended": "1996-03-27",
+  "genres": [
+   "Drama",
+   "Action",
+   "Anime",
+   "Science-Fiction"
+  ],
+  "summary": "<p>The year is 2015, and half of the Earth's population is dead, victims of the disaster called Second Impact! Answering a summons from his enigmatic father, 14-year-old Shinji Ikari arrives in the rebuilt city of New Tokyo-3 just as a gigantic creature identified as an \"Angel\" attacks! Forced into the cockpit of a giant bio-mechanical construct known as an Evangelion, Shinji must defend the city ",
+  "seasons": {
+   "1": 26
+  },
+  "total": 26,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/11/27792.jpg"
+ },
+ {
+  "rank": 232,
+  "name": "Your Lie in April",
+  "year": 2014,
+  "rating": 8.6,
+  "tvmaze": 6605,
+  "premiered": "2014-10-10",
+  "ended": "2015-03-20",
+  "genres": [
+   "Drama",
+   "Anime",
+   "Music",
+   "Romance"
+  ],
+  "summary": "<p>Piano prodigy Arima Kosei dominated the competition and all child musicians knew his name. But after his mother, who was also his instructor, passed away, he had a mental breakdown while performing at a recital that resulted in him no longer being able to hear the sound of his piano even though his hearing was perfectly fine. Even two years later, Kosei hasn't touched the piano and views the wo",
+  "seasons": {
+   "1": 22
+  },
+  "total": 22,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/25/62602.jpg"
+ },
+ {
+  "rank": 233,
+  "name": "Through the Wormhole",
+  "year": 2010,
+  "rating": 8.6,
+  "tvmaze": 1605,
+  "premiered": "2010-06-09",
+  "ended": "2017-05-16",
+  "genres": [
+   "Science-Fiction",
+   "Mystery",
+   "Nature"
+  ],
+  "summary": "<p>Hosted by Morgan Freeman, <b>Through the Wormhole</b> explores the deepest mysteries of existence - the questions that have puzzled mankind for eternity. Can we eliminate evil? What is nothing? Is there a superior race? Now, science has evolved to the point where hard facts and evidence may be able to provide us with answers instead of philosophical theories. <i>Through the Wormhole</i> brings ",
+  "seasons": {
+   "1": 8,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 6,
+   "7": 4,
+   "8": 4
+  },
+  "total": 62,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/8/21801.jpg"
+ },
+ {
+  "rank": 234,
+  "name": "Mind Your Language",
+  "year": 1977,
+  "rating": 8.6,
+  "tvmaze": 1601,
+  "premiered": "1977-12-30",
+  "ended": "1986-04-12",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>The series focuses on adult students in a London school. The classes take place in the early evening, and are taught by Mr. Brown, though on occasion other individuals take over the class if he is not available. The class consists of foreigners with varying degrees of English proficiency. The humour of the show is derived from the students misunderstanding English words or terms, and plays up t",
+  "seasons": {
+   "1": 13,
+   "2": 8,
+   "3": 8,
+   "4": 13
+  },
+  "total": 42,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/87/218704.jpg"
+ },
+ {
+  "rank": 235,
+  "name": "The Boys",
+  "year": 2019,
+  "rating": 8.5,
+  "tvmaze": 15299,
+  "premiered": "2019-07-26",
+  "ended": "2026-05-20",
+  "genres": [
+   "Action",
+   "Fantasy",
+   "Adult"
+  ],
+  "summary": "<p>In a world where superheroes embrace the darker side of their massive celebrity and fame, <b>The Boys</b> centres on a group of vigilantes known informally as \"The Boys,\" who set out to take down corrupt superheroes with no more than blue collar grit and a willingness to fight dirty.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 8,
+   "5": 8
+  },
+  "total": 40,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/619/1547768.jpg"
+ },
+ {
+  "rank": 236,
+  "name": "My Brilliant Friend",
+  "year": 2018,
+  "rating": 8.6,
+  "tvmaze": 38058,
+  "premiered": "2018-11-18",
+  "ended": "2024-11-11",
+  "genres": [
+   "Drama"
+  ],
+  "summary": "<p><b>My Brilliant Friend</b> tells the story of Elena Greco, a now-elderly woman who discovers the most important friend in her life, Raffaella \"Lila\" Cerullo, seems to have disappeared without a trace. A writer, immersed in a house full of books, Greco turns on her computer and starts writing the story of their tempestuous friendship, starting from the point when Elena met Lila their first year ",
+  "seasons": {
+   "1": 8,
+   "2": 8,
+   "3": 8,
+   "4": 10
+  },
+  "total": 34,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/540/1350132.jpg"
+ },
+ {
+  "rank": 237,
+  "name": "Trailer Park Boys",
+  "year": 2001,
+  "rating": 8.5,
+  "tvmaze": 302,
+  "premiered": "2001-04-22",
+  "ended": null,
+  "genres": [
+   "Comedy",
+   "Crime"
+  ],
+  "summary": "<p>Follow the booze-fueled misadventures of three longtime pals and petty serial criminals who run scams from their Nova Scotia trailer park.</p>",
+  "seasons": {
+   "1": 6,
+   "2": 7,
+   "3": 8,
+   "4": 8,
+   "5": 10,
+   "6": 6,
+   "7": 10,
+   "8": 10,
+   "9": 10,
+   "10": 10,
+   "11": 10,
+   "12": 10
+  },
+  "total": 105,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5013.jpg"
+ },
+ {
+  "rank": 238,
+  "name": "Louie",
+  "year": 2010,
+  "rating": 8.5,
+  "tvmaze": 342,
+  "premiered": "2010-06-29",
+  "ended": "2015-05-28",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "summary": "<p><b>Louie</b> is a comedy filtered through the observational humor of Louis C.K. Each episode puts a spotlight on Louis' hectic life as a successful stand-up comedian and newly single father raising his two daughters. The single-camera comedy is a mix of Louis C.K.'s stand-up comedy and scripted short films.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 14,
+   "5": 8
+  },
+  "total": 61,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/2/5334.jpg"
+ },
+ {
+  "rank": 239,
+  "name": "Schitt's Creek",
+  "year": 2015,
+  "rating": 8.5,
+  "tvmaze": 1775,
+  "premiered": "2015-01-13",
+  "ended": "2020-04-07",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Schitt's Creek</b> centers on a formerly filthy rich video store magnate Johnny Rose, his soap star wife Moira, and their two kids, über-hipster son David and socialite daughter Alexis, who suddenly find themselves broke. They are forced to live in Schitt's Creek, a small depressing town they once bought as a joke.</p>",
+  "seasons": {
+   "1": 13,
+   "2": 13,
+   "3": 13,
+   "4": 12,
+   "5": 14,
+   "6": 14
+  },
+  "total": 79,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/279/697623.jpg"
+ },
+ {
+  "rank": 240,
+  "name": "The Great British Baking Show",
+  "year": 2010,
+  "rating": 8.6,
+  "tvmaze": 2950,
+  "premiered": "2010-08-17",
+  "ended": null,
+  "genres": [
+   "Food"
+  ],
+  "summary": "<p>Over 10 weeks, 12 of the best amateur bakers in Britain will whisk, knead, ice, beat and bake their way through classic British cakes, perfect patisserie, Italian delights, sticky caramel constructions and elaborate layered puddings. All 12 will be hoping to impress with their skill, creativity, knowledge and passion to clinch the Bake Off Crown. Each of the 30 new challenges have been carefull",
+  "seasons": {
+   "1": 6,
+   "2": 8,
+   "3": 10,
+   "4": 10,
+   "5": 10,
+   "6": 10,
+   "7": 10,
+   "8": 10,
+   "9": 10,
+   "10": 10,
+   "11": 10,
+   "12": 10,
+   "13": 10,
+   "14": 10,
+   "15": 10,
+   "16": 10,
+   "17": 10
+  },
+  "total": 164,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/642/1606557.jpg"
+ },
+ {
+  "rank": 241,
+  "name": "The Office",
+  "year": 2001,
+  "rating": 8.5,
+  "tvmaze": 526,
+  "premiered": "2005-03-24",
+  "ended": "2013-05-16",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Steve Carell stars in <b>The Office</b>, a fresh and funny mockumentary-style glimpse into the daily interactions of the eccentric workers at the Dunder Mifflin paper supply company. Based on the smash-hit British series of the same name and adapted for American Television by Greg Daniels, this fast-paced comedy parodies contemporary American water-cooler culture. Earnest but clueless regional ",
+  "seasons": {
+   "1": 6,
+   "2": 22,
+   "3": 25,
+   "4": 19,
+   "5": 28,
+   "6": 26,
+   "7": 27,
+   "8": 24,
+   "9": 25
+  },
+  "total": 202,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/481/1204342.jpg"
+ },
+ {
+  "rank": 242,
+  "name": "The Apothecary Diaries",
+  "year": 2023,
+  "rating": 8.6,
+  "tvmaze": 67017,
+  "premiered": "2023-10-21",
+  "ended": null,
+  "genres": [
+   "Anime",
+   "Romance",
+   "Mystery",
+   "History"
+  ],
+  "summary": "<p>Maomao lived a peaceful life with her apothecary father. Until one day, she's sold as a lowly servant to the emperor's palace. But she wasn't meant for a compliant life among royalty. So when imperial heirs fall ill, she decides to step in and find a cure! This catches the eye of Jinshi, a handsome palace official who promotes her. Now, she's making a name for herself solving medical mysteries!",
+  "seasons": {
+   "1": 24,
+   "2": 24,
+   "3": 12
+  },
+  "total": 60,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/557/1394574.jpg"
+ },
+ {
+  "rank": 243,
+  "name": "Yellowstone",
+  "year": 2018,
+  "rating": 8.6,
+  "tvmaze": 27848,
+  "premiered": "2018-06-20",
+  "ended": "2024-12-15",
+  "genres": [
+   "Drama",
+   "Western"
+  ],
+  "summary": "<p><b>Yellowstone </b>follows the Dutton family, led by John Dutton, who controls the largest contiguous ranch in the United States, under constant attack by those it borders — land developers, an Indian reservation, and America's first National Park. It is an intense study of a violent world far from media scrutiny — where land grabs make developers billions, and politicians are bought and sold b",
+  "seasons": {
+   "1": 9,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 14
+  },
+  "total": 53,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/545/1362616.jpg"
+ },
+ {
+  "rank": 244,
+  "name": "Brass Eye",
+  "year": 1997,
+  "rating": 8.6,
+  "tvmaze": 2576,
+  "premiered": "1997-01-29",
+  "ended": "2001-07-26",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p><b>Brass Eye</b> was a controversial show that reported the issues of British popular culture. Drugs, Animal Rights, Crime, Paedophilia, these are the issues that the tabloids seem to spend their careers cashing in on. Brass Eye focused on the press and society's irrational focus on them. It takes full advantage of c-list celebrities desperate to look like they care about these 'important' issu",
+  "seasons": {
+   "1": 6
+  },
+  "total": 6,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/13/34442.jpg"
+ },
+ {
+  "rank": 245,
+  "name": "The Boondocks",
+  "year": 2005,
+  "rating": 8.5,
+  "tvmaze": 912,
+  "premiered": "2005-11-06",
+  "ended": "2014-06-23",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>In <b>The Boondocks</b>, Robert \"Granddad\" Freeman is the cantankerous legal guardian of his rambunctious grandkids Huey and Riley and has moved them from the south side of Chicago to the quiet and safety of \"The Boondocks\" (in this case, suburban Woodcrest), hoping that he can ignore them altogether and enjoy the golden years of his life in peace. But Huey, a 10-year-old left wing revolutionar",
+  "seasons": {
+   "1": 15,
+   "2": 15,
+   "3": 15,
+   "4": 10
+  },
+  "total": 55,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/6/16045.jpg"
+ },
+ {
+  "rank": 246,
+  "name": "JoJo's Bizarre Adventure",
+  "year": 2012,
+  "rating": 8.6,
+  "tvmaze": 8287,
+  "premiered": "2012-10-05",
+  "ended": "2022-12-01",
+  "genres": [
+   "Action",
+   "Adventure",
+   "Anime"
+  ],
+  "summary": "<p>In 1880s England, noble George Joestar takes in his new adopted son: young Dio Brando, whose father \"saved\" George's life 12 years ago. But instead of moving peacefully into his new home, Dio, who grew up in poverty, wants to destroy the Joestar family and gain their status for himself. What starts off as a simple feud with George's son Jonathan soon develops into a conflict that lasts well ove",
+  "seasons": {
+   "1": 26,
+   "2": 48,
+   "3": 39,
+   "4": 39,
+   "5": 38
+  },
+  "total": 190,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/420/1052327.jpg"
+ },
+ {
+  "rank": 247,
+  "name": "The Expanse",
+  "year": 2015,
+  "rating": 8.5,
+  "tvmaze": 1825,
+  "premiered": "2015-12-14",
+  "ended": "2022-01-14",
+  "genres": [
+   "Science-Fiction",
+   "Thriller",
+   "Mystery"
+  ],
+  "summary": "<p>A thriller set two hundred years in the future, <b>The Expanse</b> follows the case of a missing young woman who brings a hardened detective and a rogue ship's captain together in a race across the solar system to expose the greatest conspiracy in human history.</p>",
+  "seasons": {
+   "1": 10,
+   "2": 13,
+   "3": 13,
+   "4": 10,
+   "5": 10,
+   "6": 6
+  },
+  "total": 62,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/445/1114081.jpg"
+ },
+ {
+  "rank": 248,
+  "name": "Smiling Friends",
+  "year": 2020,
+  "rating": 8.5,
+  "tvmaze": 47182,
+  "premiered": "2020-04-01",
+  "ended": "2026-04-12",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>Smiling Friends is a hit animated comedy co-created and starring Michael Cusack and Zach Hadel that follows the employees of a small company dedicated to bringing happiness to a bizarre yet colorful world.</p>",
+  "seasons": {
+   "1": 9,
+   "2": 8,
+   "3": 10
+  },
+  "total": 27,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/590/1477120.jpg"
+ },
+ {
+  "rank": 249,
+  "name": "Silicon Valley",
+  "year": 2014,
+  "rating": 8.5,
+  "tvmaze": 143,
+  "premiered": "2014-04-06",
+  "ended": "2019-12-08",
+  "genres": [
+   "Comedy"
+  ],
+  "summary": "<p>In the high-tech gold rush of modern Silicon Valley, the people most qualified to succeed are the least capable of handling success. From Mike Judge comes this satire about a programmer whose game-changing algorithm becomes the subject of a valley-wide bidding war.</p>",
+  "seasons": {
+   "1": 8,
+   "2": 10,
+   "3": 10,
+   "4": 10,
+   "5": 8,
+   "6": 7
+  },
+  "total": 53,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/215/538434.jpg"
+ },
+ {
+  "rank": 250,
+  "name": "Foyle's War",
+  "year": 2002,
+  "rating": 8.6,
+  "tvmaze": 1272,
+  "premiered": "2002-10-27",
+  "ended": "2015-01-18",
+  "genres": [
+   "Drama",
+   "Crime"
+  ],
+  "summary": "<p>Post-WWII drama. Foyle, now working for British Intelligence, is drawn into the world of corrupt Nazi businessmen when a London university professor is found murdered.</p>",
+  "seasons": {
+   "1": 4,
+   "2": 4,
+   "3": 4,
+   "4": 2,
+   "5": 2,
+   "6": 3,
+   "7": 3,
+   "8": 3,
+   "9": 3
+  },
+  "total": 28,
+  "image": "https://static.tvmaze.com/uploads/images/original_untouched/7/18354.jpg"
+ }
+]

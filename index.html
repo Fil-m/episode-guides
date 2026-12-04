@@ -18,14 +18,16 @@
   .meta{color:var(--gold);font-size:12px;text-transform:uppercase;letter-spacing:.6px;margin-bottom:10px}
   .hook{font-size:15px;line-height:1.45;margin:0 0 12px}
   .shots{display:flex;gap:10px;margin-bottom:12px}
-  .shots a{flex:1;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .shots a{flex:1;display:block;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#0b0e18}
   .shots img{width:100%;display:block}
   .cap{white-space:pre-wrap;background:#0f1220;border:1px dashed var(--line);border-radius:12px;padding:12px;font-size:13.5px;line-height:1.5;margin-bottom:12px;color:#cfd6e6}
-  .row{display:flex;gap:8px;flex-wrap:wrap}
+  .titlebox{white-space:pre-wrap;background:#0f1220;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;line-height:1.45;margin-bottom:10px;color:#eceff7}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
   button,a.btn{font:inherit;font-size:13.5px;font-weight:600;padding:10px 14px;border-radius:11px;border:1px solid var(--line);background:#1b2032;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
   button.primary{background:var(--cyan);border-color:var(--cyan);color:#04212e}
   button.done{background:#1f7a4d;border-color:#1f7a4d;color:#eafff3}
-  .list{font-family:ui-monospace,monospace;font-size:12.5px;color:#9fb0c8;white-space:pre-wrap;background:#0f1220;border-radius:10px;padding:10px;margin-bottom:12px;display:none}
+  button.err{background:#7a1f2b;border-color:#7a1f2b;color:#ffe9ec}
+  .list{font-family:ui-monospace,monospace;font-size:12.5px;color:#9fb0c8;white-space:pre-wrap;background:#0f1220;border-radius:10px;padding:10px;margin-top:12px;display:none}
   .empty{color:var(--muted);text-align:center;padding:40px 0}
 </style>
 </head>
@@ -33,72 +35,104 @@
 <header>
   <h1>Episode Guides — TikTok pack</h1>
   <div class="sub" id="sub">Завантаження…</div>
-  <input id="q" placeholder="Пошук: supernatural, x-files, castle…">
+  <input id="q" placeholder="Пошук: doctor who, supernatural, friends…">
 </header>
 <main id="out"><div class="empty">Завантаження…</div></main>
 
 <script>
 let POSTS = [];
-function el(t, cls, txt){ const e=document.createElement(t); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
+const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
 
-function render(){
+/* Одне місце для копіювання: спершу Clipboard API, потім старий спосіб.
+   Працює і на мобільному, і коли API заблокований (http, webview). */
+async function copyText(text, btn, idleLabel) {
+  text = String(text == null ? '' : text);
+  let ok = false;
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+      ok = true;
+    }
+  } catch (e) { ok = false; }
+  if (!ok) {
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+      ta.remove();
+    } catch (e) { ok = false; }
+  }
+  if (btn) {
+    btn.classList.remove('err');
+    btn.classList.toggle('done', ok);
+    btn.classList.toggle('err', !ok);
+    btn.textContent = ok ? 'Скопійовано ✓' : 'Не вдалося — виділіть вручну';
+    setTimeout(() => {
+      btn.classList.remove('done', 'err');
+      btn.textContent = idleLabel;
+    }, ok ? 1600 : 2600);
+  }
+  return ok;
+}
+
+function render() {
   const q = document.getElementById('q').value.trim().toLowerCase();
   const out = document.getElementById('out');
-  out.innerHTML='';
-  const list = POSTS.filter(p => !q || (p.kicker+' '+p.arc+' '+p.hook).toLowerCase().includes(q));
-  document.getElementById('sub').textContent = list.length + ' постів · ' + (list.length*2) + ' картинок';
-  if(!list.length){ out.appendChild(el('div','empty','Нічого не знайдено')); return; }
-  list.forEach(p => {
-    const card = el('div','post');
-    card.appendChild(el('div','meta', p.kicker));
-    card.appendChild(el('h2', null, p.arc));
-    const tRow = el('div','row');
-    tRow.style.marginBottom='10px';
-    const tBox = el('div','cap', 'Titel: ' + (p.title||''));
-    tBox.style.margin='0';
-    const tCopy = el('button','primary','Копіювати заголовок');
-    tCopy.onclick = async ()=>{ try{ await navigator.clipboard.writeText(p.title||''); } catch(e){ const ta=document.createElement('textarea'); ta.value=p.title||''; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); } tCopy.textContent='Скопійовано ✓'; setTimeout(()=>tCopy.textContent='Копіювати заголовок',1500); };
-    tRow.appendChild(tBox); tRow.appendChild(tCopy);
-    card.appendChild(tRow);
-    card.appendChild(el('p','hook', p.hook));
+  out.innerHTML = '';
+  const list = POSTS.filter(p => !q ||
+    ((p.kicker || '') + ' ' + (p.arc || '') + ' ' + (p.hook || '') + ' ' + (p.title || '')).toLowerCase().includes(q));
+  const imgs = list.reduce((n, p) => n + (p.shots || (p.img3 ? 3 : 2)), 0);
+  document.getElementById('sub').textContent = list.length + ' постів · ' + imgs + ' картинок';
+  if (!list.length) { out.appendChild(el('div', 'empty', 'Нічого не знайдено')); return; }
 
-    const shots = el('div','shots');
-    [p.img1, p.img2].forEach((src,i)=>{
-      const a = el('a'); a.href = src; a.target='_blank'; a.rel='noopener';
-      const img = el('img'); img.src = src; img.alt = p.slug + ' ' + (i+1); img.loading='lazy';
+  list.forEach(p => {
+    const card = el('div', 'post');
+    card.appendChild(el('div', 'meta', p.kicker));
+
+    const tBox = el('div', 'titlebox', p.title || p.hook || p.arc);
+    card.appendChild(tBox);
+
+    const tRow = el('div', 'row');
+    tRow.style.marginBottom = '10px';
+    const tCopy = el('button', 'primary', 'Копіювати заголовок');
+    tCopy.onclick = () => copyText(p.title || p.hook || p.arc, tCopy, 'Копіювати заголовок');
+    tRow.appendChild(tCopy);
+    card.appendChild(tRow);
+
+    card.appendChild(el('p', 'hook', p.hook || ''));
+
+    const shots = el('div', 'shots');
+    [p.img1, p.img2, p.img3].filter(Boolean).forEach((src, i) => {
+      const a = el('a'); a.href = src; a.target = '_blank'; a.rel = 'noopener';
+      const img = el('img'); img.src = src; img.alt = p.slug + ' ' + (i + 1); img.loading = 'lazy';
       a.appendChild(img); shots.appendChild(a);
     });
     card.appendChild(shots);
 
-    card.appendChild(el('div','cap', p.caption));
+    card.appendChild(el('div', 'cap', p.caption || ''));
 
-    const row = el('div','row');
-    const copyBtn = el('button','primary','Скопіювати текст');
-    copyBtn.onclick = async ()=>{
-      try{ await navigator.clipboard.writeText(p.caption); }
-      catch(e){ const ta=document.createElement('textarea'); ta.value=p.caption; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-      copyBtn.textContent='Скопійовано ✓'; copyBtn.classList.add('done');
-      setTimeout(()=>{ copyBtn.textContent='Скопіювати текст'; copyBtn.classList.remove('done'); }, 1600);
-    };
+    const row = el('div', 'row');
+    const copyBtn = el('button', 'primary', 'Скопіювати опис');
+    copyBtn.onclick = () => copyText(p.caption, copyBtn, 'Скопіювати опис');
     row.appendChild(copyBtn);
-    const copySafe = el('button', null, 'Копіювати (без emoji)');
-    copySafe.onclick = async ()=>{
-      try{ await navigator.clipboard.writeText(p.caption_safe); }
-      catch(e){ const ta=document.createElement('textarea'); ta.value=p.caption_safe; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-      copySafe.textContent='Скопійовано ✓'; copySafe.classList.add('done');
-      setTimeout(()=>{ copySafe.textContent='Копіювати (без emoji)'; copySafe.classList.remove('done'); }, 1600);
-    };
-    row.appendChild(copySafe);
 
-    [['Картинка 1', p.img1], ['Картинка 2', p.img2]].forEach(([label, src])=>{
-      const a = el('a','btn', '⬇ ' + label); a.href = src; a.download = src.split('/').pop();
+    [p.img1, p.img2, p.img3].filter(Boolean).forEach((src, i) => {
+      const a = el('a', 'btn', '⬇ Слайд ' + (i + 1));
+      a.href = src;
+      a.download = src.split('/').pop();
       row.appendChild(a);
     });
 
     const listBtn = el('button', null, 'Список серій');
-    const pre = el('div','list');
-    pre.textContent = p.seasons.map(([s,e]) => s + ': ' + e).join('\n');
-    listBtn.onclick = ()=>{ pre.style.display = pre.style.display==='block' ? 'none' : 'block'; };
+    const pre = el('div', 'list');
+    pre.textContent = (p.seasons || []).map(([s, e]) => s + ': ' + e).join('\n');
+    listBtn.onclick = () => { pre.style.display = pre.style.display === 'block' ? 'none' : 'block'; };
     row.appendChild(listBtn);
 
     card.appendChild(row);
@@ -107,8 +141,8 @@ function render(){
   });
 }
 
-fetch('posts.json').then(r=>r.json()).then(d=>{ POSTS=d; render(); })
-  .catch(()=>{ document.getElementById('out').innerHTML='<div class="empty">posts.json не завантажився</div>'; });
+fetch('posts.json?v=3').then(r => r.json()).then(d => { POSTS = d; render(); })
+  .catch(() => { document.getElementById('out').innerHTML = '<div class="empty">posts.json не завантажився</div>'; });
 document.getElementById('q').addEventListener('input', render);
 </script>
 </body>

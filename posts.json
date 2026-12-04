@@ -1,5 +1,487 @@
 [
  {
+  "slug": "friends-thanksgiving",
+  "src": "friends",
+  "title": "Every Friends Thanksgiving episode",
+  "kicker": "Friends",
+  "hook": "Every Friends Thanksgiving episode — all 9 classics in order.",
+  "arc": "The Thanksgiving collection",
+  "big": "9",
+  "listed": 9,
+  "seasons": [
+   [
+    "S1",
+    "9"
+   ],
+   [
+    "S3",
+    "9"
+   ],
+   [
+    "S4",
+    "8"
+   ],
+   [
+    "S5",
+    "8"
+   ],
+   [
+    "S6",
+    "9"
+   ],
+   [
+    "S7",
+    "8"
+   ],
+   [
+    "S8",
+    "9"
+   ],
+   [
+    "S9",
+    "8"
+   ],
+   [
+    "S10",
+    "8"
+   ]
+  ],
+  "caption": "Every Friends Thanksgiving episode — all 9 classics in order. No season 2 filler, because there is none. Save this for the holiday binge.\n\n#friends #thanksgiving #episodeguide #watchlist #sitcom",
+  "img1": "img/friends-thanksgiving-1.jpg",
+  "img2": "img/friends-thanksgiving-2.jpg",
+  "img3": "img/friends-thanksgiving-3.jpg",
+  "caption_safe": "Every Friends Thanksgiving episode — all 9 classics in order. No season 2 filler, because there is none. Save this for the holiday binge.\n\n#friends #thanksgiving #episodeguide #watchlist #sitcom",
+  "shots": 3
+ },
+ {
+  "slug": "community-paintball",
+  "src": "community",
+  "title": "Every Community paintball and war episode",
+  "kicker": "Community",
+  "hook": "Every paintball and war episode — 6 pure action classics.",
+  "arc": "The Paintball & War saga",
+  "big": "6",
+  "listed": 6,
+  "seasons": [
+   [
+    "S1",
+    "23"
+   ],
+   [
+    "S2",
+    "23, 24"
+   ],
+   [
+    "S3",
+    "14"
+   ],
+   [
+    "S5",
+    "5"
+   ],
+   [
+    "S6",
+    "11"
+   ]
+  ],
+  "caption": "Every Community paintball and war episode — 6 pure action classics, zero campus drama.\n\n#community #paintball #episodeguide #watchlist #sitcom",
+  "img1": "img/community-paintball-1.jpg",
+  "img2": "img/community-paintball-2.jpg",
+  "img3": "img/community-paintball-3.jpg",
+  "caption_safe": "Every Community paintball and war episode — 6 pure action classics, zero campus drama.\n\n#community #paintball #episodeguide #watchlist #sitcom",
+  "shots": 3
+ },
+ {
+  "slug": "bobs-burgers-halloween",
+  "src": "bobs-burgers",
+  "title": "Every Bob's Burgers Halloween episode",
+  "kicker": "Bob's Burgers",
+  "hook": "Every Bob's Burgers Halloween episode — 11 spooky classics in order.",
+  "arc": "The Halloween marathon",
+  "big": "11",
+  "listed": 11,
+  "seasons": [
+   [
+    "S3",
+    "2"
+   ],
+   [
+    "S4",
+    "2"
+   ],
+   [
+    "S5",
+    "2"
+   ],
+   [
+    "S6",
+    "3"
+   ],
+   [
+    "S7",
+    "3"
+   ],
+   [
+    "S8",
+    "3"
+   ],
+   [
+    "S9",
+    "4"
+   ],
+   [
+    "S10",
+    "4"
+   ],
+   [
+    "S11",
+    "4"
+   ],
+   [
+    "S12",
+    "3"
+   ],
+   [
+    "S13",
+    "6"
+   ]
+  ],
+  "caption": "Every Bob's Burgers Halloween episode — 11 spooky classics in order. Save it for October.\n\n#bobsburgers #halloween #episodeguide #watchlist #animation",
+  "img1": "img/bobs-burgers-halloween-1.jpg",
+  "img2": "img/bobs-burgers-halloween-2.jpg",
+  "img3": "img/bobs-burgers-halloween-3.jpg",
+  "caption_safe": "Every Bob's Burgers Halloween episode — 11 spooky classics in order. Save it for October.\n\n#bobsburgers #halloween #episodeguide #watchlist #animation",
+  "shots": 3
+ },
+ {
+  "slug": "supernatural-trickster",
+  "src": "supernatural",
+  "title": "Every Trickster and Gabriel episode in Supernatural",
+  "kicker": "Supernatural",
+  "hook": "Every Trickster & Gabriel episode — 11 chaotic masterpieces.",
+  "arc": "The Trickster (Gabriel) arc",
+  "big": "11",
+  "listed": 11,
+  "seasons": [
+   [
+    "S2",
+    "15"
+   ],
+   [
+    "S3",
+    "11"
+   ],
+   [
+    "S5",
+    "8, 19"
+   ],
+   [
+    "S9",
+    "18"
+   ],
+   [
+    "S13",
+    "13, 17, 18, 20, 21, 22"
+   ]
+  ],
+  "caption": "Every Trickster and Gabriel episode in Supernatural — 11 chaotic masterpieces, from Tall Tales to his last stand.\n\n#supernatural #gabriel #trickster #episodeguide #watchlist",
+  "img1": "img/supernatural-trickster-1.jpg",
+  "img2": "img/supernatural-trickster-2.jpg",
+  "img3": "img/supernatural-trickster-3.jpg",
+  "caption_safe": "Every Trickster and Gabriel episode in Supernatural — 11 chaotic masterpieces, from Tall Tales to his last stand.\n\n#supernatural #gabriel #trickster #episodeguide #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "black-mirror-cookie",
+  "src": "black-mirror",
+  "title": "The Black Mirror Cookie universe",
+  "kicker": "Black Mirror",
+  "hook": "The \"Cookie\" universe — 6 episodes, one dark tech.",
+  "arc": "The Consciousness-Copy timeline",
+  "big": "6",
+  "listed": 6,
+  "seasons": [
+   [
+    "2014",
+    "White Christmas (special)"
+   ],
+   [
+    "S3",
+    "4  San Junipero"
+   ],
+   [
+    "S4",
+    "1  USS Callister"
+   ],
+   [
+    "S4",
+    "6  Black Museum"
+   ],
+   [
+    "S5",
+    "3  Rachel, Jack & Ashley Too"
+   ],
+   [
+    "S7",
+    "6  Into Infinity"
+   ]
+  ],
+  "caption": "The Black Mirror Cookie universe — 6 episodes connected by one idea: copying a human mind. Watch in this order.\n\n#blackmirror #scifi #episodeguide #watchlist #netflix",
+  "img1": "img/black-mirror-cookie-1.jpg",
+  "img2": "img/black-mirror-cookie-2.jpg",
+  "img3": "img/black-mirror-cookie-3.jpg",
+  "caption_safe": "The Black Mirror Cookie universe — 6 episodes connected by one idea: copying a human mind. Watch in this order.\n\n#blackmirror #scifi #episodeguide #watchlist #netflix",
+  "shots": 3
+ },
+ {
+  "slug": "modern-family-clive",
+  "src": "modern-family",
+  "title": "Clive Bixby and Juliana: every Valentine episode",
+  "kicker": "Modern Family",
+  "hook": "Clive Bixby & Juliana — all 5 Valentine's episodes.",
+  "arc": "The Clive Bixby & Juliana saga",
+  "big": "5",
+  "listed": 5,
+  "seasons": [
+   [
+    "S1",
+    "15"
+   ],
+   [
+    "S2",
+    "14"
+   ],
+   [
+    "S4",
+    "15"
+   ],
+   [
+    "S6",
+    "14"
+   ],
+   [
+    "S8",
+    "12"
+   ]
+  ],
+  "caption": "Phil and Claire as Clive Bixby and Juliana — all 5 Valentine's episodes. The funniest running gag in Modern Family.\n\n#modernfamily #valentines #episodeguide #watchlist #sitcom",
+  "img1": "img/modern-family-clive-1.jpg",
+  "img2": "img/modern-family-clive-2.jpg",
+  "img3": "img/modern-family-clive-3.jpg",
+  "caption_safe": "Phil and Claire as Clive Bixby and Juliana — all 5 Valentine's episodes. The funniest running gag in Modern Family.\n\n#modernfamily #valentines #episodeguide #watchlist #sitcom",
+  "shots": 3
+ },
+ {
+  "slug": "dw-angels",
+  "title": "Every Weeping Angels episode in Doctor Who",
+  "kicker": "Doctor Who",
+  "hook": "Every Weeping Angels episode — 9 horror classics in order.",
+  "arc": "The Weeping Angels saga",
+  "big": "9",
+  "listed": 9,
+  "seasons": [
+   [
+    "S3",
+    "10  Blink"
+   ],
+   [
+    "S5",
+    "4, 5"
+   ],
+   [
+    "S6",
+    "11  (cameo)"
+   ],
+   [
+    "S7",
+    "5"
+   ],
+   [
+    "S13",
+    "1, 3, 4, 5"
+   ]
+  ],
+  "caption": "Doctor Who: every Weeping Angel episode — 9 in order. Blink, the Byzantium two-parter, the Flux return. Save this before your rewatch.\n\n#doctorwho #weepingangels #blink #bbcdoctorwho #watchlist",
+  "img1": "img/dw-angels-1.jpg",
+  "img2": "img/dw-angels-2.jpg",
+  "img3": "img/dw-angels-3.jpg",
+  "caption_safe": "Doctor Who: every Weeping Angel episode — 9 in order. Blink, the Byzantium two-parter, the Flux return. Save this before your rewatch.\n\n#doctorwho #weepingangels #blink #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "dw-missy",
+  "title": "Missy's entire arc in Doctor Who",
+  "kicker": "Doctor Who",
+  "hook": "Missy's entire arc — 15 episodes, from cameo to the fall.",
+  "arc": "The Missy timeline",
+  "big": "15",
+  "listed": 15,
+  "seasons": [
+   [
+    "S8",
+    "1, 2, 6, 9, 10, 11, 12"
+   ],
+   [
+    "S9",
+    "1, 2"
+   ],
+   [
+    "S10",
+    "5, 6, 8, 9, 11, 12"
+   ]
+  ],
+  "caption": "Missy's whole arc in 15 episodes — from the Deep Breath cameo to the Doctor Falls.\n\n#doctorwho #missy #themaster #bbcdoctorwho #watchlist",
+  "img1": "img/dw-missy-1.jpg",
+  "img2": "img/dw-missy-2.jpg",
+  "img3": "img/dw-missy-3.jpg",
+  "caption_safe": "Missy's whole arc in 15 episodes — from the Deep Breath cameo to the Doctor Falls.\n\n#doctorwho #missy #themaster #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "dw-jack",
+  "title": "Captain Jack Harkness: every Doctor Who appearance",
+  "kicker": "Doctor Who",
+  "hook": "Captain Jack Harkness — all 13 appearances in order.",
+  "arc": "Captain Jack Harkness arc",
+  "big": "13",
+  "listed": 13,
+  "seasons": [
+   [
+    "S1",
+    "9, 10, 11, 12, 13"
+   ],
+   [
+    "S3",
+    "11, 12, 13"
+   ],
+   [
+    "S4",
+    "12, 13"
+   ],
+   [
+    "S12",
+    "5  Fugitive of the Judoon"
+   ],
+   [
+    "SP",
+    "End of Time, part 2 (cameo)"
+   ],
+   [
+    "SP",
+    "Revolution of the Daleks"
+   ]
+  ],
+  "caption": "Captain Jack Harkness, all 13 appearances in order — from The Empty Child to Revolution of the Daleks.\n\n#doctorwho #captainjack #torchwood #bbcdoctorwho #watchlist",
+  "img1": "img/dw-jack-1.jpg",
+  "img2": "img/dw-jack-2.jpg",
+  "img3": "img/dw-jack-3.jpg",
+  "caption_safe": "Captain Jack Harkness, all 13 appearances in order — from The Empty Child to Revolution of the Daleks.\n\n#doctorwho #captainjack #torchwood #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "dw-badwolf",
+  "title": "The Bad Wolf mystery in Doctor Who",
+  "kicker": "Doctor Who",
+  "hook": "The Bad Wolf mystery — 11 episodes that solve the clue.",
+  "arc": "The Bad Wolf arc",
+  "big": "11",
+  "listed": 11,
+  "seasons": [
+   [
+    "S1",
+    "1, 2, 3, 7, 11, 12, 13"
+   ],
+   [
+    "S4",
+    "1, 11, 12, 13"
+   ]
+  ],
+  "caption": "The Bad Wolf mystery: 11 episodes that hide the clue and then solve it.\n\n#doctorwho #badwolf #rose #bbcdoctorwho #watchlist",
+  "img1": "img/dw-badwolf-1.jpg",
+  "img2": "img/dw-badwolf-2.jpg",
+  "img3": "img/dw-badwolf-3.jpg",
+  "caption_safe": "The Bad Wolf mystery: 11 episodes that hide the clue and then solve it.\n\n#doctorwho #badwolf #rose #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "dw-timewar",
+  "title": "The Time War and the fall of Gallifrey",
+  "kicker": "Doctor Who",
+  "hook": "The Time War & the fall of Gallifrey — 9 lore episodes.",
+  "arc": "The Time War & Gallifrey saga",
+  "big": "9",
+  "listed": 9,
+  "seasons": [
+   [
+    "S1",
+    "6  Dalek"
+   ],
+   [
+    "SP",
+    "End of Time, parts 1 & 2"
+   ],
+   [
+    "SP",
+    "Night of the Doctor (mini)"
+   ],
+   [
+    "SP",
+    "Day of the Doctor"
+   ],
+   [
+    "SP",
+    "Time of the Doctor"
+   ],
+   [
+    "S9",
+    "11, 12"
+   ],
+   [
+    "S12",
+    "10  The Timeless Children"
+   ]
+  ],
+  "caption": "The Time War and the fall of Gallifrey — 9 episodes of core lore, in order.\n\n#doctorwho #gallifrey #timewar #bbcdoctorwho #watchlist",
+  "img1": "img/dw-timewar-1.jpg",
+  "img2": "img/dw-timewar-2.jpg",
+  "img3": "img/dw-timewar-3.jpg",
+  "caption_safe": "The Time War and the fall of Gallifrey — 9 episodes of core lore, in order.\n\n#doctorwho #gallifrey #timewar #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
+  "slug": "dw-silence",
+  "title": "The Silence and Trenzalore mystery",
+  "kicker": "Doctor Who",
+  "hook": "The Silence & Trenzalore — 11 episodes that solve the puzzle.",
+  "arc": "The Cracks in Time & The Silence",
+  "big": "11",
+  "listed": 11,
+  "seasons": [
+   [
+    "S5",
+    "1, 5, 12, 13"
+   ],
+   [
+    "S6",
+    "1, 2, 7, 8, 13"
+   ],
+   [
+    "S7",
+    "13"
+   ],
+   [
+    "SP",
+    "The Time of the Doctor"
+   ]
+  ],
+  "caption": "The Silence and Trenzalore — 11 episodes that solve the 11th Doctor's whole arc.\n\n#doctorwho #thesilence #trenzalore #bbcdoctorwho #watchlist",
+  "img1": "img/dw-silence-1.jpg",
+  "img2": "img/dw-silence-2.jpg",
+  "img3": "img/dw-silence-3.jpg",
+  "caption_safe": "The Silence and Trenzalore — 11 episodes that solve the 11th Doctor's whole arc.\n\n#doctorwho #thesilence #trenzalore #bbcdoctorwho #watchlist",
+  "shots": 3
+ },
+ {
   "slug": "supernatural-main",
   "kicker": "Supernatural",
   "hook": "How to watch Supernatural (S1–S5) without 63 filler episodes.",
@@ -30,7 +512,9 @@
   ],
   "caption": "How to watch Supernatural (S1–S5) without 63 filler episodes.\n41 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#supernatural #supernaturaledit #filler #episodeguide #watchlist #series",
   "img1": "img/supernatural-main-1.jpg",
-  "img2": "img/supernatural-main-2.jpg"
+  "img2": "img/supernatural-main-2.jpg",
+  "title": "How to watch Supernatural (S1–S5) without 63 filler episodes",
+  "shots": 2
  },
  {
   "slug": "xfiles-mythology",
@@ -64,7 +548,9 @@
   "caption": "Only the alien conspiracy in The X-Files — 83 Monster-of-the-Week episodes skipped.\n34 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#xfiles #thexfiles #mythology #episodeguide #tvshows",
   "img1": "img/xfiles-mythology-1.jpg",
   "img2": "img/xfiles-mythology-2.jpg",
-  "caption_safe": "Only the alien conspiracy in The X-Files - 83 Monster-of-the-Week episodes skipped.\n34 episodes - save this list and watch in order. Which one did you still skip? \n\n#xfiles #thexfiles #mythology #episodeguide #tvshows"
+  "caption_safe": "Only the alien conspiracy in The X-Files - 83 Monster-of-the-Week episodes skipped.\n34 episodes - save this list and watch in order. Which one did you still skip? \n\n#xfiles #thexfiles #mythology #episodeguide #tvshows",
+  "title": "Only the alien conspiracy in The X-Files — 83 Monster-of-the-Week episodes skipped",
+  "shots": 2
  },
  {
   "slug": "castle-beckett",
@@ -106,7 +592,9 @@
   "caption": "The Johanna Beckett murder mystery in Castle — 141 random cases skipped.\n10 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#castle #richardcastle #episodeguide #tvshows #watchlist",
   "img1": "img/castle-beckett-1.jpg",
   "img2": "img/castle-beckett-2.jpg",
-  "caption_safe": "The Johanna Beckett murder mystery in Castle - 141 random cases skipped.\n10 episodes - save this list and watch in order. Which one did you still skip? \n\n#castle #richardcastle #episodeguide #tvshows #watchlist"
+  "caption_safe": "The Johanna Beckett murder mystery in Castle - 141 random cases skipped.\n10 episodes - save this list and watch in order. Which one did you still skip? \n\n#castle #richardcastle #episodeguide #tvshows #watchlist",
+  "title": "The Johanna Beckett murder mystery in Castle — 141 random cases skipped",
+  "shots": 2
  },
  {
   "slug": "office-michael",
@@ -151,7 +639,9 @@
   ],
   "caption": "Every Michael Scott peak moment in 21 episodes of The Office.\n21 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#theoffice #michaelscott #episodeguide #tvshows #watchlist #series",
   "img1": "img/office-michael-1.jpg",
-  "img2": "img/office-michael-2.jpg"
+  "img2": "img/office-michael-2.jpg",
+  "title": "Every Michael Scott peak moment in 21 episodes of The Office",
+  "shots": 2
  },
  {
   "slug": "rickandmorty-evil",
@@ -185,7 +675,9 @@
   "caption": "The Evil Morty and Citadel canon in Rick and Morty — no random adventures.\n5 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#rickandmorty #evilmorty #episodeguide #adultswim #watchlist",
   "img1": "img/rickandmorty-evil-1.jpg",
   "img2": "img/rickandmorty-evil-2.jpg",
-  "caption_safe": "The Evil Morty and Citadel canon in Rick and Morty - no random adventures.\n5 episodes - save this list and watch in order. Which one did you still skip? \n\n#rickandmorty #evilmorty #episodeguide #adultswim #watchlist"
+  "caption_safe": "The Evil Morty and Citadel canon in Rick and Morty - no random adventures.\n5 episodes - save this list and watch in order. Which one did you still skip? \n\n#rickandmorty #evilmorty #episodeguide #adultswim #watchlist",
+  "title": "The Evil Morty and Citadel canon in Rick and Morty — no random adventures",
+  "shots": 2
  },
  {
   "slug": "doctorwho-river",
@@ -232,7 +724,8 @@
   "img1": "img/doctorwho-river-1.jpg",
   "img2": "img/doctorwho-river-2.jpg",
   "caption_safe": "River Song's story in her own timeline — 15 episodes, exact order.\n15 episodes - watch in this exact order. Which one hit hardest?\n\n#doctorwho #riversong #episodeguide #bbc #watchlist",
-  "title": "Doctor Who: River Song in the right order"
+  "title": "Doctor Who: River Song in the right order",
+  "shots": 2
  },
  {
   "slug": "bones-pelant",
@@ -274,7 +767,9 @@
   "caption": "Only the Pelant and Gravedigger arcs in Bones — 142 filler cases skipped.\n11 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#bones #boothandbrennan #episodeguide #tvshows #watchlist",
   "img1": "img/bones-pelant-1.jpg",
   "img2": "img/bones-pelant-2.jpg",
-  "caption_safe": "Only the Pelant and Gravedigger arcs in Bones - 142 filler cases skipped.\n11 episodes - save this list and watch in order. Which one did you still skip? \n\n#bones #boothandbrennan #episodeguide #tvshows #watchlist"
+  "caption_safe": "Only the Pelant and Gravedigger arcs in Bones - 142 filler cases skipped.\n11 episodes - save this list and watch in order. Which one did you still skip? \n\n#bones #boothandbrennan #episodeguide #tvshows #watchlist",
+  "title": "Only the Pelant and Gravedigger arcs in Bones — 142 filler cases skipped",
+  "shots": 2
  },
  {
   "slug": "fringe-pattern",
@@ -308,7 +803,9 @@
   "caption": "Pure sci-fi plot only: The Pattern and the alternate universe — 54 filler episodes skipped.\n33 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#fringe #walterbishop #episodeguide #scifi #watchlist",
   "img1": "img/fringe-pattern-1.jpg",
   "img2": "img/fringe-pattern-2.jpg",
-  "caption_safe": "Pure sci-fi plot only: The Pattern and the alternate universe - 54 filler episodes skipped.\n33 episodes - save this list and watch in order. Which one did you still skip? \n\n#fringe #walterbishop #episodeguide #scifi #watchlist"
+  "caption_safe": "Pure sci-fi plot only: The Pattern and the alternate universe - 54 filler episodes skipped.\n33 episodes - save this list and watch in order. Which one did you still skip? \n\n#fringe #walterbishop #episodeguide #scifi #watchlist",
+  "title": "Pure sci-fi plot only: The Pattern and the alternate universe — 54 filler episodes skipped",
+  "shots": 2
  },
  {
   "slug": "poi-machine",
@@ -341,7 +838,9 @@
   ],
   "caption": "How a case-of-the-week show becomes an AI war — 67 filler episodes skipped.\n36 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#personofinterest #themachine #episodeguide #scifi #watchlist #series",
   "img1": "img/poi-machine-1.jpg",
-  "img2": "img/poi-machine-2.jpg"
+  "img2": "img/poi-machine-2.jpg",
+  "title": "How a case-of-the-week show becomes an AI war — 67 filler episodes skipped",
+  "shots": 2
  },
  {
   "slug": "sherlock-moriarty",
@@ -375,7 +874,9 @@
   "caption": "The pure Moriarty and Eurus storyline in Sherlock — 6 episodes, including the special.\n6 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#sherlock #moriarty #episodeguide #bbc #watchlist",
   "img1": "img/sherlock-moriarty-1.jpg",
   "img2": "img/sherlock-moriarty-2.jpg",
-  "caption_safe": "The pure Moriarty and Eurus storyline in Sherlock - 6 episodes, including the special.\n6 episodes - save this list and watch in order. Which one did you still skip? \n\n#sherlock #moriarty #episodeguide #bbc #watchlist"
+  "caption_safe": "The pure Moriarty and Eurus storyline in Sherlock - 6 episodes, including the special.\n6 episodes - save this list and watch in order. Which one did you still skip? \n\n#sherlock #moriarty #episodeguide #bbc #watchlist",
+  "title": "The pure Moriarty and Eurus storyline in Sherlock — 6 episodes, including the special",
+  "shots": 2
  },
  {
   "slug": "elementary-moriarty",
@@ -409,6 +910,348 @@
   "caption": "Skip the procedural cases: only the Moriarty and Irene Adler arc in Elementary.\n16 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#elementary #sherlockholmes #episodeguide #tvshows #watchlist",
   "img1": "img/elementary-moriarty-1.jpg",
   "img2": "img/elementary-moriarty-2.jpg",
-  "caption_safe": "Skip the procedural cases: only the Moriarty and Irene Adler arc in Elementary.\n16 episodes - save this list and watch in order. Which one did you still skip? \n\n#elementary #sherlockholmes #episodeguide #tvshows #watchlist"
+  "caption_safe": "Skip the procedural cases: only the Moriarty and Irene Adler arc in Elementary.\n16 episodes - save this list and watch in order. Which one did you still skip? \n\n#elementary #sherlockholmes #episodeguide #tvshows #watchlist",
+  "title": "Skip the procedural cases: only the Moriarty and Irene Adler arc in Elementary",
+  "shots": 2
+ },
+ {
+  "slug": "breaking-bad",
+  "kicker": "Breaking Bad",
+  "hook": "Breaking Bad: 62 episodes and not one of them is filler.",
+  "arc": "Walter White: full transformation (S1–S5)",
+  "big": "62",
+  "listed": 62,
+  "seasons": [
+   [
+    "S1",
+    "7 episodes"
+   ],
+   [
+    "S2",
+    "13 episodes"
+   ],
+   [
+    "S3",
+    "13 episodes"
+   ],
+   [
+    "S4",
+    "13 episodes"
+   ],
+   [
+    "S5",
+    "16 episodes"
+   ]
+  ],
+  "title": "Breaking Bad: 62 episodes that matter",
+  "caption": "Breaking Bad: 62 episodes and not one of them is filler.\n62 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#breakingbad #walterwhite #heisenberg #episodeguide #tvshows #watchlist",
+  "caption_safe": "Breaking Bad: 62 episodes and not one of them is filler.\n62 episodes - save this list and watch in order. Which one did you still skip?\n\n#breakingbad #walterwhite #heisenberg #episodeguide #tvshows #watchlist",
+  "img1": "img/breaking-bad-1.jpg",
+  "img2": "img/breaking-bad-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "better-call-saul",
+  "kicker": "Better Call Saul",
+  "hook": "Better Call Saul: 63 episodes, zero filler, and a perfect ending.",
+  "arc": "Jimmy McGill → Saul Goodman",
+  "big": "63",
+  "listed": 63,
+  "seasons": [
+   [
+    "S1",
+    "10 episodes"
+   ],
+   [
+    "S2",
+    "10 episodes"
+   ],
+   [
+    "S3",
+    "10 episodes"
+   ],
+   [
+    "S4",
+    "10 episodes"
+   ],
+   [
+    "S5",
+    "10 episodes"
+   ],
+   [
+    "S6",
+    "13 episodes"
+   ]
+  ],
+  "title": "Better Call Saul: 63 episodes that matter",
+  "caption": "Better Call Saul: 63 episodes, zero filler, and a perfect ending.\n63 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#bettercallsaul #saulgoodman #breakingbad #episodeguide #tvshows #watchlist",
+  "caption_safe": "Better Call Saul: 63 episodes, zero filler, and a perfect ending.\n63 episodes - save this list and watch in order. Which one did you still skip?\n\n#bettercallsaul #saulgoodman #breakingbad #episodeguide #tvshows #watchlist",
+  "img1": "img/better-call-saul-1.jpg",
+  "img2": "img/better-call-saul-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "chernobyl",
+  "kicker": "Chernobyl",
+  "hook": "Chernobyl: 5 episodes. That is the whole thing. No filler.",
+  "arc": "The disaster, hour by hour",
+  "big": "5",
+  "listed": 5,
+  "seasons": [
+   [
+    "E1",
+    "1:23:45"
+   ],
+   [
+    "E2",
+    "Please Remain Calm"
+   ],
+   [
+    "E3",
+    "Open Wide, O Earth"
+   ],
+   [
+    "E4",
+    "The Happiness of All Mankind"
+   ],
+   [
+    "E5",
+    "Vichnaya Pamyat"
+   ]
+  ],
+  "title": "Chernobyl: 5 episodes that matter",
+  "caption": "Chernobyl: 5 episodes. That is the whole thing. No filler.\n5 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#chernobyl #hbo #miniseries #episodeguide #tvshows #watchlist",
+  "caption_safe": "Chernobyl: 5 episodes. That is the whole thing. No filler.\n5 episodes - save this list and watch in order. Which one did you still skip?\n\n#chernobyl #hbo #miniseries #episodeguide #tvshows #watchlist",
+  "img1": "img/chernobyl-1.jpg",
+  "img2": "img/chernobyl-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "severance",
+  "kicker": "Severance",
+  "hook": "Severance: 19 episodes, no filler, and one brutal cliffhanger per finale.",
+  "arc": "Lumon: the whole story so far",
+  "big": "19",
+  "listed": 19,
+  "seasons": [
+   [
+    "S1",
+    "9 episodes"
+   ],
+   [
+    "S2",
+    "10 episodes"
+   ]
+  ],
+  "title": "Severance: 19 episodes that matter",
+  "caption": "Severance: 19 episodes, no filler, and one brutal cliffhanger per finale.\n19 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#severance #lumon #appletv #episodeguide #scifi #watchlist",
+  "caption_safe": "Severance: 19 episodes, no filler, and one brutal cliffhanger per finale.\n19 episodes - save this list and watch in order. Which one did you still skip?\n\n#severance #lumon #appletv #episodeguide #scifi #watchlist",
+  "img1": "img/severance-1.jpg",
+  "img2": "img/severance-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "true-detective-s1",
+  "kicker": "True Detective",
+  "hook": "True Detective S1: 8 episodes, one case, no wasted scene.",
+  "arc": "Rust & Marty: the Yellow King",
+  "big": "8",
+  "listed": 8,
+  "seasons": [
+   [
+    "S1",
+    "1–8 (the whole season)"
+   ]
+  ],
+  "title": "True Detective: 8 episodes that matter",
+  "caption": "True Detective S1: 8 episodes, one case, no wasted scene.\n8 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#truedetective #yellowking #hbo #episodeguide #tvshows #watchlist",
+  "caption_safe": "True Detective S1: 8 episodes, one case, no wasted scene.\n8 episodes - save this list and watch in order. Which one did you still skip?\n\n#truedetective #yellowking #hbo #episodeguide #tvshows #watchlist",
+  "img1": "img/true-detective-s1-1.jpg",
+  "img2": "img/true-detective-s1-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "the-wire",
+  "kicker": "The Wire",
+  "hook": "The Wire: 60 episodes, five seasons, five separate wars.",
+  "arc": "Baltimore: one institution per season",
+  "big": "60",
+  "listed": 60,
+  "seasons": [
+   [
+    "S1",
+    "Barksdale crew — 13"
+   ],
+   [
+    "S2",
+    "The docks — 12"
+   ],
+   [
+    "S3",
+    "Hamsterdam — 12"
+   ],
+   [
+    "S4",
+    "The schools — 13"
+   ],
+   [
+    "S5",
+    "The newsroom — 10"
+   ]
+  ],
+  "title": "The Wire: 60 episodes that matter",
+  "caption": "The Wire: 60 episodes, five seasons, five separate wars.\n60 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#thewire #baltimore #hbo #episodeguide #tvshows #watchlist",
+  "caption_safe": "The Wire: 60 episodes, five seasons, five separate wars.\n60 episodes - save this list and watch in order. Which one did you still skip?\n\n#thewire #baltimore #hbo #episodeguide #tvshows #watchlist",
+  "img1": "img/the-wire-1.jpg",
+  "img2": "img/the-wire-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "dark",
+  "kicker": "Dark",
+  "hook": "Dark: 26 episodes, three seasons, and every one of them is load-bearing.",
+  "arc": "Winden: the whole loop",
+  "big": "26",
+  "listed": 26,
+  "seasons": [
+   [
+    "S1",
+    "10 episodes"
+   ],
+   [
+    "S2",
+    "8 episodes"
+   ],
+   [
+    "S3",
+    "8 episodes"
+   ]
+  ],
+  "title": "Dark: 26 episodes that matter",
+  "caption": "Dark: 26 episodes, three seasons, and every one of them is load-bearing.\n26 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#dark #netflix #sietwenden #episodeguide #scifi #watchlist",
+  "caption_safe": "Dark: 26 episodes, three seasons, and every one of them is load-bearing.\n26 episodes - save this list and watch in order. Which one did you still skip?\n\n#dark #netflix #sietwenden #episodeguide #scifi #watchlist",
+  "img1": "img/dark-1.jpg",
+  "img2": "img/dark-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "dexter-trinity",
+  "kicker": "Dexter",
+  "hook": "Dexter S4: the Trinity Killer arc in 12 episodes — the best season.",
+  "arc": "Trinity Killer (S4, E1–E12)",
+  "big": "12",
+  "listed": 12,
+  "seasons": [
+   [
+    "S4",
+    "1–12 (the whole season)"
+   ]
+  ],
+  "title": "Dexter: 12 episodes that matter",
+  "caption": "Dexter S4: the Trinity Killer arc in 12 episodes — the best season.\n12 episodes — save this list and watch in order. Which one did you still skip? 👇\n\n#dexter #trinitykiller #showtime #episodeguide #tvshows #watchlist",
+  "caption_safe": "Dexter S4: the Trinity Killer arc in 12 episodes — the best season.\n12 episodes - save this list and watch in order. Which one did you still skip?\n\n#dexter #trinitykiller #showtime #episodeguide #tvshows #watchlist",
+  "img1": "img/dexter-trinity-1.jpg",
+  "img2": "img/dexter-trinity-2.jpg",
+  "counter": null,
+  "shots": 2
+ },
+ {
+  "slug": "doctorwho-master",
+  "kicker": "Doctor Who",
+  "hook": "The Master in 9 episodes: every face, in the right order.",
+  "arc": "The Master (2005–2020)",
+  "big": "9",
+  "listed": 9,
+  "seasons": [
+   [
+    "S3",
+    "11, 12, 13"
+   ],
+   [
+    "S8",
+    "11, 12"
+   ],
+   [
+    "S10",
+    "11, 12"
+   ],
+   [
+    "S12",
+    "1, 2"
+   ]
+  ],
+  "title": "The Master (2005–2020)",
+  "caption": "The Master in 9 episodes: every face, in the right order.\n9 episodes - save this and watch in this order. Which one did you forget? \n\n#doctorwho #themaster #missy #episodeguide #bbc",
+  "caption_safe": "The Master in 9 episodes: every face, in the right order.\n9 episodes - save this and watch in this order. Which one did you forget?\n\n#doctorwho #themaster #missy #episodeguide #bbc",
+  "img1": "img/doctorwho-master-1.jpg",
+  "img2": "img/doctorwho-master-2.jpg",
+  "shots": 2
+ },
+ {
+  "slug": "doctorwho-angels",
+  "kicker": "Doctor Who",
+  "hook": "The Weeping Angels: 5 episodes. Do not blink.",
+  "arc": "Weeping Angels (all appearances)",
+  "big": "5",
+  "listed": 5,
+  "seasons": [
+   [
+    "S3",
+    "10 — Blink"
+   ],
+   [
+    "S5",
+    "4, 5"
+   ],
+   [
+    "S7",
+    "5"
+   ],
+   [
+    "S13",
+    "4"
+   ]
+  ],
+  "title": "Weeping Angels (all appearances)",
+  "caption": "The Weeping Angels: 5 episodes. Do not blink.\n5 episodes - save this and watch in this order. Which one did you forget? \n\n#doctorwho #weepingangels #blink #episodeguide #bbc",
+  "caption_safe": "The Weeping Angels: 5 episodes. Do not blink.\n5 episodes - save this and watch in this order. Which one did you forget?\n\n#doctorwho #weepingangels #blink #episodeguide #bbc",
+  "img1": "img/doctorwho-angels-1.jpg",
+  "img2": "img/doctorwho-angels-2.jpg",
+  "shots": 2
+ },
+ {
+  "slug": "rickandmorty-prime",
+  "kicker": "Rick and Morty",
+  "hook": "Rick Prime: 3 episodes that explain why Rick is like this.",
+  "arc": "Rick Prime (the man who killed Diane)",
+  "big": "3",
+  "listed": 3,
+  "seasons": [
+   [
+    "S6",
+    "1 — Solaricks"
+   ],
+   [
+    "S6",
+    "10"
+   ],
+   [
+    "S7",
+    "5 — Unmortricken"
+   ]
+  ],
+  "title": "Rick Prime (the man who killed Diane)",
+  "caption": "Rick Prime: 3 episodes that explain why Rick is like this.\n3 episodes - save this and watch in this order. Which one did you forget? \n\n#rickandmorty #rickprime #evilrick #episodeguide #adultswim",
+  "caption_safe": "Rick Prime: 3 episodes that explain why Rick is like this.\n3 episodes - save this and watch in this order. Which one did you forget?\n\n#rickandmorty #rickprime #evilrick #episodeguide #adultswim",
+  "img1": "img/rickandmorty-prime-1.jpg",
+  "img2": "img/rickandmorty-prime-2.jpg",
+  "shots": 2
  }
 ]
