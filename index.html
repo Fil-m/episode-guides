@@ -29,6 +29,13 @@
   button.err{background:#7a1f2b;border-color:#7a1f2b;color:#ffe9ec}
   .list{font-family:ui-monospace,monospace;font-size:12.5px;color:#9fb0c8;white-space:pre-wrap;background:#0f1220;border-radius:10px;padding:10px;margin-top:12px;display:none}
   .empty{color:var(--muted);text-align:center;padding:40px 0}
+  .modal{position:fixed;inset:0;background:#05060af2;display:none;align-items:center;justify-content:center;padding:18px;z-index:50}
+  .modal.open{display:flex}
+  .modal .box{background:#151824;border:1px solid var(--line);border-radius:16px;padding:16px;width:100%;max-width:620px}
+  .modal h3{margin:0 0 8px;font-size:15px}
+  .modal p{margin:0 0 10px;color:var(--muted);font-size:12.5px;line-height:1.4}
+  .modal textarea{width:100%;height:220px;background:#0f1220;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font-size:13px;line-height:1.45}
+  .modal .row{margin-top:10px}
 </style>
 </head>
 <body>
@@ -38,6 +45,17 @@
   <input id="q" placeholder="Пошук: doctor who, supernatural, friends…">
 </header>
 <main id="out"><div class="empty">Завантаження…</div></main>
+<div class="modal" id="modal">
+  <div class="box">
+    <h3>Скопіюйте вручну</h3>
+    <p>Браузер не дав доступ до буфера. Текст уже виділений: натисніть і утримуйте на ньому, потім «Копіювати». Або натисніть кнопку нижче ще раз у звичайному браузері (не в Telegram).</p>
+    <textarea id="modalText" readonly></textarea>
+    <div class="row">
+      <button class="primary" id="modalCopy">Спробувати ще раз</button>
+      <button id="modalClose">Закрити</button>
+    </div>
+  </div>
+</div>
 
 <script>
 let POSTS = [];
@@ -68,6 +86,7 @@ async function copyText(text, btn, idleLabel) {
       ta.remove();
     } catch (e) { ok = false; }
   }
+  if (!ok) openModal(text);
   if (btn) {
     btn.classList.remove('err');
     btn.classList.toggle('done', ok);
@@ -80,6 +99,24 @@ async function copyText(text, btn, idleLabel) {
   }
   return ok;
 }
+
+function openModal(text) {
+  const m = document.getElementById('modal');
+  const ta = document.getElementById('modalText');
+  ta.value = text;
+  m.classList.add('open');
+  setTimeout(() => { ta.focus(); ta.select(); ta.setSelectionRange(0, ta.value.length); }, 60);
+}
+
+document.getElementById('modalClose').onclick = () => document.getElementById('modal').classList.remove('open');
+document.getElementById('modalCopy').onclick = () => {
+  const ta = document.getElementById('modalText');
+  ta.focus(); ta.select();
+  copyText(ta.value, null, '');
+};
+document.getElementById('modal').addEventListener('click', e => {
+  if (e.target.id === 'modal') e.target.classList.remove('open');
+});
 
 function render() {
   const q = document.getElementById('q').value.trim().toLowerCase();
