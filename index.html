@@ -100,6 +100,32 @@ async function copyText(text, btn, idleLabel) {
   return ok;
 }
 
+function downloadAll(post, btn) {
+  const label = '⬇ Завантажити всі';
+  const srcs = [post.img1, post.img2, post.img3].filter(Boolean);
+  btn.classList.remove('done');
+  let i = 0;
+  const step = () => {
+    if (i >= srcs.length) {
+      btn.textContent = 'Готово ✓';
+      btn.classList.add('done');
+      setTimeout(() => { btn.textContent = label; btn.classList.remove('done'); }, 2000);
+      return;
+    }
+    const a = document.createElement('a');
+    a.href = srcs[i];
+    a.download = srcs[i].split('/').pop();
+    a.rel = 'noopener';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    i++;
+    btn.textContent = 'Завантажую ' + i + '/' + srcs.length + '…';
+    setTimeout(step, 900);
+  };
+  step();
+}
+
 function openModal(text) {
   const m = document.getElementById('modal');
   const ta = document.getElementById('modalText');
@@ -158,6 +184,10 @@ function render() {
     const copyBtn = el('button', 'primary', 'Скопіювати опис');
     copyBtn.onclick = () => copyText(p.caption, copyBtn, 'Скопіювати опис');
     row.appendChild(copyBtn);
+
+    const dlAll = el('button', 'primary', '⬇ Завантажити всі');
+    dlAll.onclick = () => downloadAll(p, dlAll);
+    row.appendChild(dlAll);
 
     [p.img1, p.img2, p.img3].filter(Boolean).forEach((src, i) => {
       const a = el('a', 'btn', '⬇ Слайд ' + (i + 1));
